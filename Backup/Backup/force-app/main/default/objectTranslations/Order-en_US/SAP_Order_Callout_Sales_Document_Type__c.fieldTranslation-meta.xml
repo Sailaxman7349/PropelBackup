@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sales Document Type --></label>
+    <name>SAP_Order_Callout_Sales_Document_Type__c</name>
+    <picklistValues>
+        <masterLabel>AV:Asset Order</masterLabel>
+        <translation><!-- AV:Asset Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Batch.Plant Sales</masterLabel>
+        <translation><!-- AV:Batch.Plant Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Credit Memo Requ.</masterLabel>
+        <translation><!-- AV:Credit Memo Requ. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Debit Memo Requ.</masterLabel>
+        <translation><!-- AV:Debit Memo Requ. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:EV Truck Sales</masterLabel>
+        <translation><!-- AV:EV Truck Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Equipment Sales</masterLabel>
+        <translation><!-- AV:Equipment Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Exhibition Order</masterLabel>
+        <translation><!-- AV:Exhibition Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Exhibition Return</masterLabel>
+        <translation><!-- AV:Exhibition Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Exhibition Sales</masterLabel>
+        <translation><!-- AV:Exhibition Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export FOC</masterLabel>
+        <translation><!-- AV:Export FOC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export FOC OPEL</masterLabel>
+        <translation><!-- AV:Export FOC OPEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Incentive</masterLabel>
+        <translation><!-- AV:Export Incentive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Jobwork</masterLabel>
+        <translation><!-- AV:Export Jobwork --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export License</masterLabel>
+        <translation><!-- AV:Export License --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Order</masterLabel>
+        <translation><!-- AV:Export Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Ser. Order</masterLabel>
+        <translation><!-- AV:Export Ser. Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Spare Ope.</masterLabel>
+        <translation><!-- AV:Export Spare Ope. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Export Spare Ord.</masterLabel>
+        <translation><!-- AV:Export Spare Ord. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:FOC Delivery</masterLabel>
+        <translation><!-- AV:FOC Delivery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:FOC Sale</masterLabel>
+        <translation><!-- AV:FOC Sale --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Inter CO Jobwork</masterLabel>
+        <translation><!-- AV:Inter CO Jobwork --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Inter CO Sales</masterLabel>
+        <translation><!-- AV:Inter CO Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Inter Comp. Order</masterLabel>
+        <translation><!-- AV:Inter Comp. Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Inter Unit Sales</masterLabel>
+        <translation><!-- AV:Inter Unit Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Inter. Comp.Order</masterLabel>
+        <translation><!-- AV:Inter. Comp.Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Lease Rent</masterLabel>
+        <translation><!-- AV:Lease Rent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Misc Sales</masterLabel>
+        <translation><!-- AV:Misc Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Plant Return</masterLabel>
+        <translation><!-- AV:Plant Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Plant Sales</masterLabel>
+        <translation><!-- AV:Plant Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Pro.Cust.Jobwork</masterLabel>
+        <translation><!-- AV:Pro.Cust.Jobwork --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Profast Sales</masterLabel>
+        <translation><!-- AV:Profast Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Repairs/Service</masterLabel>
+        <translation><!-- AV:Repairs/Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Returns Order</masterLabel>
+        <translation><!-- AV:Returns Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Rework Order Cust</masterLabel>
+        <translation><!-- AV:Rework Order Cust --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Rework Sale Order</masterLabel>
+        <translation><!-- AV:Rework Sale Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Road Paver Sales</masterLabel>
+        <translation><!-- AV:Road Paver Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:SaleReturns Order</masterLabel>
+        <translation><!-- AV:SaleReturns Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Scrap Order</masterLabel>
+        <translation><!-- AV:Scrap Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Spare Order</masterLabel>
+        <translation><!-- AV:Spare Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AV:Track Sales</masterLabel>
+        <translation><!-- AV:Track Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exhibition Fill up</masterLabel>
+        <translation><!-- Exhibition Fill up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exhibition Issue</masterLabel>
+        <translation><!-- Exhibition Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exhibition Pick-up</masterLabel>
+        <translation><!-- Exhibition Pick-up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exhibition Returns</masterLabel>
+        <translation><!-- Exhibition Returns --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>O&amp;M Fill-up</masterLabel>
+        <translation><!-- O&amp;M Fill-up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>O&amp;M Issue</masterLabel>
+        <translation><!-- O&amp;M Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>O&amp;M Pickup</masterLabel>
+        <translation><!-- O&amp;M Pickup --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>O&amp;M Return</masterLabel>
+        <translation><!-- O&amp;M Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standard Order</masterLabel>
+        <translation><!-- Standard Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subs.Dlv.Free of Ch.</masterLabel>
+        <translation><!-- Subs.Dlv.Free of Ch. --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

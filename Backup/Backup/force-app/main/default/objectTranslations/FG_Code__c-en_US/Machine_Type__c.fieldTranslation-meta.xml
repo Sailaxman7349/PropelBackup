@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Machine Type --></label>
+    <name>Machine_Type__c</name>
+    <picklistValues>
+        <masterLabel>AIR CLASSIFIER</masterLabel>
+        <translation><!-- AIR CLASSIFIER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AIR WASHER</masterLabel>
+        <translation><!-- AIR WASHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>APRON FEEDER</masterLabel>
+        <translation><!-- APRON FEEDER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONE</masterLabel>
+        <translation><!-- CONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONE GYRATORY</masterLabel>
+        <translation><!-- CONE GYRATORY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONE QM</masterLabel>
+        <translation><!-- CONE QM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CYCLONE DEWATERING</masterLabel>
+        <translation><!-- CYCLONE DEWATERING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DEWATERING</masterLabel>
+        <translation><!-- DEWATERING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECO WASH</masterLabel>
+        <translation><!-- ECO WASH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRIZZLY FEEDER</masterLabel>
+        <translation><!-- GRIZZLY FEEDER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRIZZLY SCREEN</masterLabel>
+        <translation><!-- GRIZZLY SCREEN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HSI</masterLabel>
+        <translation><!-- HSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HYDRO CYCLONE</masterLabel>
+        <translation><!-- HYDRO CYCLONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INTEGRATED WASHING</masterLabel>
+        <translation><!-- INTEGRATED WASHING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JAW</masterLabel>
+        <translation><!-- JAW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PAN FEEDER</masterLabel>
+        <translation><!-- PAN FEEDER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRO WASH</masterLabel>
+        <translation><!-- PRO WASH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROFAST CONE</masterLabel>
+        <translation><!-- PROFAST CONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROFAST CONE QM</masterLabel>
+        <translation><!-- PROFAST CONE QM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROFAST JAW</masterLabel>
+        <translation><!-- PROFAST JAW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROFAST VSI</masterLabel>
+        <translation><!-- PROFAST VSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PY SEMI MOBILE</masterLabel>
+        <translation><!-- PY SEMI MOBILE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ROLL CRUSHER</masterLabel>
+        <translation><!-- ROLL CRUSHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAND WASHER</masterLabel>
+        <translation><!-- SAND WASHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SCALPER</masterLabel>
+        <translation><!-- SCALPER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SY SEMI MOBILE</masterLabel>
+        <translation><!-- SY SEMI MOBILE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Screen</masterLabel>
+        <translation><!-- Screen --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THICKENER</masterLabel>
+        <translation><!-- THICKENER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK CONE</masterLabel>
+        <translation><!-- TRACK CONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK CONE QM</masterLabel>
+        <translation><!-- TRACK CONE QM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK JAW</masterLabel>
+        <translation><!-- TRACK JAW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK SCALPER</masterLabel>
+        <translation><!-- TRACK SCALPER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK SCREEN</masterLabel>
+        <translation><!-- TRACK SCREEN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK STACKER</masterLabel>
+        <translation><!-- TRACK STACKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK VSI</masterLabel>
+        <translation><!-- TRACK VSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TY SEMI MOBILE</masterLabel>
+        <translation><!-- TY SEMI MOBILE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VSI</masterLabel>
+        <translation><!-- VSI --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service</fullName>
+    <active>true</active>
+    <label>Service</label>
+    <picklistValues>
+        <picklist>Conveyance__c</picklist>
+        <values>
+            <fullName>Chemicals purchase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consumable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HO - Repair %26 Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>House Keeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local - Repair %26 Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Purchase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medical Expenses</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parcel %26 Courier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stationary</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Expense_Type__c</picklist>
+        <values>
+            <fullName>Accomodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fuel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Conveyance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>VehicleType__c</picklist>
+        <values>
+            <fullName>2W-Petrol</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4W-Diesel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4W-Petrol</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Warranty_Status__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

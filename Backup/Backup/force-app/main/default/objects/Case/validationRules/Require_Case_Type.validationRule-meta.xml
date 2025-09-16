@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Case_Type</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(
+    AND(TEXT(Activity_Description__c) = &apos;Sales Promotion&apos;, 
+        TEXT(Activity_Sub_Status__c) = &apos;HOD Rejected&apos;),
+    FALSE,
+AND(
+    Text(Case_Stage__c) = &apos;Closed&apos;,
+    ISBLANK(TEXT(Case_Type__c))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Case_Type__c</errorDisplayField>
+    <errorMessage>Please select a Case Type.</errorMessage>
+</ValidationRule>

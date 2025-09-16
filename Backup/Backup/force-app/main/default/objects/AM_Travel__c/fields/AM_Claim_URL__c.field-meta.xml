@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AM_Claim_URL__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(NOT(ISBLANK(Expense__r.Claim__c)), HYPERLINK(&apos;/&apos; +  Expense__r.Claim__c ,  Expense__r.Claim__r.Name , &apos;_blank&apos;), NULL)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Claim URL</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

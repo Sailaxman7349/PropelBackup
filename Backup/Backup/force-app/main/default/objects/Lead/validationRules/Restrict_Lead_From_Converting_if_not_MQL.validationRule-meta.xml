@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Lead_From_Converting_if_not_MQL</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND((IsConverted = True )
+  ,NOT( MQL__c ) )</errorConditionFormula>
+    <errorMessage>Cannot Convert Lead if Its not a MQL</errorMessage>
+</ValidationRule>

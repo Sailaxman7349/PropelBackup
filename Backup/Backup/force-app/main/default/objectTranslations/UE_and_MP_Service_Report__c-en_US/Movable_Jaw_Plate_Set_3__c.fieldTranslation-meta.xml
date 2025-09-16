@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Movable Jaw Plate(Set-3) --></label>
+    <name>Movable_Jaw_Plate_Set_3__c</name>
+</CustomFieldTranslation>

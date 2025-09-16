@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <availability>online</availability>
+    <description>Auto populate current datetime in from date field</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/o/AM_Travel__c/new?count=1&amp;defaultFieldValues=From_Date__c={!TEXT( DATEVALUE(NOW()))}T{!TEXT(TIMEVALUE(NOW()))}Z,To_Date__c={!TEXT( DATEVALUE(NOW()))}T{!TEXT(TIMEVALUE(NOW()+(1/24)))}Z</url>
+</WebLink>

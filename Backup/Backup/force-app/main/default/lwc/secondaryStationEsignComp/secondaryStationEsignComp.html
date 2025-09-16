@@ -1,0 +1,176 @@
+<template>
+    <!-- <template if:true={isLoading}>
+        <div class="modalBodySpinner">
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </div>
+    </template> -->
+    <div if:true={isLoading} class="slds-is-relative">
+        <lightning-spinner alternative-text="Loading..."></lightning-spinner>
+    </div>
+    <table>
+        <tbody>
+            <tr>
+                <td style="text-align: center; vertical-align: middle; height:250px;">
+                    <template if:true={peSignUrl}>
+                        <div class="slds-m-around_small">
+                            <div style="padding-bottom: 10px;">Project Engineer Sign : </div>
+                            <img src={peSignUrl} style="height: 100px;"/>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="brand"
+                                    label="Reset"
+                                    title="Reset"
+                                    data-id="pad1"
+                                    onclick={resetSignature}
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                    <template if:false={peSignUrl}>
+                        <div class="slds-m-around_small" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                            <div style="height: 250px; width:350px;">
+                                <c-signature-pad
+                                    pad-label="Project Engineer signature here:"
+                                    stroke-thickness="3"
+                                    pen-color="black"
+                                    pad-color="white"
+                                    font="30px 'Great Vibes'"
+                                    data-id="pad1"
+                                >
+                                </c-signature-pad>
+                            </div>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="Neutral"
+                                    label="Clear"
+                                    title="Clear"
+                                    data-id="pad1"
+                                    onclick={clearSignature}
+                                ></lightning-button>
+                                <lightning-button
+                                    variant="brand"
+                                    label="Save"
+                                    title="Save"
+                                    data-id="pad1"
+                                    onclick={saveSignature}
+                                    class="slds-m-left_x-small"
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center; vertical-align: middle; height:250px;">
+                    <template if:true={qeSignUrl}>
+                        <div class="slds-m-around_small">
+                            <div style="padding-bottom: 10px;">Quality Engineer Sign : </div>
+                            <img src={qeSignUrl} style="height: 100px;"/>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="brand"
+                                    label="Reset"
+                                    title="Reset"
+                                    data-id="pad2"
+                                    onclick={resetSignature}
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                    <template if:false={qeSignUrl}>
+                        <div class="slds-m-around_small" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                            <div style="height: 250px; width:350px;">
+                                <c-signature-pad
+                                    pad-label="Quality Engineer signature here:"
+                                    stroke-thickness="3"
+                                    pen-color="black"
+                                    pad-color="white"
+                                    font="30px 'Great Vibes'"
+                                    data-id="pad2"
+                                >
+                                </c-signature-pad>
+                            </div>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="Neutral"
+                                    label="Clear"
+                                    title="Clear"
+                                    data-id="pad2"
+                                    onclick={clearSignature}
+                                ></lightning-button>
+                                <lightning-button
+                                    variant="brand"
+                                    label="Save"
+                                    title="Save"
+                                    data-id="pad2"
+                                    onclick={saveSignature}
+                                    class="slds-m-left_x-small"
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center; vertical-align: middle; height:250px;">
+                    <template if:true={seSignUrl}>
+                        <div class="slds-m-around_small">
+                            <div style="padding-bottom: 10px;">Service Engineer Sign : </div>
+                            <img src={seSignUrl} style="height: 100px;"/>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="brand"
+                                    label="Reset"
+                                    title="Reset"
+                                    data-id="pad3"
+                                    onclick={resetSignature}
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                    <template if:false={seSignUrl}>
+                        <div class="slds-m-around_small" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                            <div style="height: 250px; width:350px;">
+                                <c-signature-pad
+                                    pad-label="Service Engineer signature here:"
+                                    stroke-thickness="3"
+                                    pen-color="black"
+                                    pad-color="white"
+                                    font="30px 'Great Vibes'"
+                                    data-id="pad3"
+                                >
+                                </c-signature-pad>
+                            </div>
+                            <div class="slds-m-top_small">
+                                <lightning-button
+                                    variant="Neutral"
+                                    label="Clear"
+                                    title="Clear"
+                                    data-id="pad3"
+                                    onclick={clearSignature}
+                                ></lightning-button>
+                                <lightning-button
+                                    variant="brand"
+                                    label="Save"
+                                    title="Save"
+                                    data-id="pad3"
+                                    onclick={saveSignature}
+                                    class="slds-m-left_x-small"
+                                ></lightning-button>
+                            </div>
+                        </div>
+                    </template>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <br/>
+    <div class="slds-grid slds-grid_align-center">
+        <lightning-button
+            variant="brand"
+            label="Save Pdf"
+            title="Save Pdf"
+            onclick={savePdf}
+        ></lightning-button>
+    </div>
+</template>

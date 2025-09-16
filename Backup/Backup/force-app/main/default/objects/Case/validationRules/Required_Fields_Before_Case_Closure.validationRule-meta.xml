@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Required_Fields_Before_Case_Closure</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Case_Stage__c, &apos;Closed&apos;),
+    RecordTypeName__c = &apos;Complaint&apos;,
+    OR(
+        ISBLANK(TEXT(Complaint_Group__c)),        
+        ISBLANK(Part_Family__c),                  
+        ISBLANK(TEXT(Quality__c)),                
+        ISBLANK(TEXT(Sub_Family__c)),             
+        ISBLANK(Complaint_Corrective_Action__c),  
+        ISBLANK(Complaint_Preventive_Action__c)   
+    )
+)</errorConditionFormula>
+    <errorMessage>All required fields must be filled before closing the Case</errorMessage>
+</ValidationRule>

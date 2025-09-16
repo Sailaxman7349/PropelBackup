@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Currency_Validation_for_Other_Countries</fullName>
+    <active>true</active>
+    <errorConditionFormula>NOT(ISPICKVAL(Country__c, &apos;India&apos;)) &amp;&amp; (ISPICKVAL(CurrencyIsoCode, &apos;INR&apos;) || ISPICKVAL(CurrencyIsoCode, &apos;EUR&apos;))</errorConditionFormula>
+    <errorDisplayField>CurrencyIsoCode</errorDisplayField>
+    <errorMessage>Currency should be USD for International Travel</errorMessage>
+</ValidationRule>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PE Observation 21 --></label>
+    <name>PE_Observation_21__c</name>
+</CustomFieldTranslation>

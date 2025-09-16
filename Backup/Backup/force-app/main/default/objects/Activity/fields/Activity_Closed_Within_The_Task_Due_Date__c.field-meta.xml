@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Closed_Within_The_Task_Due_Date__c</fullName>
+    <formula>IF( Case_Status__c = &apos;Closed&apos; &amp;&amp; Case_Close_Date__c &lt;= ActivityDate, true, false)</formula>
+    <label>Activity Closed Within The Task Due Date</label>
+    <type>Checkbox</type>
+</CustomField>

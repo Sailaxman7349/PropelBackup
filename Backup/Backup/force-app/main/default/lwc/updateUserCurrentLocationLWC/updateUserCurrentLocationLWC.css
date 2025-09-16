@@ -1,0 +1,9 @@
+.button-container {
+    display: flex;
+    justify-content: center;  /* Horizontally center the button */
+    margin-top: 10px;  /* Add some space between the map and button */
+}
+
+.center-button {
+    display: inline-block; /* Ensure the button is inline */
+}

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Support_Type__c</fullName>
+    <label>Service Support Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Civil Marking</fullName>
+                <default>false</default>
+                <label>Civil Marking</label>
+            </value>
+            <value>
+                <fullName>Design Development</fullName>
+                <default>false</default>
+                <label>Design Development</label>
+            </value>
+            <value>
+                <fullName>Erection &amp; Commissioning - Plant</fullName>
+                <default>false</default>
+                <label>Erection &amp; Commissioning - Plant</label>
+            </value>
+            <value>
+                <fullName>Erection &amp; Commissioning - Equipment</fullName>
+                <default>false</default>
+                <label>Erection &amp; Commissioning - Equipment</label>
+            </value>
+            <value>
+                <fullName>PG Test (Performance Guarantee Test)</fullName>
+                <default>false</default>
+                <label>PG Test (Performance Guarantee Test)</label>
+            </value>
+            <value>
+                <fullName>Preventive Maintenance</fullName>
+                <default>false</default>
+                <label>Preventive Maintenance</label>
+            </value>
+            <value>
+                <fullName>Aftermarket sales promotion</fullName>
+                <default>false</default>
+                <label>Aftermarket sales promotion</label>
+            </value>
+            <value>
+                <fullName>Sales Promotion</fullName>
+                <default>false</default>
+                <label>Sales Promotion</label>
+            </value>
+            <value>
+                <fullName>Training To Customer</fullName>
+                <default>false</default>
+                <label>Training To Customer</label>
+            </value>
+            <value>
+                <fullName>Waiting for Parts</fullName>
+                <default>false</default>
+                <label>Waiting for Parts</label>
+            </value>
+            <value>
+                <fullName>Parts Replacement</fullName>
+                <default>false</default>
+                <label>Parts Replacement</label>
+            </value>
+            <value>
+                <fullName>Sample collection-Rock and liner</fullName>
+                <default>false</default>
+                <label>Sample collection-Rock and liner</label>
+            </value>
+            <value>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+                <label>Campaign</label>
+            </value>
+            <value>
+                <fullName>Joint Commissioning</fullName>
+                <default>false</default>
+                <label>Joint Commissioning</label>
+            </value>
+            <value>
+                <fullName>Inspection of new Equipment</fullName>
+                <default>false</default>
+                <label>Inspection of new Equipment</label>
+            </value>
+            <value>
+                <fullName>Conveyor Issues</fullName>
+                <default>false</default>
+                <label>Conveyor Issues</label>
+            </value>
+            <value>
+                <fullName>End Product Quality Issue</fullName>
+                <default>false</default>
+                <label>End Product Quality Issue</label>
+            </value>
+            <value>
+                <fullName>Gear Box Failure</fullName>
+                <default>false</default>
+                <label>Gear Box Failure</label>
+            </value>
+            <value>
+                <fullName>Major Breakdown-Days / Mb @ &gt;&gt;2days</fullName>
+                <default>false</default>
+                <label>Major Breakdown-Days / Mb @ &gt;&gt;2days</label>
+            </value>
+            <value>
+                <fullName>Plant Capacity Issue</fullName>
+                <default>false</default>
+                <label>Plant Capacity Issue</label>
+            </value>
+            <value>
+                <fullName>Short Supply</fullName>
+                <default>false</default>
+                <label>Short Supply</label>
+            </value>
+            <value>
+                <fullName>Transit Damage</fullName>
+                <default>false</default>
+                <label>Transit Damage</label>
+            </value>
+            <value>
+                <fullName>Trouble Shooting – Electrical</fullName>
+                <default>false</default>
+                <label>Trouble Shooting – Electrical</label>
+            </value>
+            <value>
+                <fullName>Trouble Shooting – Hydraulic</fullName>
+                <default>false</default>
+                <label>Trouble Shooting – Hydraulic</label>
+            </value>
+            <value>
+                <fullName>Trouble Shooting – Mechanical</fullName>
+                <default>false</default>
+                <label>Trouble Shooting – Mechanical</label>
+            </value>
+            <value>
+                <fullName>Wrong Supply</fullName>
+                <default>false</default>
+                <label>Wrong Supply</label>
+            </value>
+            <value>
+                <fullName>Motor Failure</fullName>
+                <default>false</default>
+                <label>Motor Failure</label>
+            </value>
+            <value>
+                <fullName>Structural Issue</fullName>
+                <default>false</default>
+                <label>Structural Issue</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

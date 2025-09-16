@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complaint_Group__c</fullName>
+    <label>Case Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mechanical</fullName>
+                <default>false</default>
+                <label>Mechanical</label>
+            </value>
+            <value>
+                <fullName>Electrical</fullName>
+                <default>false</default>
+                <label>Electrical</label>
+            </value>
+            <value>
+                <fullName>Hydraulic</fullName>
+                <default>false</default>
+                <label>Hydraulic</label>
+            </value>
+            <value>
+                <fullName>Mechanical &amp; Electrical</fullName>
+                <default>false</default>
+                <label>Mechanical &amp; Electrical</label>
+            </value>
+            <value>
+                <fullName>Structural</fullName>
+                <default>false</default>
+                <label>Structural</label>
+            </value>
+            <value>
+                <fullName>Performance Parts</fullName>
+                <default>false</default>
+                <label>Performance Parts</label>
+            </value>
+            <value>
+                <fullName>Customer</fullName>
+                <default>false</default>
+                <label>Customer</label>
+            </value>
+            <value>
+                <fullName>Erection</fullName>
+                <default>false</default>
+                <label>Erection</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

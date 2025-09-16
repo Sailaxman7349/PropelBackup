@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Visit__c</fullName>
+    <formula>OR(
+ISPICKVAL(Activity_Category__c, &apos;Customer - Visit&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Builders Association&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Crushers Association&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Dealers Office&apos;),
+ISPICKVAL(Activity_Category__c, &apos;DIC&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Financiers&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Mining Office&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Ministry of Commerce&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Pollution Board&apos;),
+ISPICKVAL(Activity_Category__c, &apos;Promotional Activity&apos;)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Visit</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

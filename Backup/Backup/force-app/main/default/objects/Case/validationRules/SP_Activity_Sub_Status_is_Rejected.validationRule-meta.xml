@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SP_Activity_Sub_Status_is_Rejected</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Activity_Sub_Status__c, &apos;HOD Rejected&apos;),
+    NOT(ISPICKVAL(Case_Stage__c, &apos;Closed&apos;))
+)</errorConditionFormula>
+    <errorMessage>The Case is rejected by HOD, So it can only be set to closed.</errorMessage>
+</ValidationRule>

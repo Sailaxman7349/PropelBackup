@@ -1,0 +1,11 @@
+<template>
+    <template if:false={typeAttributes.isTotalRow}>
+        <lightning-combobox
+            value={typeAttributes.value}
+            options={typeAttributes.options}
+            placeholder={typeAttributes.placeholder}
+            variant="label-hidden"
+            data-inputable="true">
+        </lightning-combobox>
+    </template>
+</template>

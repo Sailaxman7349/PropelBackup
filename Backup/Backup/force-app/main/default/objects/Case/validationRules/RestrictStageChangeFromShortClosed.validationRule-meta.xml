@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RestrictStageChangeFromShortClosed</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(PRIORVALUE(Case_Stage__c), &apos;Short Closed&apos;),
+    ISCHANGED(Case_Stage__c),
+    NOT(
+        OR(
+            ISPICKVAL(Case_Stage__c, &apos;Short Closed&apos;),
+            ISPICKVAL(Case_Stage__c, &apos;Re Open&apos;)
+            
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Stage cannot be changed from &apos;Short Closed&apos; to a lower stage</errorMessage>
+</ValidationRule>

@@ -1,0 +1,35 @@
+<apex:page renderAs="pdf" showHeader="false" applyHtmlTag="false" applyBodyTag="false" contentType="application/pdf">
+    <html>
+        <head>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                }
+                .header, .footer {
+                    text-align: center;
+                    margin: 20px;
+                }
+                .content {
+                    margin: 20px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>Header Section</h1>
+                <c:QuotePDFHeader ></c:QuotePDFHeader>
+                <p>{!$CurrentPage.parameters.headerContent}</p>
+            </div>
+            <div class="content">
+                <p>Body Content:</p>
+                <p>{!$CurrentPage.parameters.bodyContent}</p>
+                <br/>
+                <p>Signature:</p>
+                <img src="{!$CurrentPage.parameters.imageURL}" alt="Signature" style="border: 2px solid black;"/>
+            </div>
+            <div class="footer">
+                <p>Footer Content Here</p>
+            </div>
+        </body>
+    </html>
+</apex:page>

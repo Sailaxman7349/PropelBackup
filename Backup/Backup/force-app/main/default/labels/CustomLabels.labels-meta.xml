@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>AMOUNT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>AMOUNT</shortDescription>
+        <value>AMOUNT</value>
+    </labels>
+    <labels>
+        <fullName>AUTHORISED_SIGNATORY</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>AUTHORISED SIGNATORY</shortDescription>
+        <value>AUTHORISED SIGNATORY</value>
+    </labels>
+    <labels>
+        <fullName>Account_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Number</shortDescription>
+        <value>CC ACCOUNT NUMBER</value>
+    </labels>
+    <labels>
+        <fullName>Address_Line_1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address Line 1</shortDescription>
+        <value>38/1-B, TRICHY ROAD, KANGAYAM PALAYAM, SULUR,COIMBATORE - 641 401</value>
+    </labels>
+    <labels>
+        <fullName>Address_Line_2</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address Line 2</shortDescription>
+        <value>STATE: TAMILNADU - INDIA TELEPHONE: 0422 -2687396</value>
+    </labels>
+    <labels>
+        <fullName>Address_Line_3</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address Line 3</shortDescription>
+        <value>EMAIL: pi@propelind.com</value>
+    </labels>
+    <labels>
+        <fullName>Address_Line_4</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address Line 4</shortDescription>
+        <value>GST IN NO : 33AAFCP2742L1ZD , PAN NO : AAFCP2742L , CIN NO : U29199TZ2009PTC015651</value>
+    </labels>
+    <labels>
+        <fullName>Anexure</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Anexure</shortDescription>
+        <value>OPERATION OR MAINTENANCE TRAINING/ PRODUCT TRAINING/ INSTALATION/ PARTS REPLACEMENT TRAINING (CONCAVE &amp; MANTLE JAW PLATE,ROTOR,OIL SERVICING )</value>
+    </labels>
+    <labels>
+        <fullName>Attachment_Url_1</fullName>
+        <categories>Expense Claim Component</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Attachment Url 1</shortDescription>
+        <value>/lightning/r/AM_Expense__c/</value>
+    </labels>
+    <labels>
+        <fullName>Attachment_Url_2</fullName>
+        <categories>Expense Claim Component</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Attachment Url 2</shortDescription>
+        <value>/related/CombinedAttachments/view</value>
+    </labels>
+    <labels>
+        <fullName>Bank</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bank</shortDescription>
+        <value>BANK</value>
+    </labels>
+    <labels>
+        <fullName>Bank_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bank Address</shortDescription>
+        <value>BANK ADDRESS</value>
+    </labels>
+    <labels>
+        <fullName>Bank_Deatils</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bank Deatils</shortDescription>
+        <value>PROPEL BANK A/C  DETAILS</value>
+    </labels>
+    <labels>
+        <fullName>Beneficiary_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Beneficiary Name</shortDescription>
+        <value>BENEFICIARY NAME</value>
+    </labels>
+    <labels>
+        <fullName>Boarding_Lodging</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Boarding &amp; Lodging</shortDescription>
+        <value>Boarding &amp; Lodging</value>
+    </labels>
+    <labels>
+        <fullName>CUSTOMER_DETAILS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CUSTOMER DETAILS:</shortDescription>
+        <value>CUSTOMER DETAILS:</value>
+    </labels>
+    <labels>
+        <fullName>CUSTOMER_REPRESENTIVE_NAME</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CUSTOMER REPRESENTIVE NAME:</shortDescription>
+        <value>CUSTOMER REPRESENTIVE NAME:</value>
+    </labels>
+    <labels>
+        <fullName>Company_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Company Label</shortDescription>
+        <value>FOR PROPEL INDUSTRIES PVT LTD</value>
+    </labels>
+    <labels>
+        <fullName>CustomNotificationType</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CustomNotificationType</shortDescription>
+        <value>Custom_User_Notification</value>
+    </labels>
+    <labels>
+        <fullName>Customer_Asking_Price</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Customer Asking Price</shortDescription>
+        <value>Customer Asking Price</value>
+    </labels>
+    <labels>
+        <fullName>Customer_Remarks_for_Plant_if_any</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Customer Remarks for Plant (if any)</shortDescription>
+        <value>Customer Remarks for Plant (if any)</value>
+    </labels>
+    <labels>
+        <fullName>DAR_Duplicate_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DAR Duplicate Error</shortDescription>
+        <value>The Selected Date and Time is Interfering with another DAR , Please Select different Date and Time!!</value>
+    </labels>
+    <labels>
+        <fullName>DATE_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DATE</shortDescription>
+        <value>DATE</value>
+    </labels>
+    <labels>
+        <fullName>DESIGNATION</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DESIGNATION:</shortDescription>
+        <value>DESIGNATION:</value>
+    </labels>
+    <labels>
+        <fullName>DESIGNATION_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DESIGNATION</shortDescription>
+        <value>DESIGNATION</value>
+    </labels>
+    <labels>
+        <fullName>Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Date</shortDescription>
+        <value>DT</value>
+    </labels>
+    <labels>
+        <fullName>Discount</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Discount</shortDescription>
+        <value>DISCOUNT</value>
+    </labels>
+    <labels>
+        <fullName>Discount_Applied</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Discount Applied!</shortDescription>
+        <value>Discount Applied!</value>
+    </labels>
+    <labels>
+        <fullName>Discount_Total</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Discount Total</shortDescription>
+        <value>SPECIAL DISCOUNT PRICE</value>
+    </labels>
+    <labels>
+        <fullName>Distance_API</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Distance API</shortDescription>
+        <value>0d79e976ca14442ba337f6e864f31890</value>
+    </labels>
+    <labels>
+        <fullName>EMAIL_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EMAIL</shortDescription>
+        <value>EMAIL</value>
+    </labels>
+    <labels>
+        <fullName>ENVIRONMENT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ENVIRONMENT</shortDescription>
+        <value>SBX</value>
+    </labels>
+    <labels>
+        <fullName>E_Mail</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>E Mail</shortDescription>
+        <value>E Mail</value>
+    </labels>
+    <labels>
+        <fullName>EmailTemplateId</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EmailTemplateId</shortDescription>
+        <value>00XIn000000caHjMAI</value>
+    </labels>
+    <labels>
+        <fullName>Erection_Commissioning</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Erection &amp; Commissioning</shortDescription>
+        <value>Erection &amp; Commissioning</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>Error</value>
+    </labels>
+    <labels>
+        <fullName>Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Message</shortDescription>
+        <value>Error</value>
+    </labels>
+    <labels>
+        <fullName>Error_Sys_Admin_Contact</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Sys Admin Contact</shortDescription>
+        <value>Some error occurred. Please contact your system administrator.</value>
+    </labels>
+    <labels>
+        <fullName>Expected_Line_Item_Total</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Expected Line Item Total:</shortDescription>
+        <value>Expected Line Item Total:</value>
+    </labels>
+    <labels>
+        <fullName>Expense_Attachment_Titles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Expense Attachment Titles</shortDescription>
+        <value>Lodge;Hotel/Food;LocalConveyance;MaterialPurchase;Others;Petrol;Bus Ticket;Train Ticket;Taxi Hire;Toll fee;Courier;Scan/Xerox</value>
+    </labels>
+    <labels>
+        <fullName>FIELD_TRAINING_REPORT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FIELD TRAINING REPORT</shortDescription>
+        <value>FIELD TRAINING REPORT</value>
+    </labels>
+    <labels>
+        <fullName>FOR_PROPEL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FOR PROPEL</shortDescription>
+        <value>FOR PROPEL</value>
+    </labels>
+    <labels>
+        <fullName>FollowUp_DAR_Duplicate_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FollowUp DAR Duplicate Error</shortDescription>
+        <value>The Selected Future DAR is Interfering with another DAR , Please Select different Date and Time!!</value>
+    </labels>
+    <labels>
+        <fullName>FutureDAR</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FutureDAR</shortDescription>
+        <value>FutureDAR</value>
+    </labels>
+    <labels>
+        <fullName>GST</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GST</shortDescription>
+        <value>GST</value>
+    </labels>
+    <labels>
+        <fullName>GSTIN</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GSTIN</shortDescription>
+        <value>GSTIN</value>
+    </labels>
+    <labels>
+        <fullName>GST_Value</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GST Value</shortDescription>
+        <value>GST Value:</value>
+    </labels>
+    <labels>
+        <fullName>GrandTotal</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Total</shortDescription>
+        <value>Total:</value>
+    </labels>
+    <labels>
+        <fullName>HSN_CODE</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HSN Code</shortDescription>
+        <value>HSN Code</value>
+    </labels>
+    <labels>
+        <fullName>IFSC_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IFSC Code</shortDescription>
+        <value>IFSC CODE</value>
+    </labels>
+    <labels>
+        <fullName>Insurance</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Insurance</shortDescription>
+        <value>Insurance</value>
+    </labels>
+    <labels>
+        <fullName>Line_Item_Total</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Line Item Total</shortDescription>
+        <value>Line Item Total:</value>
+    </labels>
+    <labels>
+        <fullName>Line_Items</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Line Items</shortDescription>
+        <value>Line Items</value>
+    </labels>
+    <labels>
+        <fullName>List_of_Equipments_and_Components</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>List of Equipments and Components</shortDescription>
+        <value>List of Equipments and Components</value>
+    </labels>
+    <labels>
+        <fullName>LocationUpdateErrorTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LocationUpdateErrorTitle</shortDescription>
+        <value>Something went wrong</value>
+    </labels>
+    <labels>
+        <fullName>LocationUpdateProgressMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LocationUpdateProgressMessage</shortDescription>
+        <value>Location update process started</value>
+    </labels>
+    <labels>
+        <fullName>LocationUpdateSuccessMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LocationUpdateSuccessMessage</shortDescription>
+        <value>Latitude &amp; Longitude Updated</value>
+    </labels>
+    <labels>
+        <fullName>LocationUpdateSuccessTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LocationUpdateSuccessTitle</shortDescription>
+        <value>Location Updated</value>
+    </labels>
+    <labels>
+        <fullName>Mobile</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Mobile</shortDescription>
+        <value>Mobile</value>
+    </labels>
+    <labels>
+        <fullName>NAME_Contact_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NAME &amp; Contact Number</shortDescription>
+        <value>NAME &amp; Contact Number</value>
+    </labels>
+    <labels>
+        <fullName>No_Sales_Manager</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Sales Manager</shortDescription>
+        <value>No Sales Manager Exist for this District</value>
+    </labels>
+    <labels>
+        <fullName>Order_Activation_UserName</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Activation UserName</shortDescription>
+        <value>swarna@propelind.com</value>
+    </labels>
+    <labels>
+        <fullName>Order_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Number</shortDescription>
+        <value>Proforma NUMBER</value>
+    </labels>
+    <labels>
+        <fullName>OverHeads</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OverHeads</shortDescription>
+        <value>OverHeads</value>
+    </labels>
+    <labels>
+        <fullName>PHONE_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PHONE</shortDescription>
+        <value>PHONE</value>
+    </labels>
+    <labels>
+        <fullName>PLEASE_REFER_ANEXURE</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PLEASE REFER ANEXURE -</shortDescription>
+        <value>PLEASE REFER ANEXURE -</value>
+    </labels>
+    <labels>
+        <fullName>PinLocationErrorMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PinLocationErrorMessage</shortDescription>
+        <value>Error getting location.</value>
+    </labels>
+    <labels>
+        <fullName>PinLocationMarkerDescription1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PinLocationMarkerDescription1</shortDescription>
+        <value>Executive pinned location</value>
+    </labels>
+    <labels>
+        <fullName>PinLocationMarkerDescription2</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PinLocationMarkerDescription2</shortDescription>
+        <value>Office location</value>
+    </labels>
+    <labels>
+        <fullName>PinLocationMarkerTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PinLocationMarkerTitle</shortDescription>
+        <value>Pinned Location</value>
+    </labels>
+    <labels>
+        <fullName>PinLocationSuccessMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PinLocationSuccessMessage</shortDescription>
+        <value>Location updated successfully.</value>
+    </labels>
+    <labels>
+        <fullName>Prepared_By</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Prepared By</shortDescription>
+        <value>PREPARED BY</value>
+    </labels>
+    <labels>
+        <fullName>Product_Code</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Product Code</shortDescription>
+        <value>Product Code</value>
+    </labels>
+    <labels>
+        <fullName>Product_Description</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Product Description</shortDescription>
+        <value>DESCRIPTION</value>
+    </labels>
+    <labels>
+        <fullName>Product_Description_1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Product Description 1</shortDescription>
+        <value>Product Description</value>
+    </labels>
+    <labels>
+        <fullName>Proforma_Discount_Calculation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Proforma Discount Calculation</shortDescription>
+        <value>Proforma Discount Calculation</value>
+    </labels>
+    <labels>
+        <fullName>Proforma_Invoice</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Proforma Invoice</shortDescription>
+        <value>PROFORMA INVOICE</value>
+    </labels>
+    <labels>
+        <fullName>Propel_Bank_Account_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Propel Bank Account Number</shortDescription>
+        <value>50200008273820</value>
+    </labels>
+    <labels>
+        <fullName>Propel_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Propel Name</shortDescription>
+        <value>PROPEL INDUSTRIES PRIVATE LIMITED</value>
+    </labels>
+    <labels>
+        <fullName>Propel_Scope</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Propel Scope</shortDescription>
+        <value>PROPEL SCOPE</value>
+    </labels>
+    <labels>
+        <fullName>Propel_latitude</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Propel_latitude</shortDescription>
+        <value>11.031682848454714</value>
+    </labels>
+    <labels>
+        <fullName>Propel_longitude</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Propel_longitude</shortDescription>
+        <value>77.14442901064841</value>
+    </labels>
+    <labels>
+        <fullName>Quantity</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quantity</shortDescription>
+        <value>Quantity</value>
+    </labels>
+    <labels>
+        <fullName>Quotation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quotation</shortDescription>
+        <value>QUOTATION</value>
+    </labels>
+    <labels>
+        <fullName>Quote_Number</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quote Number</shortDescription>
+        <value>QUOTE NUMBER</value>
+    </labels>
+    <labels>
+        <fullName>Quote_PDF_Saved</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quote PDF Saved</shortDescription>
+        <value>Quote PDF Saved</value>
+    </labels>
+    <labels>
+        <fullName>RATE</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RATE</shortDescription>
+        <value>RATE</value>
+    </labels>
+    <labels>
+        <fullName>SAP_Environment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SAP Environment</shortDescription>
+        <value>SBX</value>
+    </labels>
+    <labels>
+        <fullName>SIGNATURE_OF_CUSTOMER</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SIGNATURE OF CUSTOMER</shortDescription>
+        <value>SIGNATURE OF CUSTOMER</value>
+    </labels>
+    <labels>
+        <fullName>SL_No</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SL No.</shortDescription>
+        <value>SL No.</value>
+    </labels>
+    <labels>
+        <fullName>Save_and_Email_Order</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Save and Email Order</shortDescription>
+        <value>Save and Email Proforma Invoice</value>
+    </labels>
+    <labels>
+        <fullName>Save_and_Email_Quote</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Save and Email Quote</shortDescription>
+        <value>Save and Email Quote</value>
+    </labels>
+    <labels>
+        <fullName>Save_to_Order</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Save to Order</shortDescription>
+        <value>Save to Proforma Invoice</value>
+    </labels>
+    <labels>
+        <fullName>Save_to_Quote</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Save to Quote</shortDescription>
+        <value>Save to Quote</value>
+    </labels>
+    <labels>
+        <fullName>Service_Visit_Report_Sent</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Service Visit Report Sent</shortDescription>
+        <value>Service Visit Report Sent Successfully.</value>
+    </labels>
+    <labels>
+        <fullName>Seva_Email</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Seva Email</shortDescription>
+        <value>seva@propelind.com</value>
+    </labels>
+    <labels>
+        <fullName>Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Signature</shortDescription>
+        <value>Signature</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Success</value>
+    </labels>
+    <labels>
+        <fullName>Success_Msg</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Msg</shortDescription>
+        <value>Success</value>
+    </labels>
+    <labels>
+        <fullName>TCS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TCS</shortDescription>
+        <value>TCS</value>
+    </labels>
+    <labels>
+        <fullName>TCS_Value</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TCS Value:</shortDescription>
+        <value>TCS Value:</value>
+    </labels>
+    <labels>
+        <fullName>TO</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TO:</shortDescription>
+        <value>TO:</value>
+    </labels>
+    <labels>
+        <fullName>TRAINEE_NAME</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TRAINEE NAME</shortDescription>
+        <value>TRAINEE NAME</value>
+    </labels>
+    <labels>
+        <fullName>TRAINER_ENGINEER_NAME</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TRAINER/ ENGINEER NAME</shortDescription>
+        <value>TRAINER/ ENGINEER NAME</value>
+    </labels>
+    <labels>
+        <fullName>TRAINING_DATE_FROM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TRAINING DATE FROM</shortDescription>
+        <value>TRAINING DATE FROM</value>
+    </labels>
+    <labels>
+        <fullName>TYPE_OF_PLANT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TYPE OF PLANT</shortDescription>
+        <value>TYPE OF PLANT</value>
+    </labels>
+    <labels>
+        <fullName>Total_Amount</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Total Amount</shortDescription>
+        <value>TOTAL AMOUNT</value>
+    </labels>
+    <labels>
+        <fullName>Training_Report_Sent</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Training Report Sent</shortDescription>
+        <value>Training Report Sent Successfully</value>
+    </labels>
+    <labels>
+        <fullName>TranspTortation_Value</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Transportation Value</shortDescription>
+        <value>Transportation Value</value>
+    </labels>
+    <labels>
+        <fullName>Transportation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Transportation</shortDescription>
+        <value>TRANSPORTATION</value>
+    </labels>
+    <labels>
+        <fullName>Type_Of_Account</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Type Of Account</shortDescription>
+        <value>TYPE OF ACCOUNT</value>
+    </labels>
+    <labels>
+        <fullName>UOM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UOM</shortDescription>
+        <value>UOM</value>
+    </labels>
+    <labels>
+        <fullName>Validity</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Validity</shortDescription>
+        <value>VALIDITY</value>
+    </labels>
+    <labels>
+        <fullName>Value</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Value</shortDescription>
+        <value>Value</value>
+    </labels>
+    <labels>
+        <fullName>WHATSAPPACCESSTOKEN</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>WHATSAPPACCESSTOKEN</shortDescription>
+        <value>EAALkvwXPrl4BO4oEeIgPuHVs0QoWgx57qOaFUndcZBE78LzFsLCZAb9NqTTuWWkri06oPvMlVswnQSoRLZAehyLWZAio2pGx1t44VHzZAgR1yD5pUlWob3QngOsRxI2lNci8ZCB2nw4RyeefRfoBO81n25E1HgZBZCmjofjomqAh9xyrPMm9Dol7ILRA62lyX9Xi0AZDZD</value>
+    </labels>
+    <labels>
+        <fullName>WHATSAPPSECRET</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>WHATSAPPSECRET</shortDescription>
+        <value>8e5d3ad5a3f6189e5b8fea217486f0b3</value>
+    </labels>
+    <labels>
+        <fullName>disclaimer_1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disclaimer 1</shortDescription>
+        <value>ANY DIFFERENCE IN DUTY &amp; TAXES WILL BE UNDER BUYER A/C.</value>
+    </labels>
+    <labels>
+        <fullName>disclaimer_2</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Disclaimer 2</shortDescription>
+        <value>Certified that the particulars given above are true and correct and the amount indicated represents the price actually charged and that there is no flow of additional consideration directly or indirectly from the buyer.
+
+Note: Propel shall be supplying part of project materials from Its branches/from its supplier end directly for easy transportation against
+your purchase order on Propel. We request NOT TO ACCOUNT Propel&apos;s supplier bills if it is sent to you by mistake to avoid GST duplication. You are
+requested to account only Propel Involces&quot;.Sales Invoices will be raised as per loading methodology/ Vehicle allotment. If there is ambiguity / Duplication/ Error In the PI,Please call us for rectification.
+NOTE : TCS Applicable from 01.10.2020</value>
+    </labels>
+    <labels>
+        <fullName>order_PDF_Saved</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order PDF Saved</shortDescription>
+        <value>Order PDF Saved</value>
+    </labels>
+</CustomLabels>

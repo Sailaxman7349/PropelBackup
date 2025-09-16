@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Activity Category --></label>
+    <name>Activity_Category__c</name>
+    <picklistValues>
+        <masterLabel>Builders Association</masterLabel>
+        <translation><!-- Builders Association --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Builders Association - Call</masterLabel>
+        <translation><!-- Builders Association - Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Crushers Association</masterLabel>
+        <translation><!-- Crushers Association --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer - Call</masterLabel>
+        <translation><!-- Customer - Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer - Visit</masterLabel>
+        <translation><!-- Customer - Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DIC</masterLabel>
+        <translation><!-- DIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealers Office</masterLabel>
+        <translation><!-- Dealers Office --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financiers</masterLabel>
+        <translation><!-- Financiers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financiers - Call</masterLabel>
+        <translation><!-- Financiers - Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Head Office Visit</masterLabel>
+        <translation><!-- Head Office Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home Telecalling</masterLabel>
+        <translation><!-- Home Telecalling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leave</masterLabel>
+        <translation><!-- Leave --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining Office</masterLabel>
+        <translation><!-- Mining Office --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ministry Of Commerce - Call</masterLabel>
+        <translation><!-- Ministry Of Commerce - Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ministry of Commerce</masterLabel>
+        <translation><!-- Ministry of Commerce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pollution Board</masterLabel>
+        <translation><!-- Pollution Board --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pollution Board - Call</masterLabel>
+        <translation><!-- Pollution Board - Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Promotional Activity</masterLabel>
+        <translation><!-- Promotional Activity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Training</masterLabel>
+        <translation><!-- Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel</masterLabel>
+        <translation><!-- Travel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virtual Meeting</masterLabel>
+        <translation><!-- Virtual Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Week Off</masterLabel>
+        <translation><!-- Week Off --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Work From Home</masterLabel>
+        <translation><!-- Work From Home --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

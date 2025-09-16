@@ -1,0 +1,3041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Shipping City --></label>
+    <name>Shipping_City__c</name>
+    <picklistValues>
+        <masterLabel>Adilabad</masterLabel>
+        <translation><!-- Adilabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agar Malwa</masterLabel>
+        <translation><!-- Agar Malwa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agra</masterLabel>
+        <translation><!-- Agra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ahmedabad</masterLabel>
+        <translation><!-- Ahmedabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ahmednagar</masterLabel>
+        <translation><!-- Ahmednagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aizawl</masterLabel>
+        <translation><!-- Aizawl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ajmer</masterLabel>
+        <translation><!-- Ajmer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Akola</masterLabel>
+        <translation><!-- Akola --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alappuzha</masterLabel>
+        <translation><!-- Alappuzha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aligarh</masterLabel>
+        <translation><!-- Aligarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alipurduar</masterLabel>
+        <translation><!-- Alipurduar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alirajpur</masterLabel>
+        <translation><!-- Alirajpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alluri Sitarama Raju</masterLabel>
+        <translation><!-- Alluri Sitarama Raju --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Almora</masterLabel>
+        <translation><!-- Almora --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alwar</masterLabel>
+        <translation><!-- Alwar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ambala</masterLabel>
+        <translation><!-- Ambala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ambedkar Nagar</masterLabel>
+        <translation><!-- Ambedkar Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amethi</masterLabel>
+        <translation><!-- Amethi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amravati</masterLabel>
+        <translation><!-- Amravati --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amreli</masterLabel>
+        <translation><!-- Amreli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amritsar</masterLabel>
+        <translation><!-- Amritsar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amroha</masterLabel>
+        <translation><!-- Amroha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anakapalli</masterLabel>
+        <translation><!-- Anakapalli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anand</masterLabel>
+        <translation><!-- Anand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anantapur</masterLabel>
+        <translation><!-- Anantapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anantnag</masterLabel>
+        <translation><!-- Anantnag --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Angul</masterLabel>
+        <translation><!-- Angul --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anjaw</masterLabel>
+        <translation><!-- Anjaw --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Annamaya</masterLabel>
+        <translation><!-- Annamaya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anuppur</masterLabel>
+        <translation><!-- Anuppur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Araria</masterLabel>
+        <translation><!-- Araria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aravalli</masterLabel>
+        <translation><!-- Aravalli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ariyalur</masterLabel>
+        <translation><!-- Ariyalur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arwal</masterLabel>
+        <translation><!-- Arwal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ashoknagar</masterLabel>
+        <translation><!-- Ashoknagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Auraiya</masterLabel>
+        <translation><!-- Auraiya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aurangabad</masterLabel>
+        <translation><!-- Aurangabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ayodhya</masterLabel>
+        <translation><!-- Ayodhya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Azamgarh</masterLabel>
+        <translation><!-- Azamgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bagalkot</masterLabel>
+        <translation><!-- Bagalkot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bageshwar</masterLabel>
+        <translation><!-- Bageshwar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baghpat</masterLabel>
+        <translation><!-- Baghpat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bahraich</masterLabel>
+        <translation><!-- Bahraich --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baksa</masterLabel>
+        <translation><!-- Baksa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balaghat</masterLabel>
+        <translation><!-- Balaghat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balangir</masterLabel>
+        <translation><!-- Balangir --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balasore</masterLabel>
+        <translation><!-- Balasore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ballia</masterLabel>
+        <translation><!-- Ballia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balod</masterLabel>
+        <translation><!-- Balod --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baloda Bazar</masterLabel>
+        <translation><!-- Baloda Bazar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balrampur</masterLabel>
+        <translation><!-- Balrampur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banaskantha</masterLabel>
+        <translation><!-- Banaskantha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banda</masterLabel>
+        <translation><!-- Banda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bandipora</masterLabel>
+        <translation><!-- Bandipora --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bangalore Rural</masterLabel>
+        <translation><!-- Bangalore Rural --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bangalore Urban</masterLabel>
+        <translation><!-- Bangalore Urban --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banka</masterLabel>
+        <translation><!-- Banka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bankura</masterLabel>
+        <translation><!-- Bankura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Banswara</masterLabel>
+        <translation><!-- Banswara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bapatla</masterLabel>
+        <translation><!-- Bapatla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barabanki</masterLabel>
+        <translation><!-- Barabanki --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baramulla</masterLabel>
+        <translation><!-- Baramulla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baran</masterLabel>
+        <translation><!-- Baran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bareilly</masterLabel>
+        <translation><!-- Bareilly --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bargarh</masterLabel>
+        <translation><!-- Bargarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barmer</masterLabel>
+        <translation><!-- Barmer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barnala</masterLabel>
+        <translation><!-- Barnala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barpeta</masterLabel>
+        <translation><!-- Barpeta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barwani</masterLabel>
+        <translation><!-- Barwani --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bastar</masterLabel>
+        <translation><!-- Bastar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basti</masterLabel>
+        <translation><!-- Basti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bathinda</masterLabel>
+        <translation><!-- Bathinda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Beed</masterLabel>
+        <translation><!-- Beed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Begusarai</masterLabel>
+        <translation><!-- Begusarai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Belgaum</masterLabel>
+        <translation><!-- Belgaum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bellary</masterLabel>
+        <translation><!-- Bellary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bemetara</masterLabel>
+        <translation><!-- Bemetara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Betul</masterLabel>
+        <translation><!-- Betul --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhadohi</masterLabel>
+        <translation><!-- Bhadohi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhadradri Kothagudem</masterLabel>
+        <translation><!-- Bhadradri Kothagudem --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhadrak</masterLabel>
+        <translation><!-- Bhadrak --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhagalpur</masterLabel>
+        <translation><!-- Bhagalpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhandara</masterLabel>
+        <translation><!-- Bhandara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bharatpur</masterLabel>
+        <translation><!-- Bharatpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bharuch</masterLabel>
+        <translation><!-- Bharuch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhavnagar</masterLabel>
+        <translation><!-- Bhavnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhilwara</masterLabel>
+        <translation><!-- Bhilwara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhind</masterLabel>
+        <translation><!-- Bhind --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhiwani</masterLabel>
+        <translation><!-- Bhiwani --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhojpur</masterLabel>
+        <translation><!-- Bhojpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bhopal</masterLabel>
+        <translation><!-- Bhopal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bidar</masterLabel>
+        <translation><!-- Bidar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bijapur</masterLabel>
+        <translation><!-- Bijapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bijnor</masterLabel>
+        <translation><!-- Bijnor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bikaner</masterLabel>
+        <translation><!-- Bikaner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bilaspur</masterLabel>
+        <translation><!-- Bilaspur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Birbhum</masterLabel>
+        <translation><!-- Birbhum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bishnupur</masterLabel>
+        <translation><!-- Bishnupur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bokaro</masterLabel>
+        <translation><!-- Bokaro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bongaigaon</masterLabel>
+        <translation><!-- Bongaigaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Botad</masterLabel>
+        <translation><!-- Botad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Boudh</masterLabel>
+        <translation><!-- Boudh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Budaun</masterLabel>
+        <translation><!-- Budaun --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Budgam</masterLabel>
+        <translation><!-- Budgam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bulandshahr</masterLabel>
+        <translation><!-- Bulandshahr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Buldhana</masterLabel>
+        <translation><!-- Buldhana --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bundi</masterLabel>
+        <translation><!-- Bundi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Burhanpur</masterLabel>
+        <translation><!-- Burhanpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Buxar</masterLabel>
+        <translation><!-- Buxar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cachar</masterLabel>
+        <translation><!-- Cachar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Central Delhi</masterLabel>
+        <translation><!-- Central Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chachaura</masterLabel>
+        <translation><!-- Chachaura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chamarajanagar</masterLabel>
+        <translation><!-- Chamarajanagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chamba</masterLabel>
+        <translation><!-- Chamba --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chamoli</masterLabel>
+        <translation><!-- Chamoli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Champawat</masterLabel>
+        <translation><!-- Champawat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Champhai</masterLabel>
+        <translation><!-- Champhai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chandauli</masterLabel>
+        <translation><!-- Chandauli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chandel</masterLabel>
+        <translation><!-- Chandel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chandigarh</masterLabel>
+        <translation><!-- Chandigarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chandrapur</masterLabel>
+        <translation><!-- Chandrapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Changlang</masterLabel>
+        <translation><!-- Changlang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Charaideo</masterLabel>
+        <translation><!-- Charaideo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Charkhi Dadri</masterLabel>
+        <translation><!-- Charkhi Dadri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chatra</masterLabel>
+        <translation><!-- Chatra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chengalpattu</masterLabel>
+        <translation><!-- Chengalpattu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chennai</masterLabel>
+        <translation><!-- Chennai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chhatarpur</masterLabel>
+        <translation><!-- Chhatarpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chhindwara</masterLabel>
+        <translation><!-- Chhindwara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chhota Udaipur</masterLabel>
+        <translation><!-- Chhota Udaipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chikkaballapur</masterLabel>
+        <translation><!-- Chikkaballapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chikkamagaluru</masterLabel>
+        <translation><!-- Chikkamagaluru --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chirang</masterLabel>
+        <translation><!-- Chirang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chitradurga</masterLabel>
+        <translation><!-- Chitradurga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chitrakoot</masterLabel>
+        <translation><!-- Chitrakoot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chittoor</masterLabel>
+        <translation><!-- Chittoor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chittorgarh</masterLabel>
+        <translation><!-- Chittorgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chumukedima</masterLabel>
+        <translation><!-- Chumukedima --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Churachandpur</masterLabel>
+        <translation><!-- Churachandpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Churu</masterLabel>
+        <translation><!-- Churu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coimbatore</masterLabel>
+        <translation><!-- Coimbatore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cooch Behar</masterLabel>
+        <translation><!-- Cooch Behar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cuddalore</masterLabel>
+        <translation><!-- Cuddalore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cuttack</masterLabel>
+        <translation><!-- Cuttack --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dadra and Nagar Haveli</masterLabel>
+        <translation><!-- Dadra and Nagar Haveli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dahod</masterLabel>
+        <translation><!-- Dahod --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dakshin Dinajpur</masterLabel>
+        <translation><!-- Dakshin Dinajpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dakshina Kannada</masterLabel>
+        <translation><!-- Dakshina Kannada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daman</masterLabel>
+        <translation><!-- Daman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Damoh</masterLabel>
+        <translation><!-- Damoh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dang</masterLabel>
+        <translation><!-- Dang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dantewada</masterLabel>
+        <translation><!-- Dantewada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Darbhanga</masterLabel>
+        <translation><!-- Darbhanga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Darjeeling</masterLabel>
+        <translation><!-- Darjeeling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Darrang</masterLabel>
+        <translation><!-- Darrang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Datia</masterLabel>
+        <translation><!-- Datia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dausa</masterLabel>
+        <translation><!-- Dausa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Davanagere</masterLabel>
+        <translation><!-- Davanagere --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Debagarh</masterLabel>
+        <translation><!-- Debagarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dehradun</masterLabel>
+        <translation><!-- Dehradun --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deoghar</masterLabel>
+        <translation><!-- Deoghar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deoria</masterLabel>
+        <translation><!-- Deoria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Devbhoomi Dwarka</masterLabel>
+        <translation><!-- Devbhoomi Dwarka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dewas</masterLabel>
+        <translation><!-- Dewas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhalai</masterLabel>
+        <translation><!-- Dhalai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhamtari</masterLabel>
+        <translation><!-- Dhamtari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhanbad</masterLabel>
+        <translation><!-- Dhanbad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhar</masterLabel>
+        <translation><!-- Dhar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dharmapuri</masterLabel>
+        <translation><!-- Dharmapuri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dharwad</masterLabel>
+        <translation><!-- Dharwad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhemaji</masterLabel>
+        <translation><!-- Dhemaji --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhenkanal</masterLabel>
+        <translation><!-- Dhenkanal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dholpur</masterLabel>
+        <translation><!-- Dholpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhubri</masterLabel>
+        <translation><!-- Dhubri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dhule</masterLabel>
+        <translation><!-- Dhule --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dibang Valley</masterLabel>
+        <translation><!-- Dibang Valley --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dibrugarh</masterLabel>
+        <translation><!-- Dibrugarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dima Hasao</masterLabel>
+        <translation><!-- Dima Hasao --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dimapur</masterLabel>
+        <translation><!-- Dimapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dindigul</masterLabel>
+        <translation><!-- Dindigul --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dindori</masterLabel>
+        <translation><!-- Dindori --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Diu</masterLabel>
+        <translation><!-- Diu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Doda</masterLabel>
+        <translation><!-- Doda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dumka</masterLabel>
+        <translation><!-- Dumka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dungarpur</masterLabel>
+        <translation><!-- Dungarpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Durg</masterLabel>
+        <translation><!-- Durg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Champaran</masterLabel>
+        <translation><!-- East Champaran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Delhi</masterLabel>
+        <translation><!-- East Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Garo Hills</masterLabel>
+        <translation><!-- East Garo Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Godavari</masterLabel>
+        <translation><!-- East Godavari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Jaintia Hills</masterLabel>
+        <translation><!-- East Jaintia Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Kameng</masterLabel>
+        <translation><!-- East Kameng --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Khasi Hills</masterLabel>
+        <translation><!-- East Khasi Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Siang</masterLabel>
+        <translation><!-- East Siang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Sikkim</masterLabel>
+        <translation><!-- East Sikkim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>East Singhbhum</masterLabel>
+        <translation><!-- East Singhbhum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eluru</masterLabel>
+        <translation><!-- Eluru --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ernakulam</masterLabel>
+        <translation><!-- Ernakulam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Erode</masterLabel>
+        <translation><!-- Erode --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Etah</masterLabel>
+        <translation><!-- Etah --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Etawah</masterLabel>
+        <translation><!-- Etawah --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Faridabad</masterLabel>
+        <translation><!-- Faridabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Faridkot</masterLabel>
+        <translation><!-- Faridkot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Farrukhabad</masterLabel>
+        <translation><!-- Farrukhabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fatehabad</masterLabel>
+        <translation><!-- Fatehabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fatehgarh Sahib</masterLabel>
+        <translation><!-- Fatehgarh Sahib --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fatehpur</masterLabel>
+        <translation><!-- Fatehpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fazilka</masterLabel>
+        <translation><!-- Fazilka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Firozabad</masterLabel>
+        <translation><!-- Firozabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Firozpur</masterLabel>
+        <translation><!-- Firozpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gadag</masterLabel>
+        <translation><!-- Gadag --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gadchiroli</masterLabel>
+        <translation><!-- Gadchiroli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gajapati</masterLabel>
+        <translation><!-- Gajapati --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ganderbal</masterLabel>
+        <translation><!-- Ganderbal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gandhinagar</masterLabel>
+        <translation><!-- Gandhinagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ganjam</masterLabel>
+        <translation><!-- Ganjam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Garhwa</masterLabel>
+        <translation><!-- Garhwa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gariaband</masterLabel>
+        <translation><!-- Gariaband --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gaurela Pendra Marwahi</masterLabel>
+        <translation><!-- Gaurela Pendra Marwahi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gautam Buddha Nagar</masterLabel>
+        <translation><!-- Gautam Buddha Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gaya</masterLabel>
+        <translation><!-- Gaya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ghaziabad</masterLabel>
+        <translation><!-- Ghaziabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ghazipur</masterLabel>
+        <translation><!-- Ghazipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gir Somnath</masterLabel>
+        <translation><!-- Gir Somnath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Giridih</masterLabel>
+        <translation><!-- Giridih --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Goalpara</masterLabel>
+        <translation><!-- Goalpara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Godda</masterLabel>
+        <translation><!-- Godda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Golaghat</masterLabel>
+        <translation><!-- Golaghat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gomati</masterLabel>
+        <translation><!-- Gomati --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gonda</masterLabel>
+        <translation><!-- Gonda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gondia</masterLabel>
+        <translation><!-- Gondia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gopalganj</masterLabel>
+        <translation><!-- Gopalganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gorakhpur</masterLabel>
+        <translation><!-- Gorakhpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gumla</masterLabel>
+        <translation><!-- Gumla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guna</masterLabel>
+        <translation><!-- Guna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guntur</masterLabel>
+        <translation><!-- Guntur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gurdaspur</masterLabel>
+        <translation><!-- Gurdaspur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gurugram</masterLabel>
+        <translation><!-- Gurugram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gwalior</masterLabel>
+        <translation><!-- Gwalior --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hailakandi</masterLabel>
+        <translation><!-- Hailakandi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hamirpur</masterLabel>
+        <translation><!-- Hamirpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hanamkonda</masterLabel>
+        <translation><!-- Hanamkonda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hanumangarh</masterLabel>
+        <translation><!-- Hanumangarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hapur</masterLabel>
+        <translation><!-- Hapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Harda</masterLabel>
+        <translation><!-- Harda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hardoi</masterLabel>
+        <translation><!-- Hardoi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Haridwar</masterLabel>
+        <translation><!-- Haridwar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hassan</masterLabel>
+        <translation><!-- Hassan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hathras</masterLabel>
+        <translation><!-- Hathras --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Haveri</masterLabel>
+        <translation><!-- Haveri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hazaribagh</masterLabel>
+        <translation><!-- Hazaribagh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hingoli</masterLabel>
+        <translation><!-- Hingoli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hisar</masterLabel>
+        <translation><!-- Hisar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hnahthial</masterLabel>
+        <translation><!-- Hnahthial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hooghly</masterLabel>
+        <translation><!-- Hooghly --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hoshangabad</masterLabel>
+        <translation><!-- Hoshangabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hoshiarpur</masterLabel>
+        <translation><!-- Hoshiarpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Howrah</masterLabel>
+        <translation><!-- Howrah --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyderabad</masterLabel>
+        <translation><!-- Hyderabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Idukki</masterLabel>
+        <translation><!-- Idukki --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Imphal East</masterLabel>
+        <translation><!-- Imphal East --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Imphal West</masterLabel>
+        <translation><!-- Imphal West --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indore</masterLabel>
+        <translation><!-- Indore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jabalpur</masterLabel>
+        <translation><!-- Jabalpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jagatsinghpur</masterLabel>
+        <translation><!-- Jagatsinghpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jagtial</masterLabel>
+        <translation><!-- Jagtial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jaipur</masterLabel>
+        <translation><!-- Jaipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jaisalmer</masterLabel>
+        <translation><!-- Jaisalmer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jajpur</masterLabel>
+        <translation><!-- Jajpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalandhar</masterLabel>
+        <translation><!-- Jalandhar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalaun</masterLabel>
+        <translation><!-- Jalaun --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalgaon</masterLabel>
+        <translation><!-- Jalgaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalna</masterLabel>
+        <translation><!-- Jalna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalore</masterLabel>
+        <translation><!-- Jalore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jalpaiguri</masterLabel>
+        <translation><!-- Jalpaiguri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jammu</masterLabel>
+        <translation><!-- Jammu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jamnagar</masterLabel>
+        <translation><!-- Jamnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jamtara</masterLabel>
+        <translation><!-- Jamtara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jamui</masterLabel>
+        <translation><!-- Jamui --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jangaon</masterLabel>
+        <translation><!-- Jangaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Janjgir Champa</masterLabel>
+        <translation><!-- Janjgir Champa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jashpur</masterLabel>
+        <translation><!-- Jashpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jaunpur</masterLabel>
+        <translation><!-- Jaunpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jayashankar</masterLabel>
+        <translation><!-- Jayashankar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jehanabad</masterLabel>
+        <translation><!-- Jehanabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhabua</masterLabel>
+        <translation><!-- Jhabua --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhajjar</masterLabel>
+        <translation><!-- Jhajjar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhalawar</masterLabel>
+        <translation><!-- Jhalawar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhansi</masterLabel>
+        <translation><!-- Jhansi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhargram</masterLabel>
+        <translation><!-- Jhargram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jharsuguda</masterLabel>
+        <translation><!-- Jharsuguda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jhunjhunu</masterLabel>
+        <translation><!-- Jhunjhunu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jind</masterLabel>
+        <translation><!-- Jind --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jiribam</masterLabel>
+        <translation><!-- Jiribam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jodhpur</masterLabel>
+        <translation><!-- Jodhpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jogulamba</masterLabel>
+        <translation><!-- Jogulamba --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jorhat</masterLabel>
+        <translation><!-- Jorhat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Junagadh</masterLabel>
+        <translation><!-- Junagadh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kabirdham</masterLabel>
+        <translation><!-- Kabirdham --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kadapa</masterLabel>
+        <translation><!-- Kadapa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kaimur</masterLabel>
+        <translation><!-- Kaimur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kaithal</masterLabel>
+        <translation><!-- Kaithal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kakching</masterLabel>
+        <translation><!-- Kakching --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kakinada</masterLabel>
+        <translation><!-- Kakinada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kalaburagi</masterLabel>
+        <translation><!-- Kalaburagi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kalahandi</masterLabel>
+        <translation><!-- Kalahandi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kalimpong</masterLabel>
+        <translation><!-- Kalimpong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kallakurichi</masterLabel>
+        <translation><!-- Kallakurichi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kamareddy</masterLabel>
+        <translation><!-- Kamareddy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kamjong</masterLabel>
+        <translation><!-- Kamjong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kamle</masterLabel>
+        <translation><!-- Kamle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kamrup Metropolitan</masterLabel>
+        <translation><!-- Kamrup Metropolitan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kamrup Rural</masterLabel>
+        <translation><!-- Kamrup Rural --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kanchipuram</masterLabel>
+        <translation><!-- Kanchipuram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kandhamal</masterLabel>
+        <translation><!-- Kandhamal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kangpokpi</masterLabel>
+        <translation><!-- Kangpokpi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kangra</masterLabel>
+        <translation><!-- Kangra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kanker</masterLabel>
+        <translation><!-- Kanker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kannauj</masterLabel>
+        <translation><!-- Kannauj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kannur</masterLabel>
+        <translation><!-- Kannur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kanpur Dehat</masterLabel>
+        <translation><!-- Kanpur Dehat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kanpur Nagar</masterLabel>
+        <translation><!-- Kanpur Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kanyakumari</masterLabel>
+        <translation><!-- Kanyakumari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kapurthala</masterLabel>
+        <translation><!-- Kapurthala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karaikal</masterLabel>
+        <translation><!-- Karaikal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karauli</masterLabel>
+        <translation><!-- Karauli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karbi Anglong</masterLabel>
+        <translation><!-- Karbi Anglong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kargil</masterLabel>
+        <translation><!-- Kargil --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karimganj</masterLabel>
+        <translation><!-- Karimganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karimnagar</masterLabel>
+        <translation><!-- Karimnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karnal</masterLabel>
+        <translation><!-- Karnal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karur</masterLabel>
+        <translation><!-- Karur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kasaragod</masterLabel>
+        <translation><!-- Kasaragod --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kasganj</masterLabel>
+        <translation><!-- Kasganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kathua</masterLabel>
+        <translation><!-- Kathua --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Katihar</masterLabel>
+        <translation><!-- Katihar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Katni</masterLabel>
+        <translation><!-- Katni --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kaushambi</masterLabel>
+        <translation><!-- Kaushambi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kendrapara</masterLabel>
+        <translation><!-- Kendrapara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kendujhar</masterLabel>
+        <translation><!-- Kendujhar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khagaria</masterLabel>
+        <translation><!-- Khagaria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khairagarh</masterLabel>
+        <translation><!-- Khairagarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khammam</masterLabel>
+        <translation><!-- Khammam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khandwa</masterLabel>
+        <translation><!-- Khandwa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khargone</masterLabel>
+        <translation><!-- Khargone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khawzawl</masterLabel>
+        <translation><!-- Khawzawl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kheda</masterLabel>
+        <translation><!-- Kheda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khordha</masterLabel>
+        <translation><!-- Khordha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khowai</masterLabel>
+        <translation><!-- Khowai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Khunti</masterLabel>
+        <translation><!-- Khunti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kinnaur</masterLabel>
+        <translation><!-- Kinnaur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kiphire</masterLabel>
+        <translation><!-- Kiphire --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kishanganj</masterLabel>
+        <translation><!-- Kishanganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kishtwar</masterLabel>
+        <translation><!-- Kishtwar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kodagu</masterLabel>
+        <translation><!-- Kodagu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Koderma</masterLabel>
+        <translation><!-- Koderma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kohima</masterLabel>
+        <translation><!-- Kohima --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kokrajhar</masterLabel>
+        <translation><!-- Kokrajhar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kolar</masterLabel>
+        <translation><!-- Kolar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kolasib</masterLabel>
+        <translation><!-- Kolasib --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kolhapur</masterLabel>
+        <translation><!-- Kolhapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kolkata</masterLabel>
+        <translation><!-- Kolkata --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kollam</masterLabel>
+        <translation><!-- Kollam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Komaram Bheem</masterLabel>
+        <translation><!-- Komaram Bheem --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Konaseema</masterLabel>
+        <translation><!-- Konaseema --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kondagaon</masterLabel>
+        <translation><!-- Kondagaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Koppal</masterLabel>
+        <translation><!-- Koppal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Koraput</masterLabel>
+        <translation><!-- Koraput --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Korba</masterLabel>
+        <translation><!-- Korba --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Koriya</masterLabel>
+        <translation><!-- Koriya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kota</masterLabel>
+        <translation><!-- Kota --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kottayam</masterLabel>
+        <translation><!-- Kottayam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kozhikode</masterLabel>
+        <translation><!-- Kozhikode --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kra Daadi</masterLabel>
+        <translation><!-- Kra Daadi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Krishna</masterLabel>
+        <translation><!-- Krishna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Krishnagiri</masterLabel>
+        <translation><!-- Krishnagiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kulgam</masterLabel>
+        <translation><!-- Kulgam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kullu</masterLabel>
+        <translation><!-- Kullu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kupwara</masterLabel>
+        <translation><!-- Kupwara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kurnool</masterLabel>
+        <translation><!-- Kurnool --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kurukshetra</masterLabel>
+        <translation><!-- Kurukshetra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kurung Kumey</masterLabel>
+        <translation><!-- Kurung Kumey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kushinagar</masterLabel>
+        <translation><!-- Kushinagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kutch</masterLabel>
+        <translation><!-- Kutch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lahaul Spiti</masterLabel>
+        <translation><!-- Lahaul Spiti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lakhimpur</masterLabel>
+        <translation><!-- Lakhimpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lakhimpur Kheri</masterLabel>
+        <translation><!-- Lakhimpur Kheri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lakhisarai</masterLabel>
+        <translation><!-- Lakhisarai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lakshadweep</masterLabel>
+        <translation><!-- Lakshadweep --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lalitpur</masterLabel>
+        <translation><!-- Lalitpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Latehar</masterLabel>
+        <translation><!-- Latehar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Latur</masterLabel>
+        <translation><!-- Latur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lawngtlai</masterLabel>
+        <translation><!-- Lawngtlai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leh</masterLabel>
+        <translation><!-- Leh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lepa Rada</masterLabel>
+        <translation><!-- Lepa Rada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lohardaga</masterLabel>
+        <translation><!-- Lohardaga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lohit</masterLabel>
+        <translation><!-- Lohit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Longding</masterLabel>
+        <translation><!-- Longding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Longleng</masterLabel>
+        <translation><!-- Longleng --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lower Dibang Valley</masterLabel>
+        <translation><!-- Lower Dibang Valley --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lower Siang</masterLabel>
+        <translation><!-- Lower Siang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lower Subansiri</masterLabel>
+        <translation><!-- Lower Subansiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucknow</masterLabel>
+        <translation><!-- Lucknow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ludhiana</masterLabel>
+        <translation><!-- Ludhiana --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lunglei</masterLabel>
+        <translation><!-- Lunglei --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Madhepura</masterLabel>
+        <translation><!-- Madhepura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Madhubani</masterLabel>
+        <translation><!-- Madhubani --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Madurai</masterLabel>
+        <translation><!-- Madurai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahabubabad</masterLabel>
+        <translation><!-- Mahabubabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maharajganj</masterLabel>
+        <translation><!-- Maharajganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahasamund</masterLabel>
+        <translation><!-- Mahasamund --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahbubnagar</masterLabel>
+        <translation><!-- Mahbubnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahe</masterLabel>
+        <translation><!-- Mahe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahendragarh</masterLabel>
+        <translation><!-- Mahendragarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahisagar</masterLabel>
+        <translation><!-- Mahisagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mahoba</masterLabel>
+        <translation><!-- Mahoba --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maihar</masterLabel>
+        <translation><!-- Maihar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mainpuri</masterLabel>
+        <translation><!-- Mainpuri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mairang</masterLabel>
+        <translation><!-- Mairang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Majuli</masterLabel>
+        <translation><!-- Majuli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malappuram</masterLabel>
+        <translation><!-- Malappuram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malda</masterLabel>
+        <translation><!-- Malda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malerkotla</masterLabel>
+        <translation><!-- Malerkotla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malkangiri</masterLabel>
+        <translation><!-- Malkangiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mamit</masterLabel>
+        <translation><!-- Mamit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mancherial</masterLabel>
+        <translation><!-- Mancherial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandi</masterLabel>
+        <translation><!-- Mandi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandla</masterLabel>
+        <translation><!-- Mandla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandsaur</masterLabel>
+        <translation><!-- Mandsaur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mandya</masterLabel>
+        <translation><!-- Mandya --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manendragarh</masterLabel>
+        <translation><!-- Manendragarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mansa</masterLabel>
+        <translation><!-- Mansa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manyam</masterLabel>
+        <translation><!-- Manyam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mathura</masterLabel>
+        <translation><!-- Mathura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mau</masterLabel>
+        <translation><!-- Mau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mayiladuthurai</masterLabel>
+        <translation><!-- Mayiladuthurai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mayurbhanj</masterLabel>
+        <translation><!-- Mayurbhanj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medak</masterLabel>
+        <translation><!-- Medak --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medchal Malkajgiri</masterLabel>
+        <translation><!-- Medchal Malkajgiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meerut</masterLabel>
+        <translation><!-- Meerut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mehsana</masterLabel>
+        <translation><!-- Mehsana --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mirzapur</masterLabel>
+        <translation><!-- Mirzapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Moga</masterLabel>
+        <translation><!-- Moga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mohali</masterLabel>
+        <translation><!-- Mohali --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mohla Manpur</masterLabel>
+        <translation><!-- Mohla Manpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mokokchung</masterLabel>
+        <translation><!-- Mokokchung --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mon</masterLabel>
+        <translation><!-- Mon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Moradabad</masterLabel>
+        <translation><!-- Moradabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Morbi</masterLabel>
+        <translation><!-- Morbi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Morena</masterLabel>
+        <translation><!-- Morena --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Morigaon</masterLabel>
+        <translation><!-- Morigaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muktsar</masterLabel>
+        <translation><!-- Muktsar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mulugu</masterLabel>
+        <translation><!-- Mulugu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mumbai City</masterLabel>
+        <translation><!-- Mumbai City --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mumbai Suburban</masterLabel>
+        <translation><!-- Mumbai Suburban --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mungeli</masterLabel>
+        <translation><!-- Mungeli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Munger</masterLabel>
+        <translation><!-- Munger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Murshidabad</masterLabel>
+        <translation><!-- Murshidabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muzaffarnagar</masterLabel>
+        <translation><!-- Muzaffarnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Muzaffarpur</masterLabel>
+        <translation><!-- Muzaffarpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mysore</masterLabel>
+        <translation><!-- Mysore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N T Rama Rao</masterLabel>
+        <translation><!-- N T Rama Rao --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nabarangpur</masterLabel>
+        <translation><!-- Nabarangpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nadia</masterLabel>
+        <translation><!-- Nadia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagaon</masterLabel>
+        <translation><!-- Nagaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagapattinam</masterLabel>
+        <translation><!-- Nagapattinam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagarkurnool</masterLabel>
+        <translation><!-- Nagarkurnool --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagaur</masterLabel>
+        <translation><!-- Nagaur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagda</masterLabel>
+        <translation><!-- Nagda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nagpur</masterLabel>
+        <translation><!-- Nagpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nainital</masterLabel>
+        <translation><!-- Nainital --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nalanda</masterLabel>
+        <translation><!-- Nalanda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nalbari</masterLabel>
+        <translation><!-- Nalbari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nalgonda</masterLabel>
+        <translation><!-- Nalgonda --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Namakkal</masterLabel>
+        <translation><!-- Namakkal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Namsai</masterLabel>
+        <translation><!-- Namsai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nanded</masterLabel>
+        <translation><!-- Nanded --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nandurbar</masterLabel>
+        <translation><!-- Nandurbar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nandyal</masterLabel>
+        <translation><!-- Nandyal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Narayanpet</masterLabel>
+        <translation><!-- Narayanpet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Narayanpur</masterLabel>
+        <translation><!-- Narayanpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Narmada</masterLabel>
+        <translation><!-- Narmada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Narsinghpur</masterLabel>
+        <translation><!-- Narsinghpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nashik</masterLabel>
+        <translation><!-- Nashik --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Navsari</masterLabel>
+        <translation><!-- Navsari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nawada</masterLabel>
+        <translation><!-- Nawada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nayagarh</masterLabel>
+        <translation><!-- Nayagarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neemuch</masterLabel>
+        <translation><!-- Neemuch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nellore</masterLabel>
+        <translation><!-- Nellore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Delhi</masterLabel>
+        <translation><!-- New Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nicobar</masterLabel>
+        <translation><!-- Nicobar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nilgiris</masterLabel>
+        <translation><!-- Nilgiris --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nirmal</masterLabel>
+        <translation><!-- Nirmal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Niuland</masterLabel>
+        <translation><!-- Niuland --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Niwari</masterLabel>
+        <translation><!-- Niwari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nizamabad</masterLabel>
+        <translation><!-- Nizamabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Noklak</masterLabel>
+        <translation><!-- Noklak --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Noney</masterLabel>
+        <translation><!-- Noney --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North 24 Parganas</masterLabel>
+        <translation><!-- North 24 Parganas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Delhi</masterLabel>
+        <translation><!-- North Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North East Delhi</masterLabel>
+        <translation><!-- North East Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Garo Hills</masterLabel>
+        <translation><!-- North Garo Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Goa</masterLabel>
+        <translation><!-- North Goa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Middle Andaman</masterLabel>
+        <translation><!-- North Middle Andaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Sikkim</masterLabel>
+        <translation><!-- North Sikkim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North Tripura</masterLabel>
+        <translation><!-- North Tripura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North West Delhi</masterLabel>
+        <translation><!-- North West Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nuapada</masterLabel>
+        <translation><!-- Nuapada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nuh</masterLabel>
+        <translation><!-- Nuh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Osmanabad</masterLabel>
+        <translation><!-- Osmanabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pakke Kessang</masterLabel>
+        <translation><!-- Pakke Kessang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pakur</masterLabel>
+        <translation><!-- Pakur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pakyong</masterLabel>
+        <translation><!-- Pakyong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Palakkad</masterLabel>
+        <translation><!-- Palakkad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Palamu</masterLabel>
+        <translation><!-- Palamu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Palghar</masterLabel>
+        <translation><!-- Palghar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pali</masterLabel>
+        <translation><!-- Pali --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Palnadu</masterLabel>
+        <translation><!-- Palnadu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Palwal</masterLabel>
+        <translation><!-- Palwal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panchkula</masterLabel>
+        <translation><!-- Panchkula --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panchmahal</masterLabel>
+        <translation><!-- Panchmahal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panipat</masterLabel>
+        <translation><!-- Panipat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Panna</masterLabel>
+        <translation><!-- Panna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Papum Pare</masterLabel>
+        <translation><!-- Papum Pare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Parbhani</masterLabel>
+        <translation><!-- Parbhani --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paschim Bardhaman</masterLabel>
+        <translation><!-- Paschim Bardhaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paschim Medinipur</masterLabel>
+        <translation><!-- Paschim Medinipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Patan</masterLabel>
+        <translation><!-- Patan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pathanamthitta</masterLabel>
+        <translation><!-- Pathanamthitta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pathankot</masterLabel>
+        <translation><!-- Pathankot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Patiala</masterLabel>
+        <translation><!-- Patiala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Patna</masterLabel>
+        <translation><!-- Patna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pauri</masterLabel>
+        <translation><!-- Pauri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Peddapalli</masterLabel>
+        <translation><!-- Peddapalli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Perambalur</masterLabel>
+        <translation><!-- Perambalur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Peren</masterLabel>
+        <translation><!-- Peren --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phek</masterLabel>
+        <translation><!-- Phek --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pherzawl</masterLabel>
+        <translation><!-- Pherzawl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pilibhit</masterLabel>
+        <translation><!-- Pilibhit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pithoragarh</masterLabel>
+        <translation><!-- Pithoragarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poonch</masterLabel>
+        <translation><!-- Poonch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Porbandar</masterLabel>
+        <translation><!-- Porbandar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prakasam</masterLabel>
+        <translation><!-- Prakasam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pratapgarh</masterLabel>
+        <translation><!-- Pratapgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prayagraj</masterLabel>
+        <translation><!-- Prayagraj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Puducherry</masterLabel>
+        <translation><!-- Puducherry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pudukkottai</masterLabel>
+        <translation><!-- Pudukkottai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pulwama</masterLabel>
+        <translation><!-- Pulwama --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pune</masterLabel>
+        <translation><!-- Pune --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purba Bardhaman</masterLabel>
+        <translation><!-- Purba Bardhaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purba Medinipur</masterLabel>
+        <translation><!-- Purba Medinipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Puri</masterLabel>
+        <translation><!-- Puri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purnia</masterLabel>
+        <translation><!-- Purnia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purulia</masterLabel>
+        <translation><!-- Purulia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raebareli</masterLabel>
+        <translation><!-- Raebareli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raichur</masterLabel>
+        <translation><!-- Raichur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raigad</masterLabel>
+        <translation><!-- Raigad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raigarh</masterLabel>
+        <translation><!-- Raigarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raipur</masterLabel>
+        <translation><!-- Raipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raisen</masterLabel>
+        <translation><!-- Raisen --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajanna Sircilla</masterLabel>
+        <translation><!-- Rajanna Sircilla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajgarh</masterLabel>
+        <translation><!-- Rajgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajkot</masterLabel>
+        <translation><!-- Rajkot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajnandgaon</masterLabel>
+        <translation><!-- Rajnandgaon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajouri</masterLabel>
+        <translation><!-- Rajouri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rajsamand</masterLabel>
+        <translation><!-- Rajsamand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramanagara</masterLabel>
+        <translation><!-- Ramanagara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramanathapuram</masterLabel>
+        <translation><!-- Ramanathapuram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramban</masterLabel>
+        <translation><!-- Ramban --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramgarh</masterLabel>
+        <translation><!-- Ramgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rampur</masterLabel>
+        <translation><!-- Rampur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ranchi</masterLabel>
+        <translation><!-- Ranchi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ranga Reddy</masterLabel>
+        <translation><!-- Ranga Reddy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ranipet</masterLabel>
+        <translation><!-- Ranipet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ratlam</masterLabel>
+        <translation><!-- Ratlam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ratnagiri</masterLabel>
+        <translation><!-- Ratnagiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rayagada</masterLabel>
+        <translation><!-- Rayagada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reasi</masterLabel>
+        <translation><!-- Reasi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rewa</masterLabel>
+        <translation><!-- Rewa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rewari</masterLabel>
+        <translation><!-- Rewari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ri Bhoi</masterLabel>
+        <translation><!-- Ri Bhoi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rohtak</masterLabel>
+        <translation><!-- Rohtak --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rohtas</masterLabel>
+        <translation><!-- Rohtas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rudraprayag</masterLabel>
+        <translation><!-- Rudraprayag --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rupnagar</masterLabel>
+        <translation><!-- Rupnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sabarkantha</masterLabel>
+        <translation><!-- Sabarkantha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sagar</masterLabel>
+        <translation><!-- Sagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saharanpur</masterLabel>
+        <translation><!-- Saharanpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saharsa</masterLabel>
+        <translation><!-- Saharsa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sahebganj</masterLabel>
+        <translation><!-- Sahebganj --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saiha</masterLabel>
+        <translation><!-- Saiha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saitual</masterLabel>
+        <translation><!-- Saitual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sakti</masterLabel>
+        <translation><!-- Sakti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salem</masterLabel>
+        <translation><!-- Salem --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Samastipur</masterLabel>
+        <translation><!-- Samastipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Samba</masterLabel>
+        <translation><!-- Samba --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sambalpur</masterLabel>
+        <translation><!-- Sambalpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sambhal</masterLabel>
+        <translation><!-- Sambhal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sangareddy</masterLabel>
+        <translation><!-- Sangareddy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sangli</masterLabel>
+        <translation><!-- Sangli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sangrur</masterLabel>
+        <translation><!-- Sangrur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sant Kabir Nagar</masterLabel>
+        <translation><!-- Sant Kabir Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saran</masterLabel>
+        <translation><!-- Saran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sarangarh Bilaigarh</masterLabel>
+        <translation><!-- Sarangarh Bilaigarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Satara</masterLabel>
+        <translation><!-- Satara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Satna</masterLabel>
+        <translation><!-- Satna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sawai Madhopur</masterLabel>
+        <translation><!-- Sawai Madhopur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sehore</masterLabel>
+        <translation><!-- Sehore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Senapati</masterLabel>
+        <translation><!-- Senapati --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seoni</masterLabel>
+        <translation><!-- Seoni --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sepahijala</masterLabel>
+        <translation><!-- Sepahijala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seraikela Kharsawan</masterLabel>
+        <translation><!-- Seraikela Kharsawan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Serchhip</masterLabel>
+        <translation><!-- Serchhip --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shahdara</masterLabel>
+        <translation><!-- Shahdara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shahdol</masterLabel>
+        <translation><!-- Shahdol --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shaheed Bhagat Singh Nagar</masterLabel>
+        <translation><!-- Shaheed Bhagat Singh Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shahjahanpur</masterLabel>
+        <translation><!-- Shahjahanpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shajapur</masterLabel>
+        <translation><!-- Shajapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shamator</masterLabel>
+        <translation><!-- Shamator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shamli</masterLabel>
+        <translation><!-- Shamli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sheikhpura</masterLabel>
+        <translation><!-- Sheikhpura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sheohar</masterLabel>
+        <translation><!-- Sheohar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sheopur</masterLabel>
+        <translation><!-- Sheopur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shi Yomi</masterLabel>
+        <translation><!-- Shi Yomi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shimla</masterLabel>
+        <translation><!-- Shimla --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shimoga</masterLabel>
+        <translation><!-- Shimoga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shivpuri</masterLabel>
+        <translation><!-- Shivpuri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shopian</masterLabel>
+        <translation><!-- Shopian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shravasti</masterLabel>
+        <translation><!-- Shravasti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Siang</masterLabel>
+        <translation><!-- Siang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Siddharthnagar</masterLabel>
+        <translation><!-- Siddharthnagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Siddipet</masterLabel>
+        <translation><!-- Siddipet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sidhi</masterLabel>
+        <translation><!-- Sidhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sikar</masterLabel>
+        <translation><!-- Sikar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Simdega</masterLabel>
+        <translation><!-- Simdega --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sindhudurg</masterLabel>
+        <translation><!-- Sindhudurg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Singrauli</masterLabel>
+        <translation><!-- Singrauli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sirmaur</masterLabel>
+        <translation><!-- Sirmaur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sirohi</masterLabel>
+        <translation><!-- Sirohi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sirsa</masterLabel>
+        <translation><!-- Sirsa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sitamarhi</masterLabel>
+        <translation><!-- Sitamarhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sitapur</masterLabel>
+        <translation><!-- Sitapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sivaganga</masterLabel>
+        <translation><!-- Sivaganga --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sivasagar</masterLabel>
+        <translation><!-- Sivasagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Siwan</masterLabel>
+        <translation><!-- Siwan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solan</masterLabel>
+        <translation><!-- Solan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solapur</masterLabel>
+        <translation><!-- Solapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonbhadra</masterLabel>
+        <translation><!-- Sonbhadra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonipat</masterLabel>
+        <translation><!-- Sonipat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonitpur</masterLabel>
+        <translation><!-- Sonitpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soreng</masterLabel>
+        <translation><!-- Soreng --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South 24 Parganas</masterLabel>
+        <translation><!-- South 24 Parganas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Andaman</masterLabel>
+        <translation><!-- South Andaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Delhi</masterLabel>
+        <translation><!-- South Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South East Delhi</masterLabel>
+        <translation><!-- South East Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Garo Hills</masterLabel>
+        <translation><!-- South Garo Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Goa</masterLabel>
+        <translation><!-- South Goa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Salmara-Mankachar</masterLabel>
+        <translation><!-- South Salmara-Mankachar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Sikkim</masterLabel>
+        <translation><!-- South Sikkim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South Tripura</masterLabel>
+        <translation><!-- South Tripura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South West Delhi</masterLabel>
+        <translation><!-- South West Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South West Garo Hills</masterLabel>
+        <translation><!-- South West Garo Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South West Khasi Hills</masterLabel>
+        <translation><!-- South West Khasi Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sri Balaji</masterLabel>
+        <translation><!-- Sri Balaji --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sri Ganganagar</masterLabel>
+        <translation><!-- Sri Ganganagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sri Satya Sai</masterLabel>
+        <translation><!-- Sri Satya Sai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Srikakulam</masterLabel>
+        <translation><!-- Srikakulam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Srinagar</masterLabel>
+        <translation><!-- Srinagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subarnapur</masterLabel>
+        <translation><!-- Subarnapur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sukma</masterLabel>
+        <translation><!-- Sukma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sultanpur</masterLabel>
+        <translation><!-- Sultanpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sundergarh</masterLabel>
+        <translation><!-- Sundergarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supaul</masterLabel>
+        <translation><!-- Supaul --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surajpur</masterLabel>
+        <translation><!-- Surajpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surat</masterLabel>
+        <translation><!-- Surat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surendranagar</masterLabel>
+        <translation><!-- Surendranagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surguja</masterLabel>
+        <translation><!-- Surguja --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suryapet</masterLabel>
+        <translation><!-- Suryapet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tamenglong</masterLabel>
+        <translation><!-- Tamenglong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tapi</masterLabel>
+        <translation><!-- Tapi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tarn Taran</masterLabel>
+        <translation><!-- Tarn Taran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tawang</masterLabel>
+        <translation><!-- Tawang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tehri</masterLabel>
+        <translation><!-- Tehri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tengnoupal</masterLabel>
+        <translation><!-- Tengnoupal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tenkasi</masterLabel>
+        <translation><!-- Tenkasi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thane</masterLabel>
+        <translation><!-- Thane --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thanjavur</masterLabel>
+        <translation><!-- Thanjavur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Theni</masterLabel>
+        <translation><!-- Theni --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thiruvananthapuram</masterLabel>
+        <translation><!-- Thiruvananthapuram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thoothukudi</masterLabel>
+        <translation><!-- Thoothukudi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thoubal</masterLabel>
+        <translation><!-- Thoubal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thrissur</masterLabel>
+        <translation><!-- Thrissur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tikamgarh</masterLabel>
+        <translation><!-- Tikamgarh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tinsukia</masterLabel>
+        <translation><!-- Tinsukia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tirap</masterLabel>
+        <translation><!-- Tirap --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiruchirappalli</masterLabel>
+        <translation><!-- Tiruchirappalli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tirunelveli</masterLabel>
+        <translation><!-- Tirunelveli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tirupattur</masterLabel>
+        <translation><!-- Tirupattur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiruppur</masterLabel>
+        <translation><!-- Tiruppur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiruvallur</masterLabel>
+        <translation><!-- Tiruvallur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiruvannamalai</masterLabel>
+        <translation><!-- Tiruvannamalai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiruvarur</masterLabel>
+        <translation><!-- Tiruvarur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tonk</masterLabel>
+        <translation><!-- Tonk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tseminyu</masterLabel>
+        <translation><!-- Tseminyu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tuensang</masterLabel>
+        <translation><!-- Tuensang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tumkur</masterLabel>
+        <translation><!-- Tumkur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udaipur</masterLabel>
+        <translation><!-- Udaipur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udalguri</masterLabel>
+        <translation><!-- Udalguri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udham Singh Nagar</masterLabel>
+        <translation><!-- Udham Singh Nagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udhampur</masterLabel>
+        <translation><!-- Udhampur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Udupi</masterLabel>
+        <translation><!-- Udupi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ujjain</masterLabel>
+        <translation><!-- Ujjain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ukhrul</masterLabel>
+        <translation><!-- Ukhrul --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Umaria</masterLabel>
+        <translation><!-- Umaria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Una</masterLabel>
+        <translation><!-- Una --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unakoti</masterLabel>
+        <translation><!-- Unakoti --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unnao</masterLabel>
+        <translation><!-- Unnao --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Upper Siang</masterLabel>
+        <translation><!-- Upper Siang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Upper Subansiri</masterLabel>
+        <translation><!-- Upper Subansiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uttar Dinajpur</masterLabel>
+        <translation><!-- Uttar Dinajpur --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uttara Kannada</masterLabel>
+        <translation><!-- Uttara Kannada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uttarkashi</masterLabel>
+        <translation><!-- Uttarkashi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vadodara</masterLabel>
+        <translation><!-- Vadodara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vaishali</masterLabel>
+        <translation><!-- Vaishali --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valsad</masterLabel>
+        <translation><!-- Valsad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Varanasi</masterLabel>
+        <translation><!-- Varanasi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vellore</masterLabel>
+        <translation><!-- Vellore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vidisha</masterLabel>
+        <translation><!-- Vidisha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vijayanagara</masterLabel>
+        <translation><!-- Vijayanagara --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vijayapura</masterLabel>
+        <translation><!-- Vijayapura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vikarabad</masterLabel>
+        <translation><!-- Vikarabad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Viluppuram</masterLabel>
+        <translation><!-- Viluppuram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virudhunagar</masterLabel>
+        <translation><!-- Virudhunagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Visakhapatnam</masterLabel>
+        <translation><!-- Visakhapatnam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vizianagaram</masterLabel>
+        <translation><!-- Vizianagaram --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wanaparthy</masterLabel>
+        <translation><!-- Wanaparthy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warangal</masterLabel>
+        <translation><!-- Warangal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wardha</masterLabel>
+        <translation><!-- Wardha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Washim</masterLabel>
+        <translation><!-- Washim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wayanad</masterLabel>
+        <translation><!-- Wayanad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Champaran</masterLabel>
+        <translation><!-- West Champaran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Delhi</masterLabel>
+        <translation><!-- West Delhi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Garo Hills</masterLabel>
+        <translation><!-- West Garo Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Godavari</masterLabel>
+        <translation><!-- West Godavari --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Jaintia Hills</masterLabel>
+        <translation><!-- West Jaintia Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Kameng</masterLabel>
+        <translation><!-- West Kameng --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Karbi Anglong</masterLabel>
+        <translation><!-- West Karbi Anglong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Khasi Hills</masterLabel>
+        <translation><!-- West Khasi Hills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Siang</masterLabel>
+        <translation><!-- West Siang --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Sikkim</masterLabel>
+        <translation><!-- West Sikkim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Singhbhum</masterLabel>
+        <translation><!-- West Singhbhum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West Tripura</masterLabel>
+        <translation><!-- West Tripura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wokha</masterLabel>
+        <translation><!-- Wokha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yadadri Bhuvanagiri</masterLabel>
+        <translation><!-- Yadadri Bhuvanagiri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yadgir</masterLabel>
+        <translation><!-- Yadgir --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yamunanagar</masterLabel>
+        <translation><!-- Yamunanagar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yanam</masterLabel>
+        <translation><!-- Yanam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yavatmal</masterLabel>
+        <translation><!-- Yavatmal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zunheboto</masterLabel>
+        <translation><!-- Zunheboto --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partner_Function__c</fullName>
+    <label>Partner Function</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SP</fullName>
+                <default>false</default>
+                <label>Sold-to party</label>
+            </value>
+            <value>
+                <fullName>CG</fullName>
+                <default>false</default>
+                <label>Commision Agent</label>
+            </value>
+            <value>
+                <fullName>KA</fullName>
+                <default>false</default>
+                <label>Key Account Manager</label>
+            </value>
+            <value>
+                <fullName>N1</fullName>
+                <default>false</default>
+                <label>Notify Party 1</label>
+            </value>
+            <value>
+                <fullName>N2</fullName>
+                <default>false</default>
+                <label>Notify Party 2</label>
+            </value>
+            <value>
+                <fullName>BP</fullName>
+                <default>false</default>
+                <label>Bill-to party</label>
+            </value>
+            <value>
+                <fullName>PY</fullName>
+                <default>false</default>
+                <label>Payer</label>
+            </value>
+            <value>
+                <fullName>SM</fullName>
+                <default>false</default>
+                <label>Deal Closing Supp By</label>
+            </value>
+            <value>
+                <fullName>SE</fullName>
+                <default>false</default>
+                <label>Order Booked By</label>
+            </value>
+            <value>
+                <fullName>SH</fullName>
+                <default>false</default>
+                <label>Ship-to party</label>
+            </value>
+            <value>
+                <fullName>GS</fullName>
+                <default>false</default>
+                <label>GST PARTNER</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

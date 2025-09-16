@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Quote</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New Quote</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/lightning/o/Quote/new?override=1&amp;defaultFieldValues=AccountId={!Account.Id},OpportunityId={!Opportunity.Id},Customer__c={!Account.Id},Billing_Address_1__c={!Account.Billing_Address_1__c},Billing_Address_2__c={!Account.Billing_Address_2__c},
+Billing_Area__c={!Account.Billing_Area__c},Billing_District__c={!Account.Billing_District__c},BillingState__c={!Account.BillingState__c},BillingCountry__c={!Account.BillingCountry__c},Billing_Postal_Code__c={!Account.Billing_Postal_Code__c},Shipping_Address_1__c={!Account.Shipping_Address_1__c},Shipping_Address_2__c={!Account.Shipping_Address_2__c},
+Shipping_Area__c={!Account.Shipping_Area__c},Shipping_District__c={!Account.Shipping_District__c},ShippingState__c={!Account.ShippingState__c},ShippingCountry__c={!Account.ShippingCountry__c},Shipping_Postal_Code__c={!Account.Shipping_Postal_Code__c},CurrencyIsoCode={!Opportunity.CurrencyIsoCode},Product_Vertical__c={!Opportunity.Equipment_Plant__c},Product_Description__c={!Opportunity.Description},ContactId={!Opportunity.ContactId__c},Product_Vertical__c={!Opportunity.Product_Group__c},Dealer__c={!Opportunity.DealerId__c}</url>
+</WebLink>

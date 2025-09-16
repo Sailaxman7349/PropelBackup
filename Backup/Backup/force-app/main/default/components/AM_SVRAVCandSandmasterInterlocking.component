@@ -1,0 +1,69 @@
+<apex:component >
+    <apex:attribute name="equipment" type="UE_and_MP_Service_Report__c" description="Equipment Record" required="true"/>
+    <apex:attribute name="checkpointRecords" type="AM_SvrCheckpointsWrapper[]" description="Equipment Record" required="true"/>
+    <apex:variable var="equipmentRecord" value="{!equipment}" />
+
+    <div style="text-align: center;">
+        <h1 style="font-family: verdana; font-size: 14px; font-weight: bold;">AVC &amp; SANDMASTER - INTERLOCKING</h1>
+    </div>
+    <div style="padding: 6px;">
+        <table class="table-container" style="page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">
+                        <div>Power-pack SL. No.</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">
+                        <div>Elect. Panel SL. No.</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: top;">
+                        <apex:outputText value="{!equipment.Power_Pack_SL_No__c}" />
+                    </td>
+                    <td style="text-align: center; vertical-align: top;">
+                        <apex:outputText value="{!equipment.Elect_Panel_Sl_No__c}" />
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div style="padding: 6px;">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:10%">M/c Type</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">SL. No.</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:27%">CHECK POINTS</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:20%">PARAMETER</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">EVALUATION METHOD</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:10%">STATUS<div style="font-weight:lighter">PLC mode</div></th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:10%">STATUS<div style="font-weight:lighter">RLC mode</div></th>
+                </tr>
+            </thead>
+            <tbody>
+                <apex:repeat value="{!checkpointRecords}" var="record">
+                    <tr>
+                        <apex:outputPanel layout="none" rendered="{!record.idleLoad}">
+                            <td style="font-weight:bold" rowspan="23">During Running / STOP condition</td>
+                        </apex:outputPanel>
+                        <td style="text-align: left; vertical-align: top">{!record.slNo}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.checkpoint}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.parameter}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.evaluationMethod}</td>
+                        <td style="text-align: left; vertical-align: top">
+                            <apex:outputPanel layout="none" rendered="{!record.status}">Checked</apex:outputPanel>
+                        </td>
+                        <td style="text-align: left; vertical-align: top">
+                            <apex:outputPanel layout="none" rendered="{!record.statusRlc}">Checked</apex:outputPanel>
+                        </td>
+                    </tr>
+                </apex:repeat>
+            </tbody>
+        </table>
+    </div>
+
+    <c:AM_SVRAdditionalDetails equipment="{!equipment}" />
+</apex:component>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Problem_Category__c</fullName>
+    <label>Problem Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Dust Seal Clearance</fullName>
+                <default>false</default>
+                <label>Dust Seal Clearance</label>
+            </value>
+            <value>
+                <fullName>Setting Related</fullName>
+                <default>false</default>
+                <label>Setting Related</label>
+            </value>
+            <value>
+                <fullName>Crack</fullName>
+                <default>false</default>
+                <label>Crack</label>
+            </value>
+            <value>
+                <fullName>Connection Related</fullName>
+                <default>false</default>
+                <label>Connection Related</label>
+            </value>
+            <value>
+                <fullName>Wrong Supply</fullName>
+                <default>false</default>
+                <label>Wrong Supply</label>
+            </value>
+            <value>
+                <fullName>Leakage</fullName>
+                <default>false</default>
+                <label>Leakage</label>
+            </value>
+            <value>
+                <fullName>CSS Issue</fullName>
+                <default>false</default>
+                <label>CSS Issue</label>
+            </value>
+            <value>
+                <fullName>Jamming</fullName>
+                <default>false</default>
+                <label>Jamming</label>
+            </value>
+            <value>
+                <fullName>Broken</fullName>
+                <default>false</default>
+                <label>Broken</label>
+            </value>
+            <value>
+                <fullName>Damage</fullName>
+                <default>false</default>
+                <label>Damage</label>
+            </value>
+            <value>
+                <fullName>Stud Damage</fullName>
+                <default>false</default>
+                <label>Stud Damage</label>
+            </value>
+            <value>
+                <fullName>Worn-Out</fullName>
+                <default>false</default>
+                <label>Worn-Out</label>
+            </value>
+            <value>
+                <fullName>Failure</fullName>
+                <default>false</default>
+                <label>Failure</label>
+            </value>
+            <value>
+                <fullName>SPP Failure</fullName>
+                <default>false</default>
+                <label>SPP Failure</label>
+            </value>
+            <value>
+                <fullName>Bearing</fullName>
+                <default>false</default>
+                <label>Bearing</label>
+            </value>
+            <value>
+                <fullName>Customer End Issue</fullName>
+                <default>false</default>
+                <label>Customer End Issue</label>
+            </value>
+            <value>
+                <fullName>Jam</fullName>
+                <default>false</default>
+                <label>Jam</label>
+            </value>
+            <value>
+                <fullName>Performance</fullName>
+                <default>false</default>
+                <label>Performance</label>
+            </value>
+            <value>
+                <fullName>CS Oil Level Issue</fullName>
+                <default>false</default>
+                <label>CS Oil Level Issue</label>
+            </value>
+            <value>
+                <fullName>MPRD2</fullName>
+                <default>false</default>
+                <label>MPRD2</label>
+            </value>
+            <value>
+                <fullName>Short Supply</fullName>
+                <default>false</default>
+                <label>Short Supply</label>
+            </value>
+            <value>
+                <fullName>Winding Failure</fullName>
+                <default>false</default>
+                <label>Winding Failure</label>
+            </value>
+            <value>
+                <fullName>Delta Contactor</fullName>
+                <default>false</default>
+                <label>Delta Contactor</label>
+            </value>
+            <value>
+                <fullName>Frame Bush</fullName>
+                <default>false</default>
+                <label>Frame Bush</label>
+            </value>
+            <value>
+                <fullName>Seize</fullName>
+                <default>false</default>
+                <label>Seize</label>
+            </value>
+            <value>
+                <fullName>VAF Meter</fullName>
+                <default>false</default>
+                <label>VAF Meter</label>
+            </value>
+            <value>
+                <fullName>Bolt Broken</fullName>
+                <default>false</default>
+                <label>Bolt Broken</label>
+            </value>
+            <value>
+                <fullName>Piston Broken</fullName>
+                <default>false</default>
+                <label>Piston Broken</label>
+            </value>
+            <value>
+                <fullName>Concave Removal More Time</fullName>
+                <default>false</default>
+                <label>Concave Removal More Time</label>
+            </value>
+            <value>
+                <fullName>Star Contactor Fail</fullName>
+                <default>false</default>
+                <label>Star Contactor Fail</label>
+            </value>
+            <value>
+                <fullName>HMI</fullName>
+                <default>false</default>
+                <label>HMI</label>
+            </value>
+            <value>
+                <fullName>Pressure High</fullName>
+                <default>false</default>
+                <label>Pressure High</label>
+            </value>
+            <value>
+                <fullName>Cut</fullName>
+                <default>false</default>
+                <label>Cut</label>
+            </value>
+            <value>
+                <fullName>Pump Failure</fullName>
+                <default>false</default>
+                <label>Pump Failure</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

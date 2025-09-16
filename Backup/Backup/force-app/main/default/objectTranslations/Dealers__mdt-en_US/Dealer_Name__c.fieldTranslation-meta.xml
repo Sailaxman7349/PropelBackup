@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Dealer Name --></label>
+    <name>Dealer_Name__c</name>
+    <picklistValues>
+        <masterLabel>AIMS Sales &amp; Service Pvt.Ltd</masterLabel>
+        <translation><!-- AIMS Sales &amp; Service Pvt.Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Adrik Solutions private limited</masterLabel>
+        <translation><!-- Adrik Solutions private limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Constech Heavey Equipment Pvt. Ltd</masterLabel>
+        <translation><!-- Constech Heavey Equipment Pvt. Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coral Engion Private Limited</masterLabel>
+        <translation><!-- Coral Engion Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equipage Infracore Private Limited (EIPL)</masterLabel>
+        <translation><!-- Equipage Infracore Private Limited (EIPL) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EsdeeInfra Industries Pvt Ltd</masterLabel>
+        <translation><!-- EsdeeInfra Industries Pvt Ltd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Madhura Engineering Services Private Limited</masterLabel>
+        <translation><!-- Madhura Engineering Services Private Limited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vak Consequip Solutions</masterLabel>
+        <translation><!-- Vak Consequip Solutions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Xonbary Business Technology</masterLabel>
+        <translation><!-- Xonbary Business Technology --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,50 @@
+<aura:component controller="AM_FormatRevoDownloadController" implements="force:lightningQuickActionWithoutHeader,force:hasRecordId" access="global">
+    <aura:html tag="style">             
+        .slds-modal__container{        
+            width: 100% !important;
+            height: 100% !important;
+            max-width: 80rem !important;
+            max-height: 200rem !important;
+        }        
+    </aura:html>  
+    <aura:attribute name="recordId" type="String"/>
+    <aura:attribute name="startDate" type="String"/>
+    <aura:attribute name="endDate" type="String"/>
+    <aura:attribute name="isDownloadEnabled" type="Boolean" default="false"/>
+    <aura:attribute name="isDateAvailable" type="Boolean" default="false"/>
+
+    <header class="slds-modal__header" title=" Format Revo Download"> 
+        <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">Format Revo Download</h2 >
+    </header>
+        <div class="slds-p-around_medium ">
+            <div class="slds-align_absolute-center">
+                <lightning:input type="date" label="Start Date" value="{!v.startDate}" onchange="{!c.handleStartDateChange}"/>
+                <br/>
+            </div>
+            <div class="slds-align_absolute-center">
+                <lightning:input type="date" label="End Date" value="{!v.endDate}" onchange="{!c.handleEndDateChange}"/>
+            </div>
+        </div>
+
+        
+        <aura:if isTrue="{!$Browser.isPhone}">
+            <aura:set attribute="else">
+                <h1 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">PDF Preview</h1> <br/>
+                <aura:if isTrue="{!v.isDateAvailable}">
+                    <div>
+                        <iframe aura:id="myIframe" width="100%" height="500px" align="top" frameborder="0" src="{!'/apex/AM_FormatRevoPdfPage?amcOmcId=' + v.recordId+'&amp;startDate='+ v.startDate +'&amp;endDate='+ v.endDate}"></iframe>
+                    </div>
+                    <aura:set attribute="else">
+                        <div >
+                            <iframe width="100%" height="500px" align="top" frameborder="0" src="{!'/apex/AM_FormatRevoPdfPage?amcOmcId=' + v.recordId}"></iframe>
+                        </div>
+                    </aura:set>
+                </aura:if>
+            </aura:set>
+        </aura:if>
+
+        <footer class="slds-modal__footer  slds-text-align_right ">
+            <lightning:button variant="neutral" label="Cancel" onclick="{!c.handleCancel}" class="slds-m-top_medium"/>
+            <lightning:button variant="brand" label="Download" onclick="{!c.handleDownload}" disabled="{!v.isDownloadEnabled}" class="slds-m-top_medium"/>
+        </footer> 
+</aura:component>

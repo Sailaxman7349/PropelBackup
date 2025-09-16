@@ -1,0 +1,169 @@
+<template>
+    <lightning-card title="Hours" icon-name="standard:date_time" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+        <template if:true={recordsAvailables}>
+            <lightning-button label="Add Hours" title="Add Hours" onclick={addHoursRecord} slot="actions" class="slds-m-right_x-small"></lightning-button>
+            <lightning-layout>
+                <lightning-layout-item size="12">
+                    <div class="table-container" tabindex="0">
+                        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                            <!-- #################### Table Header Start #################### -->
+                            <thead>
+                                <tr class="slds-line-height_reset slds-gutters" style="height:25px">
+                                    <th class="slds-col sticky-column-header" scope="col">
+                                        <div class="slds-truncate slds-cell-wrap"></div>
+                                    </th>
+                                    <template for:each={headerNames} for:item="item">
+                                        <th class="slds-col" scope="col" colspan="5" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" title="headerName">{item.headerName}</div>
+                                        </th>
+                                    </template>
+                                </tr>
+                                <tr class="slds-line-height_reset slds-gutters" style="height:25px">
+                                    <th class="slds-col sticky-column-header" scope="col">
+                                        <div class="slds-truncate slds-cell-wrap">Date</div>
+                                    </th>
+                                    <template for:each={headerNames} for:item="item">
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" title="START">START</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" title="STOP">STOP</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" title="HOURS">HOURS</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" title="CUM/month">CUM/month</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" title="Cumm till date">Cumm till date</div>
+                                        </th>
+                                    </template>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="slds-line-height_reset slds-gutters">
+                                    <td role="gridcell" class="sticky-column-body">
+                                        <div class="slds-truncate"></div>
+                                    </td>
+                                    <template for:each={headerNames} for:item="item">
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate">{item.hoursRecord.Cum_Till_Date_start__c}</div>
+                                        </td>
+                                    </template>
+                                </tr>
+                                <template for:each={readingValue} for:item="readingDate">
+                                    <tr class="slds-hint-parent slds-wrap" key={readingDate.date}>
+                                        <td role="gridcell" class="sticky-column-body" style="width: 100px;">
+                                            <div class="slds-truncate">{readingDate.date}</div>
+                                        </td>
+                                        <template for:each={readingDate.readings} for:item="reading">
+                                            <td data-recid={reading.readingId} key={reading.readingId}>
+                                                <template if:true={reading.active}>
+                                                    <div align="center">
+                                                        <lightning-input type="number" data-colname="start" data-recid={reading.readingId}
+                                                            data-date={readingDate.date} data-parentrecid={reading.parentId} name="START" label="START"
+                                                            variant="label-hidden" step=".1" value={reading.startValue}
+                                                            onchange={handleInputChange}>
+                                                        </lightning-input>
+                                                    </div>
+                                                </template>
+                                                <template if:false={reading.active}>
+                                                    <div class="slds-truncate">{reading.startValue}</div>
+                                                </template>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId}>
+                                                <template if:true={reading.active}>
+                                                    <div align="center">
+                                                        <lightning-input type="number" data-colname="stop" data-recid={reading.readingId}
+                                                            data-date={readingDate.date} data-parentrecid={reading.parentId} name="STOP" label="STOP"
+                                                            variant="label-hidden" step=".1" value={reading.stopValue}
+                                                            onchange={handleInputChange}>
+                                                        </lightning-input>
+                                                    </div>
+                                                </template>
+                                                <template if:false={reading.active}>
+                                                    <div class="slds-truncate">{reading.stopValue}</div>
+                                                </template>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId} role="gridcell">
+                                                <div class="slds-truncate">{reading.hourValue}</div>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId} role="gridcell">
+                                                <div class="slds-truncate">{reading.cumMonthValue}</div>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId} role="gridcell">
+                                                <div class="slds-truncate">{reading.cumTillDateValue}</div>
+                                            </td>
+                                        </template>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div if:true={displayFooter} class="c_footer">
+                        <div class="slds-modal__footer">
+                            <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                                onclick={handleCancel}>Cancel
+                            </button>
+                            <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                                onclick={handleSave}>Save
+                            </button>
+                        </div>
+                    </div>
+                    <div if:false={displayFooter}>
+                        <lightning-layout multiple-rows="true" style="padding-top: 10px;">
+                            <!-- A lightning-layout-item component to specify the size of the content -->
+                            <lightning-layout-item size="12">
+                              <!-- A div with slds-align_absolute-center class to align the content to the center -->
+                              <div class="slds-align_absolute-center">
+                                <!-- A ul with slds-button-group-row class to display the buttons in a row -->
+                                <ul class="slds-button-group-row">
+                                  <!-- A li with slds-button-group-item class to display the previous button in the group -->
+                                  <li class="slds-button-group-item">
+                                    <!-- A lightning-button component to represent the previous page button -->
+                                    <lightning-button
+                                      label="Previous"
+                                      onclick={navigateToPreviousPage}
+                                      disabled={isPreviousDisabled}
+                                    >
+                                    </lightning-button>
+                                  </li>
+                                  <!-- A li with slds-button-group-item class to display the next button in the group -->
+                                  <li class="slds-button-group-item">
+                                    <!-- A lightning-button component to represent the next page button -->
+                                    <lightning-button
+                                      label="Next"
+                                      onclick={navigateToNextPage}
+                                      disabled={isNextDisabled}
+                                    >
+                                    </lightning-button>
+                                  </li>
+                                </ul>
+                              </div>
+                            </lightning-layout-item>
+                        </lightning-layout>
+                    </div>
+                </lightning-layout-item>
+            </lightning-layout>
+        </template>
+        <template if:false={recordsAvailables}>
+            <div class="slds-align_absolute-center" style="height:5rem">{noRecords}</div>
+        </template>
+    </lightning-card>
+</template>

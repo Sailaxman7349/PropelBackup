@@ -1,0 +1,83 @@
+<template>
+  <div class="container">
+      <h1 class="header">{label.Proforma_Discount_Calculation}</h1>
+      <div class="currency-field">
+          <lightning-formatted-number type="number" 
+                           step=".01" 
+                           format-style="currency"
+                           currency-code={CurrencyIsoCode}
+                           label={label.Customer_Asking_Price}
+                           name="askingPrice"
+                           value={askingPrice}
+                           onchange={handlePriceChange}
+                           readonly>
+          </lightning-formatted-number>
+      </div>
+      <lightning-button variant="brand" label="Submit" title="Primary action" onclick={handleClick} class="slds-m-left_x-small"></lightning-button>
+      <div class="spacer"></div>
+      <template if:true={showCalculationTable}>
+          <lightning-datatable
+          key-field="id"
+          data={data}
+          columns={columns}
+          onsave={handleSave}
+          draft-values={saveDraftValues}
+          hide-checkbox-column
+      ></lightning-datatable>
+
+      <div class="custom-grid">
+          <div class="slds-grid slds-gutters">
+            <div class="slds-col slds-size_1-of-1 slds-large-size_10-of-12">
+              <span >{label.Line_Item_Total}</span>
+            </div>
+            <div class="slds-col slds-size_1-of-1 slds-large-size_2-of-12">
+              <lightning-formatted-number value={lineItemTotal} format-style="currency" currency-code={CurrencyIsoCode}></lightning-formatted-number>
+              
+            </div>
+          </div>
+          <div class="slds-grid slds-gutters">
+            <div class="slds-col slds-size_1-of-1 slds-large-size_10-of-12">
+              <span>{label.Expected_Line_Item_Total}</span>
+            </div>
+            <div class="slds-col slds-size_1-of-1 slds-large-size_2-of-12">
+              <lightning-formatted-number value={expectedLineItemTotal} format-style="currency" currency-code={CurrencyIsoCode}></lightning-formatted-number>
+            </div>
+          </div>
+          <div class="slds-grid slds-gutters">
+            <div class="slds-col slds-size_1-of-1 slds-large-size_10-of-12">
+              <span>{label.GST_Value}</span>
+            </div>
+            <div class="slds-col slds-size_1-of-1 slds-large-size_2-of-12">
+              <lightning-formatted-number value={gstValue} format-style="currency" currency-code={CurrencyIsoCode}></lightning-formatted-number>
+            </div>
+          </div>
+          <div class="slds-grid slds-gutters">
+            <div class="slds-col slds-size_1-of-1 slds-large-size_10-of-12">
+              <span>{label.TCS_Value}</span>
+            </div>
+            <div class="slds-col slds-size_1-of-1 slds-large-size_2-of-12">
+              <lightning-formatted-number value={tcsValue} format-style="currency" currency-code={CurrencyIsoCode}></lightning-formatted-number>
+            
+            </div>
+          </div>
+          <div class="slds-grid slds-gutters">
+            <div class="slds-col slds-size_1-of-1 slds-large-size_10-of-12">
+              <span>{label.GrandTotal}</span>
+            </div>
+            <div class="slds-col slds-size_1-of-1 slds-large-size_2-of-12">
+              <lightning-formatted-number value={grandTotal} format-style="currency" currency-code={CurrencyIsoCode}></lightning-formatted-number>
+             
+            </div>
+          </div>
+        </div>
+
+
+      
+
+        <template if:true={shouldShowButton}>
+          <lightning-button variant="brand" label="Apply Discount To Proforma" title="Primary action" onclick={handleDiscountApply} class="slds-m-left_x-small"></lightning-button>
+      </template>
+      </template>
+      
+  </div>
+</template>

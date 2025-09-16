@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Status_Change_From_Closed</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(PRIORVALUE(Case_Stage__c), &quot;Closed&quot;),
+ISCHANGED(Case_Stage__c),
+$Profile.Name &lt;&gt; &quot;System Administrator&quot;
+)</errorConditionFormula>
+    <errorMessage>Only Admin users can change the Case Stage once it has been set to &apos;Closed&apos;</errorMessage>
+</ValidationRule>

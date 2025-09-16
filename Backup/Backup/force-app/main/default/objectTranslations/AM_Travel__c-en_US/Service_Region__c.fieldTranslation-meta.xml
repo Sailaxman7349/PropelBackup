@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Service Region --></label>
+    <name>Service_Region__c</name>
+    <picklistValues>
+        <masterLabel>East</masterLabel>
+        <translation><!-- East --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North</masterLabel>
+        <translation><!-- North --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South 1</masterLabel>
+        <translation><!-- South 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South 2</masterLabel>
+        <translation><!-- South 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South 3</masterLabel>
+        <translation><!-- South 3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West</masterLabel>
+        <translation><!-- West --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Group --></label>
+    <name>Customer_Group__c</name>
+    <picklistValues>
+        <masterLabel>Corporate</masterLabel>
+        <translation><!-- Corporate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry</masterLabel>
+        <translation><!-- Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail / Commercial</masterLabel>
+        <translation><!-- Retail / Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Road Projects</masterLabel>
+        <translation><!-- Road Projects --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

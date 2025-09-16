@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>None</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>SERVICE ENGINEER - TRACK</name>
+    <opportunityAccessLevel>Edit</opportunityAccessLevel>
+    <parentRole>REGIONAL_MANAGER_TRACK</parentRole>
+</Role>

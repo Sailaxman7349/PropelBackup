@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="User Travel History">
+        <div class="slds-p-around_small">
+            <lightning-combobox 
+                name="user" 
+                label="Select User" 
+                value={selectedUserId} 
+                options={userOptions} 
+                onchange={handleUserChange}>
+            </lightning-combobox>
+
+            <lightning-input 
+                type="date" 
+                label="Select Date" 
+                value={selectedDate} 
+                onchange={handleDateChange}>
+            </lightning-input>
+
+            <lightning-map 
+                map-markers={markerVar} 
+                zoom-level="10" 
+                style="height:350px;">
+            </lightning-map>
+        </div>
+    </lightning-card>
+</template>

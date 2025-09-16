@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Structural_Material__c</fullName>
+    <label>Structural Material</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Primary Hopper</fullName>
+                <default>false</default>
+                <label>Primary Hopper</label>
+            </value>
+            <value>
+                <fullName>Secondary Hopper</fullName>
+                <default>false</default>
+                <label>Secondary Hopper</label>
+            </value>
+            <value>
+                <fullName>Surge bin</fullName>
+                <default>false</default>
+                <label>Surge bin</label>
+            </value>
+            <value>
+                <fullName>Path Chute</fullName>
+                <default>false</default>
+                <label>Path Chute</label>
+            </value>
+            <value>
+                <fullName>Delivery chute</fullName>
+                <default>false</default>
+                <label>Delivery chute</label>
+            </value>
+            <value>
+                <fullName>Conveyor</fullName>
+                <default>false</default>
+                <label>Conveyor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

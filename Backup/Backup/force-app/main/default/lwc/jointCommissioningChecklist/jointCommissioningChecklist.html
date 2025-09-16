@@ -1,0 +1,127 @@
+<template>
+    <lightning-card title={compHeaderName} icon-name="utility:check" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+        <lightning-layout>
+            <lightning-layout-item size="12">
+                <div class="table-container" tabindex="0">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                        <thead>
+                            <tr class="slds-line-height_reset slds-gutters">
+                                <th class="slds-col" scope="col" colspan={colSpan}>
+                                    <div class="slds-truncate slds-cell-wrap" title={compTitle}>{compTitle}</div>
+                                </th>
+                            </tr>
+                            <tr class="slds-line-height_reset slds-gutters">
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" title="SL. No.">SL. No.</div>
+                                </th>
+                                <th class="slds-col sticky-column-header" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 100px;" title="Description">Description</div>
+                                </th>
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" title="UOM">UOM</div>
+                                </th>
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 100px;" title="Specification">Specification</div>
+                                </th>
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 100px;" title="Checking Method">Checking Method</div>
+                                </th>
+                                <template if:true={isSecondaryOrTertiary}>
+                                    <th class="slds-col" scope="col" rowspan="2">
+                                        <div class="slds-truncate slds-cell-wrap" title="Type of work">Type of work</div>
+                                    </th>
+                                </template>
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" title="Responsibility">*Responsibility</div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" title="Observation">Observation</div>
+                                </th>
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 150px;" title="Remarks">Remarks</div>
+                                </th>
+                            </tr>
+                            <tr class="slds-line-height_reset slds-gutters">
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 150px;" title="Project Engineer">Project Engineer</div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 150px;" title="Service/Quality Engineer">Service/Quality Engineer</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={checklistRecords} for:item="item" for:index="indx">
+                                <tr class="slds-hint-parent slds-wrap" key={item.SL_No__c}>
+                                    <td role="gridcell">
+                                        <div>{item.SL_No__c}</div>
+                                    </td>
+                                    <td role="gridcell" class="sticky-column-body">
+                                        <div class="slds-truncate slds-cell-wrap">{item.Description__c}</div>
+                                    </td>
+                                    <td role="gridcell">
+                                        <div>{item.UOM__c}</div>
+                                    </td>
+                                    <td role="gridcell">
+                                        <div class="slds-truncate slds-cell-wrap">{item.Specification__c}</div>
+                                    </td>
+                                    <td role="gridcell">
+                                        <div class="slds-truncate slds-cell-wrap">{item.Checking_Method__c}</div>
+                                    </td>
+                                    <template if:true={isSecondaryOrTertiary}>
+                                        <td role="gridcell">
+                                            <div>{item.Type_of_Work__c}</div>
+                                        </td>
+                                    </template>
+                                    <td role="gridcell">
+                                        <div>{item.Responsibility__c}</div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-textarea data-colname="PE Observation" data-recid={item.Id}
+                                                data-rowindx={indx} name="PE Observation" label="PE Observation"
+                                                variant="label-hidden" value={item.PeObservation}
+                                                onchange={handleInputChange}>
+                                            </lightning-textarea>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-textarea data-colname="SE QE Observation" data-recid={item.Id}
+                                                data-rowindx={indx} name="SE QE Observation" label="SE QE Observation"
+                                                variant="label-hidden" value={item.SeQeObservation}
+                                                onchange={handleInputChange}>
+                                            </lightning-textarea>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-textarea data-colname="Remarks" data-recid={item.Id}
+                                                data-rowindx={indx} name="Remarks" label="Remarks"
+                                                variant="label-hidden" value={item.Remarks}
+                                                onchange={handleInputChange}>
+                                            </lightning-textarea>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+                <div if:true={displayFooter} class="c_footer">
+                    <div class="slds-modal__footer">
+                        <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                            onclick={handleCancel}>Cancel
+                        </button>
+                        <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                            onclick={handleSave}>Save
+                        </button>
+                    </div>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

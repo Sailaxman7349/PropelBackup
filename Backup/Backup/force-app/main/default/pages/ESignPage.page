@@ -1,0 +1,154 @@
+<apex:page id="page" sidebar="false" docType="html-5.0" applyBodyTag="false" showHeader="false" controller="ESignPageController">
+    <head>
+        <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+        <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+        <script>var $ = jQuery.noConflict();</script>
+    </head> 
+    <apex:form id="Form">
+        <div class="header">
+            <h1>Propel Field Training Report</h1>
+        </div>
+        <div class="body">
+            <p>Body Content</p>
+        </div>
+        <div class="footer">
+            <center>
+                <div>
+                    <p style="color: black !important; font-size: 20px">Service Training Done</p>
+                    <br/>
+                    <canvas id="myCanvas" width="300" height="100" style="border: 2px solid black"></canvas>
+                    <br/>
+                    <button class="slds-button slds-button_success submitButton" onclick="Submit(); return false;">Submit</button>
+                    <br/>
+                    <button onclick="javascript:clearArea(); return false;">Clear Signature</button>
+                    <br/>
+                    <button class="slds-button slds-button_brand" onclick="Save(); return false;">Save</button>
+                </div>
+            </center>
+        </div>
+    </apex:form>
+    <script>
+        var parentId = '{!objParentId}';
+        var canvas = document.querySelector("canvas");
+        var ctx = canvas.getContext("2d");
+        canvas.height = 100;
+        canvas.width = 300;
+
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = '3';
+        var dibujando = false;
+        var m = { x: 0, y: 0 };
+
+        var eventsRy = [
+            { event: "mousedown", func: "onStart" },
+            { event: "touchstart", func: "onStart" },
+            { event: "mousemove", func: "onMove" },
+            { event: "touchmove", func: "onMove" },
+            { event: "mouseup", func: "onEnd" },
+            { event: "touchend", func: "onEnd" },
+            { event: "mouseout", func: "onEnd" }
+        ];
+
+        function onStart(evt) {
+            m = oMousePos(canvas, evt);
+            ctx.beginPath();
+            dibujando = true;
+        }
+
+        function onMove(evt) {
+            if (dibujando) {
+                ctx.moveTo(m.x, m.y);
+                m = oMousePos(canvas, evt);
+                ctx.lineTo(m.x, m.y);
+                ctx.stroke();
+            }
+        }
+
+        function onEnd(evt) {
+            dibujando = false;
+        }
+
+        function oMousePos(canvas, evt) {
+            var ClientRect = canvas.getBoundingClientRect();
+            var e = evt.touches ? evt.touches[0] : evt;
+
+            return {
+                x: Math.round(e.clientX - ClientRect.left),
+                y: Math.round(e.clientY - ClientRect.top)
+            };
+        }
+
+        for (var i = 0; i < eventsRy.length; i++) {
+            (function(i) {
+                var e = eventsRy[i].event;
+                var f = eventsRy[i].func;
+                canvas.addEventListener(e, function(evt) {
+                    evt.preventDefault();
+                    window[f](evt);
+                    return;
+                }, false);
+            })(i);
+        }
+
+        function clearArea() {
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+        }
+
+        function Submit() {
+            var canvas = document.getElementById('myCanvas');
+            var ctx = canvas.getContext('2d');
+            var w = 300;
+            var w1 = 100;
+            var drawn = '';
+            var d = ctx.getImageData(0, 0, w, w1);
+            var len = d.data.length;
+            for (var i = 0; i < len; i++) {
+                if (!d.data[i]) {
+                    drawn = 'false';
+                } else if (d.data[i]) {
+                    drawn = 'true';
+                    break;
+                }
+            }
+            if (drawn == 'false') {
+                alert("Signature cannot be empty");
+            } else {
+                saveSignature();
+            }
+        }
+
+        function Save() {
+            alert("Save button clicked");
+            // Add your save functionality here
+        }
+
+        function saveSignature() {
+            var strDataURI = canvas.toDataURL();
+            strDataURI = strDataURI.replace(/^data:image\/(png|jpg);base64,/, "");
+            Visualforce.remoting.Manager.invokeAction(
+                '{!$RemoteAction.ESignPageController.saveSignature}',
+                strDataURI, parentId,
+                function(result, event) {
+                    if (result) {
+                        saveForm(result);
+                    }
+                }
+            );
+        }
+
+        function saveForm(result) {
+            Visualforce.remoting.Manager.invokeAction(
+                '{!$RemoteAction.ESignPageController.saveAsPDF}',
+                result, parentId,
+                function(result, event) {
+                    if (result) {
+                        alert("PDF saved successfully");
+                    } else {
+                        alert("PDF generation failed");
+                    }
+                }
+            );
+        }
+    </script>
+</apex:page>

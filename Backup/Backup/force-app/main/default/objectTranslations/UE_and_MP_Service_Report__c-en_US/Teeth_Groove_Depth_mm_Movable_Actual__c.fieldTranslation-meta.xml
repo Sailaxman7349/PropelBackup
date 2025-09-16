@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Teeth Groove Depth (mm) Movable-Actual --></label>
+    <name>Teeth_Groove_Depth_mm_Movable_Actual__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,19 @@
+<aura:component implements="flexipage:availableForRecordHome,force:hasRecordId,lightning:isUrlAddressable,lightning:actionOverride" access="global" controller="UtilDAR">
+    <aura:attribute name="recordId" type="String"/>
+    <aura:attribute name="isSuccess" type="String"/>
+    <aura:attribute name="selectedRecordType" type="Object" />
+    <aura:attribute name="recordTypeId" type="String"/> <!-- Attribute for Record Type ID -->
+    <aura:attribute name="recordTypeName" type="String"/> <!-- Attribute for Record Type Name -->
+    <aura:attribute name="showComplaintRecordForm" type="Boolean" default="false"/><!-- Attribute to Control LWC Visibility -->
+    <aura:attribute name="showActivityRecordForm" type="Boolean" default="false"/>
+    <lightning:navigation aura:id="navService"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:if isTrue="{!v.isSuccess}">
+     <c:am_ComplaintCreationPage
+            objectApiName="Case"
+            recordTypeId="{!v.recordTypeId}"
+            recordTypeName="{!v.recordTypeName}"
+            oncancel="{!c.handleCancel}" 
+            onsave="{!c.handleSave}"/>
+    </aura:if>
+</aura:component>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Complaint_Case_Creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+OR($Profile.Name = &apos;Executive&apos;,
+$Profile.Name = &apos;Installation Head&apos;
+),
+RecordTypeName__c = &apos;Complaint&apos;
+)</errorConditionFormula>
+    <errorMessage>Only Activity Case can be created</errorMessage>
+</ValidationRule>

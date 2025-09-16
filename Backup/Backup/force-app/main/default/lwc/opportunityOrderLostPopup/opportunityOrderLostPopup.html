@@ -1,0 +1,64 @@
+<template>
+    <lightning-card title="Opportunity Lost Reasons">
+        <div class="slds-m-around_medium">
+            <lightning-combobox
+                name="opportunityStage"
+                label="Choose Opportunity Stage"
+                value={opportunityStage}
+                options={opportunityStageOptions}
+                onchange={handleopportunityStageChange}
+                required>
+            </lightning-combobox>
+
+            <!-- Main Reason -->
+            <template if:true={showClosedLost}>
+                <lightning-combobox
+                    name="OpportunityLostReason"
+                    label="Opportunity Lost Reason"
+                    value={opportunityLostReason}
+                    options={opportunityLostReasonOptions}
+                    onchange={handleOpportunityLostReasonChange}
+                    required>
+                </lightning-combobox>
+
+                <!-- Customer Dis-satisfied Reasons -->
+                <template if:true={showCustomerDisSatisfiedReasons}>
+                    <lightning-combobox
+                        name="CustomerDisSatisfiedReason"
+                        label="Customer Dis-satisfied Reason"
+                        value={customerDisSatisfiedReason}
+                        options={customerDisSatisfiedReasonOptions}
+                        onchange={handleCustomerDisSatisfiedChange}
+                        required>
+                    </lightning-combobox>
+
+                    <!-- Customer Dis-satisfied Other Reason -->
+                    <template if:true={showCustomerDisSatisfiedOtherReason}>
+                        <lightning-textarea
+                            label="Customer Dis-satisfied Other Reason"
+                            value={customerDisSatisfiedOtherReason}
+                            onchange={handleCustomerDisSatisfiedOtherReasonChange} required>
+                        </lightning-textarea>
+                    </template>
+                </template>
+
+                <!-- Other Reason -->
+                <template if:true={showOtherReason}>
+                    <lightning-textarea
+                        label="Other Reason"
+                        value={otherReason}
+                        onchange={handleOtherReasonChange} required>
+                    </lightning-textarea>
+                </template>
+            </template>
+            <br>
+            <!-- Save Button -->
+            <lightning-button
+                label="Save"
+                variant="brand"
+                class="slds-m-top_medium"
+                onclick={handleSave}>
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

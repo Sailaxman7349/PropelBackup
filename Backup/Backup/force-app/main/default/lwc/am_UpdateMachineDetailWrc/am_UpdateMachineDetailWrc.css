@@ -1,0 +1,21 @@
+.slds-bg_gray {
+    background-color: #f3f6f9; /* Grey color */
+    padding: 0.5rem; /* Adjust padding as needed */
+    font-size: 1rem; /* Adjust font size as needed */
+    font-weight: bold;
+    border-radius: 0.25rem; /* Optional: adds rounded corners */
+}
+.section{
+    background: #eee; 
+    border: 1px #ddd solid; /* Increased border width */
+    font-size: 15px; /* Increased font size */
+    padding: 10px 20px; /* Padding top/bottom and right/left */
+    margin: 10px; /* Optional: margin around the div */
+    border-radius: 0.25rem; /* Optional: adds rounded corners */
+}
+.slds-button-container {
+    display: flex;
+    justify-content: center; /* Aligns button to the right */
+    padding: 1rem; /* Adjust padding as needed */
+    gap: 1rem; /* Add space between buttons */
+}

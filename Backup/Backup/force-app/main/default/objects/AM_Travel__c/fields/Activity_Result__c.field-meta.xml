@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Result__c</fullName>
+    <label>Activity Result</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Activity_Purpose__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Activity Done</fullName>
+                <default>false</default>
+                <label>Activity Done</label>
+            </value>
+            <value>
+                <fullName>Advance Collected</fullName>
+                <default>false</default>
+                <label>Advance Collected</label>
+            </value>
+            <value>
+                <fullName>Advance Received</fullName>
+                <default>false</default>
+                <label>Advance Received</label>
+            </value>
+            <value>
+                <fullName>Appointment Made</fullName>
+                <default>false</default>
+                <label>Appointment Made</label>
+            </value>
+            <value>
+                <fullName>Attended</fullName>
+                <default>false</default>
+                <label>Attended</label>
+            </value>
+            <value>
+                <fullName>Billed</fullName>
+                <default>false</default>
+                <label>Billed</label>
+            </value>
+            <value>
+                <fullName>Collected</fullName>
+                <default>false</default>
+                <label>Collected</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>Courtesy Visit</fullName>
+                <default>false</default>
+                <label>Courtesy Visit</label>
+            </value>
+            <value>
+                <fullName>Data Collected</fullName>
+                <default>false</default>
+                <label>Data Collected</label>
+            </value>
+            <value>
+                <fullName>Data Not Collected</fullName>
+                <default>false</default>
+                <label>Data Not Collected</label>
+            </value>
+            <value>
+                <fullName>Disqualified</fullName>
+                <default>false</default>
+                <label>Disqualified</label>
+            </value>
+            <value>
+                <fullName>Disqualified Contact</fullName>
+                <default>false</default>
+                <label>Disqualified Contact</label>
+            </value>
+            <value>
+                <fullName>Duplicate Lead</fullName>
+                <default>false</default>
+                <label>Duplicate Lead</label>
+            </value>
+            <value>
+                <fullName>Email In-person</fullName>
+                <default>false</default>
+                <label>Email In-person</label>
+            </value>
+            <value>
+                <fullName>Enquiry Registered</fullName>
+                <default>false</default>
+                <label>Enquiry Registered</label>
+            </value>
+            <value>
+                <fullName>Escalated to HO</fullName>
+                <default>false</default>
+                <label>Escalated to HO</label>
+            </value>
+            <value>
+                <fullName>Follow up</fullName>
+                <default>false</default>
+                <label>Follow up</label>
+            </value>
+            <value>
+                <fullName>General Enquiry</fullName>
+                <default>false</default>
+                <label>General Enquiry</label>
+            </value>
+            <value>
+                <fullName>HO Meeting Completed</fullName>
+                <default>false</default>
+                <label>HO Meeting Completed</label>
+            </value>
+            <value>
+                <fullName>HO Visit Completed</fullName>
+                <default>false</default>
+                <label>HO Visit Completed</label>
+            </value>
+            <value>
+                <fullName>HO Visit with Customer</fullName>
+                <default>false</default>
+                <label>HO Visit with Customer</label>
+            </value>
+            <value>
+                <fullName>In Follow Up</fullName>
+                <default>false</default>
+                <label>In Follow Up</label>
+            </value>
+            <value>
+                <fullName>Informed to Project Engineer</fullName>
+                <default>false</default>
+                <label>Informed to Project Engineer</label>
+            </value>
+            <value>
+                <fullName>Informed to Service Engineer</fullName>
+                <default>false</default>
+                <label>Informed to Service Engineer</label>
+            </value>
+            <value>
+                <fullName>Issue Informed</fullName>
+                <default>false</default>
+                <label>Issue Informed</label>
+            </value>
+            <value>
+                <fullName>Issued</fullName>
+                <default>false</default>
+                <label>Issued</label>
+            </value>
+            <value>
+                <fullName>Not Attended</fullName>
+                <default>false</default>
+                <label>Not Attended</label>
+            </value>
+            <value>
+                <fullName>Not Collected</fullName>
+                <default>false</default>
+                <label>Not Collected</label>
+            </value>
+            <value>
+                <fullName>Not Completed</fullName>
+                <default>false</default>
+                <label>Not Completed</label>
+            </value>
+            <value>
+                <fullName>Not in Propel Scope</fullName>
+                <default>false</default>
+                <label>Not in Propel Scope</label>
+            </value>
+            <value>
+                <fullName>Not Interested</fullName>
+                <default>false</default>
+                <label>Not Interested</label>
+            </value>
+            <value>
+                <fullName>Not Issued</fullName>
+                <default>false</default>
+                <label>Not Issued</label>
+            </value>
+            <value>
+                <fullName>Not Propel Scope</fullName>
+                <default>false</default>
+                <label>Not Propel Scope</label>
+            </value>
+            <value>
+                <fullName>Not Responded</fullName>
+                <default>false</default>
+                <label>Not Responded</label>
+            </value>
+            <value>
+                <fullName>Not Responding</fullName>
+                <default>false</default>
+                <label>Not Responding</label>
+            </value>
+            <value>
+                <fullName>Not Visited</fullName>
+                <default>false</default>
+                <label>Not Visited</label>
+            </value>
+            <value>
+                <fullName>Offer Given</fullName>
+                <default>false</default>
+                <label>Offer Given</label>
+            </value>
+            <value>
+                <fullName>Order Finalized</fullName>
+                <default>false</default>
+                <label>Order Finalized</label>
+            </value>
+            <value>
+                <fullName>Order Lost</fullName>
+                <default>false</default>
+                <label>Order Lost</label>
+            </value>
+            <value>
+                <fullName>Order Lost Discussion Done</fullName>
+                <default>false</default>
+                <label>Order Lost Discussion Done</label>
+            </value>
+            <value>
+                <fullName>Order not Finalized</fullName>
+                <default>false</default>
+                <label>Order not Finalized</label>
+            </value>
+            <value>
+                <fullName>Order Won</fullName>
+                <default>false</default>
+                <label>Order Won</label>
+            </value>
+            <value>
+                <fullName>Partially Collected</fullName>
+                <default>false</default>
+                <label>Partially Collected</label>
+            </value>
+            <value>
+                <fullName>Partially Completed</fullName>
+                <default>false</default>
+                <label>Partially Completed</label>
+            </value>
+            <value>
+                <fullName>Pending/Postponed</fullName>
+                <default>false</default>
+                <label>Pending/Postponed</label>
+            </value>
+            <value>
+                <fullName>PO Collected</fullName>
+                <default>false</default>
+                <label>PO Collected</label>
+            </value>
+            <value>
+                <fullName>Registered as Dissatisfied</fullName>
+                <default>false</default>
+                <label>Registered as Dissatisfied</label>
+            </value>
+            <value>
+                <fullName>Registered the Customer Complaint</fullName>
+                <default>false</default>
+                <label>Registered the Customer Complaint</label>
+            </value>
+            <value>
+                <fullName>Site Visit Completed</fullName>
+                <default>false</default>
+                <label>Site Visit Completed</label>
+            </value>
+            <value>
+                <fullName>Site Visit Done</fullName>
+                <default>false</default>
+                <label>Site Visit Done</label>
+            </value>
+            <value>
+                <fullName>Support Done</fullName>
+                <default>false</default>
+                <label>Support Done</label>
+            </value>
+            <value>
+                <fullName>Technical Discussion Done</fullName>
+                <default>false</default>
+                <label>Technical Discussion Done</label>
+            </value>
+            <value>
+                <fullName>Timeline Delay</fullName>
+                <default>false</default>
+                <label>Timeline Delay</label>
+            </value>
+            <value>
+                <fullName>Timeline Delay Escalation to HO</fullName>
+                <default>false</default>
+                <label>Timeline Delay Escalation to HO</label>
+            </value>
+            <value>
+                <fullName>Under Negotiation</fullName>
+                <default>false</default>
+                <label>Under Negotiation</label>
+            </value>
+            <value>
+                <fullName>Visit Completed</fullName>
+                <default>false</default>
+                <label>Visit Completed</label>
+            </value>
+            <value>
+                <fullName>Visited</fullName>
+                <default>false</default>
+                <label>Visited</label>
+            </value>
+            <value>
+                <fullName>Follow Up Completed</fullName>
+                <default>false</default>
+                <label>Follow Up Completed</label>
+            </value>
+            <value>
+                <fullName>Week Off Completed</fullName>
+                <default>false</default>
+                <label>Week Off Completed</label>
+            </value>
+            <value>
+                <fullName>Meeting Completed</fullName>
+                <default>false</default>
+                <label>Meeting Completed</label>
+            </value>
+            <value>
+                <fullName>Meeting Attended</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Meeting Attended</label>
+            </value>
+            <value>
+                <fullName>Meeting Not attended</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Meeting Not attended</label>
+            </value>
+            <value>
+                <fullName>Negotiation Completed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Negotiation Completed</label>
+            </value>
+            <value>
+                <fullName>Negotiation Not Completed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Negotiation Not Completed</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PO Collection</controllingFieldValue>
+            <valueName>PO Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project Status Checking</controllingFieldValue>
+            <valueName>Courtesy Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project Status Checking</controllingFieldValue>
+            <controllingFieldValue>Service Issue</controllingFieldValue>
+            <controllingFieldValue>Customer Complaints Visit</controllingFieldValue>
+            <controllingFieldValue>Customer Dis-satisfaction</controllingFieldValue>
+            <controllingFieldValue>Erection Issue</controllingFieldValue>
+            <valueName>Escalated to HO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project Status Checking</controllingFieldValue>
+            <controllingFieldValue>Service Issue</controllingFieldValue>
+            <valueName>Registered as Dissatisfied</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project Status Checking</controllingFieldValue>
+            <valueName>Timeline Delay</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project Status Checking</controllingFieldValue>
+            <valueName>Timeline Delay Escalation to HO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ring Fencing Visit</controllingFieldValue>
+            <valueName>Not Visited</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ring Fencing Visit</controllingFieldValue>
+            <valueName>Visited</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Issue</controllingFieldValue>
+            <valueName>Informed to Service Engineer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Site Visit Taken</controllingFieldValue>
+            <controllingFieldValue>Commercial Discussion</controllingFieldValue>
+            <controllingFieldValue>Commissioning Verification</controllingFieldValue>
+            <controllingFieldValue>Enquiry Visit</controllingFieldValue>
+            <controllingFieldValue>Installation Status Checking</controllingFieldValue>
+            <controllingFieldValue>Layout Discussion</controllingFieldValue>
+            <controllingFieldValue>Negotiation Visit</controllingFieldValue>
+            <controllingFieldValue>Offer Discussion</controllingFieldValue>
+            <controllingFieldValue>PI Discussion</controllingFieldValue>
+            <valueName>Activity Done</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Site Visit Taken</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <controllingFieldValue>Customer HO Visit</controllingFieldValue>
+            <controllingFieldValue>Erection Issue</controllingFieldValue>
+            <controllingFieldValue>Follow-up</controllingFieldValue>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Enquiry Registered</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Site Visit Taken</controllingFieldValue>
+            <controllingFieldValue>Customer HO Visit</controllingFieldValue>
+            <valueName>Site Visit Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Site Visit Taken</controllingFieldValue>
+            <controllingFieldValue>Customer HO Visit</controllingFieldValue>
+            <valueName>Site Visit Done</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Spares Issue</controllingFieldValue>
+            <valueName>Issue Informed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Technical Discussion</controllingFieldValue>
+            <valueName>Technical Discussion Done</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO Visit with Customer</controllingFieldValue>
+            <valueName>HO Visit Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <controllingFieldValue>Meeting</controllingFieldValue>
+            <controllingFieldValue>Gift Issuance - Entity</controllingFieldValue>
+            <controllingFieldValue>Training the Juniors</controllingFieldValue>
+            <controllingFieldValue>Data Collection - Entity</controllingFieldValue>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <controllingFieldValue>Company Duty</controllingFieldValue>
+            <controllingFieldValue>Customer Discussion</controllingFieldValue>
+            <controllingFieldValue>Demo</controllingFieldValue>
+            <controllingFieldValue>DO Follow-up</controllingFieldValue>
+            <controllingFieldValue>Event Participation</controllingFieldValue>
+            <controllingFieldValue>General Discussion</controllingFieldValue>
+            <controllingFieldValue>Meeting With Customer</controllingFieldValue>
+            <controllingFieldValue>Internal Team Meeting</controllingFieldValue>
+            <valueName>Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <controllingFieldValue>Appointment Made</controllingFieldValue>
+            <controllingFieldValue>Follow-up</controllingFieldValue>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Appointment Made</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <valueName>Disqualified Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>General Enquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>In Follow Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Not in Propel Scope</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Not Interested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Visit)</controllingFieldValue>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Not Responded</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Email In-person</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Advance Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Billed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Duplicate Lead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Offer Given</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Order Lost</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Order Won</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Pending/Postponed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cold Call(Call)</controllingFieldValue>
+            <valueName>Under Negotiation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting</controllingFieldValue>
+            <controllingFieldValue>Training the Juniors</controllingFieldValue>
+            <controllingFieldValue>Data Collection - Entity</controllingFieldValue>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <controllingFieldValue>Customer Discussion</controllingFieldValue>
+            <controllingFieldValue>DO Follow-up</controllingFieldValue>
+            <controllingFieldValue>Event Participation</controllingFieldValue>
+            <controllingFieldValue>General Discussion</controllingFieldValue>
+            <valueName>Not Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gift Issuance - Entity</controllingFieldValue>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <controllingFieldValue>Event Participation</controllingFieldValue>
+            <valueName>Partially Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Tele calling Follow ups</controllingFieldValue>
+            <valueName>Follow Up Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Advance Collection</controllingFieldValue>
+            <valueName>Advance Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>After Sales Support</controllingFieldValue>
+            <valueName>Support Done</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Head Office Meeting</controllingFieldValue>
+            <valueName>HO Meeting Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO Visit</controllingFieldValue>
+            <valueName>HO Visit with Customer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO Visit</controllingFieldValue>
+            <controllingFieldValue>Courtesy Visit</controllingFieldValue>
+            <controllingFieldValue>Exclusive Courtesy Visit</controllingFieldValue>
+            <valueName>Visit Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Week Off</controllingFieldValue>
+            <valueName>Week Off Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Family Function</controllingFieldValue>
+            <controllingFieldValue>Plant Inauguration</controllingFieldValue>
+            <valueName>Attended</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Family Function</controllingFieldValue>
+            <controllingFieldValue>Plant Inauguration</controllingFieldValue>
+            <valueName>Not Attended</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data Collection</controllingFieldValue>
+            <valueName>Data Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Data Collection</controllingFieldValue>
+            <valueName>Data Not Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enquiry Register</controllingFieldValue>
+            <controllingFieldValue>Order Lost Collection</controllingFieldValue>
+            <controllingFieldValue>PIS Collection</controllingFieldValue>
+            <valueName>Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enquiry Register</controllingFieldValue>
+            <controllingFieldValue>Order Lost Collection</controllingFieldValue>
+            <controllingFieldValue>PIS Collection</controllingFieldValue>
+            <valueName>Not Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enquiry Register</controllingFieldValue>
+            <controllingFieldValue>PIS Collection</controllingFieldValue>
+            <valueName>Partially Collected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Erection Issue</controllingFieldValue>
+            <valueName>Informed to Project Engineer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Erection Issue</controllingFieldValue>
+            <valueName>Registered the Customer Complaint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow-up</controllingFieldValue>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Follow up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gift Issuance</controllingFieldValue>
+            <valueName>Issued</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Gift Issuance</controllingFieldValue>
+            <valueName>Not Issued</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Disqualified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO Lead</controllingFieldValue>
+            <valueName>Not Propel Scope</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO visit with the Customer</controllingFieldValue>
+            <valueName>Order Finalized</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HO visit with the Customer</controllingFieldValue>
+            <valueName>Order not Finalized</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Order Lost Discussion</controllingFieldValue>
+            <valueName>Order Lost Discussion Done</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,3 @@
+<aura:component implements="flexipage:availableForRecordHome,lightning:actionOverride,flexipage:availableForAllPageTypes,force:hasRecordId,force:lightningQuickAction">    
+    <iframe aura:id="pdfIframe" width="100%" height="500px" align="top" frameborder="0" src="{!'/apex/AM_ESignPage?id=' + v.recordId}" onload="{!c.handleIframeLoad}"></iframe>
+</aura:component>

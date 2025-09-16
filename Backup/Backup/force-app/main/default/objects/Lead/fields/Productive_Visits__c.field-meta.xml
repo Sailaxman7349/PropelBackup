@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Productive_Visits__c</fullName>
+    <formula>ISPICKVAL(Status, &quot;New&quot;) || ISPICKVAL(Status, &quot;In Progress&quot;) || ISPICKVAL(Status, &quot;Follow-up&quot;) || ISPICKVAL(Status, &quot;Waiting for Customer&quot;) || ISPICKVAL(Status, &quot;Site Visit Planned&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Productive Visits</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

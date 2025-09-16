@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Machine_Type__c</fullName>
+    <label>Machine Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AIR CLASSIFIER</fullName>
+                <default>false</default>
+                <label>AIR CLASSIFIER</label>
+            </value>
+            <value>
+                <fullName>AIR WASHER</fullName>
+                <default>false</default>
+                <label>AIR WASHER</label>
+            </value>
+            <value>
+                <fullName>APRON FEEDER</fullName>
+                <default>false</default>
+                <label>APRON FEEDER</label>
+            </value>
+            <value>
+                <fullName>CONE</fullName>
+                <default>false</default>
+                <label>CONE</label>
+            </value>
+            <value>
+                <fullName>CONE GYRATORY</fullName>
+                <default>false</default>
+                <label>CONE GYRATORY</label>
+            </value>
+            <value>
+                <fullName>CONE QM</fullName>
+                <default>false</default>
+                <label>CONE QM</label>
+            </value>
+            <value>
+                <fullName>CYCLONE DEWATERING</fullName>
+                <default>false</default>
+                <label>CYCLONE DEWATERING</label>
+            </value>
+            <value>
+                <fullName>DEWATERING</fullName>
+                <default>false</default>
+                <label>DEWATERING</label>
+            </value>
+            <value>
+                <fullName>ECO WASH</fullName>
+                <default>false</default>
+                <label>ECO WASH</label>
+            </value>
+            <value>
+                <fullName>GRIZZLY FEEDER</fullName>
+                <default>false</default>
+                <label>GRIZZLY FEEDER</label>
+            </value>
+            <value>
+                <fullName>GRIZZLY SCREEN</fullName>
+                <default>false</default>
+                <label>GRIZZLY SCREEN</label>
+            </value>
+            <value>
+                <fullName>HSI</fullName>
+                <default>false</default>
+                <label>HSI</label>
+            </value>
+            <value>
+                <fullName>HYDRO CYCLONE</fullName>
+                <default>false</default>
+                <label>HYDRO CYCLONE</label>
+            </value>
+            <value>
+                <fullName>INTEGRATED WASHING</fullName>
+                <default>false</default>
+                <label>INTEGRATED WASHING</label>
+            </value>
+            <value>
+                <fullName>JAW</fullName>
+                <default>false</default>
+                <label>JAW</label>
+            </value>
+            <value>
+                <fullName>PAN FEEDER</fullName>
+                <default>false</default>
+                <label>PAN FEEDER</label>
+            </value>
+            <value>
+                <fullName>PROFAST CONE</fullName>
+                <default>false</default>
+                <label>PROFAST CONE</label>
+            </value>
+            <value>
+                <fullName>PROFAST CONE QM</fullName>
+                <default>false</default>
+                <label>PROFAST CONE QM</label>
+            </value>
+            <value>
+                <fullName>PROFAST JAW</fullName>
+                <default>false</default>
+                <label>PROFAST JAW</label>
+            </value>
+            <value>
+                <fullName>PROFAST VSI</fullName>
+                <default>false</default>
+                <label>PROFAST VSI</label>
+            </value>
+            <value>
+                <fullName>PRO WASH</fullName>
+                <default>false</default>
+                <label>PRO WASH</label>
+            </value>
+            <value>
+                <fullName>ROLL CRUSHER</fullName>
+                <default>false</default>
+                <label>ROLL CRUSHER</label>
+            </value>
+            <value>
+                <fullName>SAND WASHER</fullName>
+                <default>false</default>
+                <label>SAND WASHER</label>
+            </value>
+            <value>
+                <fullName>SCALPER</fullName>
+                <default>false</default>
+                <label>SCALPER</label>
+            </value>
+            <value>
+                <fullName>SCREEN</fullName>
+                <default>false</default>
+                <label>SCREEN</label>
+            </value>
+            <value>
+                <fullName>THICKENER</fullName>
+                <default>false</default>
+                <label>THICKENER</label>
+            </value>
+            <value>
+                <fullName>TRACK CONE</fullName>
+                <default>false</default>
+                <label>TRACK CONE</label>
+            </value>
+            <value>
+                <fullName>TRACK CONE QM</fullName>
+                <default>false</default>
+                <label>TRACK CONE QM</label>
+            </value>
+            <value>
+                <fullName>TRACK JAW</fullName>
+                <default>false</default>
+                <label>TRACK JAW</label>
+            </value>
+            <value>
+                <fullName>TRACK SCALPER</fullName>
+                <default>false</default>
+                <label>TRACK SCALPER</label>
+            </value>
+            <value>
+                <fullName>TRACK SCREEN</fullName>
+                <default>false</default>
+                <label>TRACK SCREEN</label>
+            </value>
+            <value>
+                <fullName>TRACK STACKER</fullName>
+                <default>false</default>
+                <label>TRACK STACKER</label>
+            </value>
+            <value>
+                <fullName>TRACK VSI</fullName>
+                <default>false</default>
+                <label>TRACK VSI</label>
+            </value>
+            <value>
+                <fullName>VSI</fullName>
+                <default>false</default>
+                <label>VSI</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

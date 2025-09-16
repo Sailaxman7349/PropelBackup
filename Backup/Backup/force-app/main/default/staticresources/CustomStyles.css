@@ -1,0 +1,4 @@
+.hide-button .slds-button {
+    display: none !important;
+    opacity: 0;
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of the Feeding Equipment --></label>
+    <name>Type_of_the_Feeding_Equipment__c</name>
+    <picklistValues>
+        <masterLabel>Dumper</masterLabel>
+        <translation><!-- Dumper --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Loader</masterLabel>
+        <translation><!-- Loader --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

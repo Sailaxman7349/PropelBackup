@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stock Material Type --></label>
+    <name>Stock_Material_Type__c</name>
+    <picklistValues>
+        <masterLabel>Stock Pile</masterLabel>
+        <translation><!-- Stock Pile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surgebin</masterLabel>
+        <translation><!-- Surgebin --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

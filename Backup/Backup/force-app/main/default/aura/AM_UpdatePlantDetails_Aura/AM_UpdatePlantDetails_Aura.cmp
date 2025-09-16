@@ -1,0 +1,14 @@
+<aura:component  description="CreatePDFAura" implements="flexipage:availableForRecordHome,lightning:actionOverride,flexipage:availableForAllPageTypes,force:hasRecordId,force:lightningQuickAction" access="global" controller = "AM_ProformaPDFController" >
+    <aura:html tag="style">             
+        .slds-modal__container{        
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 80rem !important;
+        max-height: 200rem !important;
+        }        
+    </aura:html>    
+<aura:attribute name="recordId" type="String"/>
+    
+  
+<c:am_updatePlantDetailsCase recordId="{!v.recordId}"></c:am_updatePlantDetailsCase>
+</aura:component>

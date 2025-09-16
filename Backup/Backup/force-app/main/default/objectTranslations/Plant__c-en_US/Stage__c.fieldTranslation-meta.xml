@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>Stage__c</name>
+    <picklistValues>
+        <masterLabel>I-Stage</masterLabel>
+        <translation><!-- I-Stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>II-Stage</masterLabel>
+        <translation><!-- II-Stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>III-Stage</masterLabel>
+        <translation><!-- III-Stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IV-Stage</masterLabel>
+        <translation><!-- IV-Stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>V-Stage</masterLabel>
+        <translation><!-- V-Stage --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

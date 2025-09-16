@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Warranty Registration Certificate</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Warranty Registration Certificates</value>
+    </caseValues>
+    <layouts>
+        <layout>CONE AVC-F Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>CONE QM-PM</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>ECO WASH Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>GRIZZLY FEEDER Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>JAW AVJ Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>SAND WASHER Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>SEMI MOBILE Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>STATIONARY Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>VIBRATING SCREEN Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>VSI AVVI Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Warranty Registration Certificate Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Edit Machine Detail --></label>
+        <name>Edit_Machine_Detail</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- CONE AVC-F --></label>
+        <name>CONE_AVC_F</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- CONE QM-PM --></label>
+        <name>CONE_QM_PM</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- ECO WASH --></label>
+        <name>ECO_WASH</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- GRIZZLY FEEDER --></label>
+        <name>GRIZZLY_FEEDER</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- JAW AVJ --></label>
+        <name>JAW_AVJ</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- SAND WASHER --></label>
+        <name>SAND_WASHER</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- SEMI MOBILE --></label>
+        <name>SEMI_MOBILE</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- STATIONARY --></label>
+        <name>STATIONARY</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- VIBRATING SCREEN --></label>
+        <name>VIBRATING_SCREEN</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- VSI AVVI --></label>
+        <name>VSI_AVVI</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- New --></label>
+        <name>New</name>
+    </webLinks>
+</CustomObjectTranslation>

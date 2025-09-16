@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Order_Lost_Validation</fullName>
+    <active>true</active>
+    <description>If the order status is selected as  order last , then fill the order lost reason field</description>
+    <errorConditionFormula>AND(ISPICKVAL( Status , &quot;Order Lost&quot;),  ISPICKVAL( Order_Lost_Reasons__c , &quot;&quot;) )</errorConditionFormula>
+    <errorDisplayField>Order_Lost_Reasons__c</errorDisplayField>
+    <errorMessage>Order Lost Reason is Mandatory Before Saving the Record</errorMessage>
+</ValidationRule>

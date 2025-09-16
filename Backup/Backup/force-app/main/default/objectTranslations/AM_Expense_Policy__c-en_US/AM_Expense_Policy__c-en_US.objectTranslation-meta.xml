@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Expense Policy</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Expense Policies</value>
+    </caseValues>
+    <layouts>
+        <layout>Expense Policy Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>International Expense Policy Layout</layout>
+        <sections>
+            <label><!-- AFRICA --></label>
+            <section>AFRICA</section>
+        </sections>
+        <sections>
+            <label><!-- ANDEAN --></label>
+            <section>ANDEAN</section>
+        </sections>
+        <sections>
+            <label><!-- CARIBBEAN --></label>
+            <section>CARIBBEAN</section>
+        </sections>
+        <sections>
+            <label><!-- CENTRAL  AMERICA --></label>
+            <section>CENTRAL  AMERICA</section>
+        </sections>
+        <sections>
+            <label><!-- CIS --></label>
+            <section>CIS</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- EUROPE --></label>
+            <section>EUROPE</section>
+        </sections>
+        <sections>
+            <label><!-- MIDDLE EAST --></label>
+            <section>MIDDLE EAST</section>
+        </sections>
+        <sections>
+            <label><!-- NORTH AMERICA --></label>
+            <section>NORTH AMERICA</section>
+        </sections>
+        <sections>
+            <label><!-- OCEANIA --></label>
+            <section>OCEANIA</section>
+        </sections>
+        <sections>
+            <label><!-- REST OF SOUTH AMERICA --></label>
+            <section>REST OF SOUTH AMERICA</section>
+        </sections>
+        <sections>
+            <label><!-- ROW --></label>
+            <section>ROW</section>
+        </sections>
+        <sections>
+            <label><!-- SAARC --></label>
+            <section>SAARC</section>
+        </sections>
+        <sections>
+            <label><!-- SOUTH EAST ASIA --></label>
+            <section>SOUTH EAST ASIA</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Domestic --></label>
+        <name>Domestic</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- International --></label>
+        <name>International</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Service Domestic --></label>
+        <name>Service_Domestic</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

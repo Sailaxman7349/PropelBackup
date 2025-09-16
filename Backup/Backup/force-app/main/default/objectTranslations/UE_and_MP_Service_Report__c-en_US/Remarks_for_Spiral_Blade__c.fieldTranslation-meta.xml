@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Remarks for Spiral Blade --></label>
+    <name>Remarks_for_Spiral_Blade__c</name>
+    <picklistValues>
+        <masterLabel>Cut Section Collected</masterLabel>
+        <translation><!-- Cut Section Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finger Prints</masterLabel>
+        <translation><!-- Finger Prints --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

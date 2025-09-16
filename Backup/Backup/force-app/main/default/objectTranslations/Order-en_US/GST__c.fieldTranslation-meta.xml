@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- GST Type --></label>
+    <name>GST__c</name>
+    <picklistValues>
+        <masterLabel>IGST</masterLabel>
+        <translation><!-- IGST --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SCGST</masterLabel>
+        <translation><!-- SCGST --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Substitute RM --></label>
+    <name>Substitute_RM__c</name>
+    <relationshipLabel><!-- Service Territory User Mappings (Substitute RM) --></relationshipLabel>
+</CustomFieldTranslation>

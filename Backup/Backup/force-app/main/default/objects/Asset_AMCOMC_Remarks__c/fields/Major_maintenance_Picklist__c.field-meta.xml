@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Major_maintenance_Picklist__c</fullName>
+    <label>Major maintenance Picklist</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Screen 1 &amp; 2</fullName>
+                <default>false</default>
+                <label>Screen 1 &amp; 2</label>
+            </value>
+            <value>
+                <fullName>Conveyors</fullName>
+                <default>false</default>
+                <label>Conveyors</label>
+            </value>
+            <value>
+                <fullName>Feeders</fullName>
+                <default>false</default>
+                <label>Feeders</label>
+            </value>
+            <value>
+                <fullName>Structures</fullName>
+                <default>false</default>
+                <label>Structures</label>
+            </value>
+            <value>
+                <fullName>Grizzly Feeder</fullName>
+                <default>false</default>
+                <label>Grizzly Feeder</label>
+            </value>
+            <value>
+                <fullName>Constraints/Remarks</fullName>
+                <default>false</default>
+                <label>Constraints/Remarks</label>
+            </value>
+            <value>
+                <fullName>Breakdown(if any)</fullName>
+                <default>false</default>
+                <label>Breakdown(if any)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

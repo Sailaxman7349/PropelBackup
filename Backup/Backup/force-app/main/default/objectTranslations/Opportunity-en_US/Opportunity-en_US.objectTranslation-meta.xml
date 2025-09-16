@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>Opportunity Layout</layout>
+        <sections>
+            <label><!-- Advance Payment --></label>
+            <section>Advance Payment</section>
+        </sections>
+        <sections>
+            <label><!-- FlowSheet --></label>
+            <section>FlowSheet</section>
+        </sections>
+        <sections>
+            <label><!-- Layout --></label>
+            <section>Layout</section>
+        </sections>
+        <sections>
+            <label><!-- Location Information --></label>
+            <section>Location Information</section>
+        </sections>
+        <sections>
+            <label><!-- RFQ --></label>
+            <section>RFQ</section>
+        </sections>
+        <sections>
+            <label><!-- Totals --></label>
+            <section>Totals</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Close Opportunity --></label>
+        <name>CloseOpportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Close Opportunity --></label>
+        <name>Close_Opportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create DAR --></label>
+        <name>CreateDAR</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create DAR --></label>
+        <name>Create_DAR</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Pin Location --></label>
+        <name>Pin_Location</name>
+    </quickActions>
+    <validationRules>
+        <errorMessage><!-- Opportunity cannot be marked as Closed Won unless Advance Amount is provided when Advance Required is checked. --></errorMessage>
+        <name>AdvanceRequiredIsTrueBefore_ClosedWon</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please Fill the Advance Amount Before changing the Opportunity stage --></errorMessage>
+        <name>Advance_Amt_Mandatory</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage>
+            <!-- Mandatory fields needs to be filled. Please check the following Fields are filled :
+Feed Size, Output Product Size, Stock Material Type, Rock Source Type. -->
+        </errorMessage>
+        <name>Mandatory_Field_If_FS_or_Layout_Required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage>
+            <!-- Mandatory Fields are missing. Please ensure the following fields are filled:
+Dealer Involved Yes / No, Product Group. -->
+        </errorMessage>
+        <name>Mandatory_Field_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please fill the Contact Email before Quote creation --></errorMessage>
+        <name>Mandatory_Field_before_Quote_Creation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Grand total must be greater than zero or No quote is synched with this opportunity --></errorMessage>
+        <name>RequireSyncedQuoteIdBeforeClosedWon</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Manager&apos;s Comments are required when marking the Opportunity as closed lost. --></errorMessage>
+        <name>Require_Manager_Comments_Closed_Lost</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only BDM Users can edit the BDM Comments field. --></errorMessage>
+        <name>Restrict_BDM_Comments_field</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Opportunity Lost Reason is required when the Stage is Closed Lost. --></errorMessage>
+        <name>Restrict_Closed_Lost_stage</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only the Opportunity Owner&apos;s Manager can edit the Manager Comments field. --></errorMessage>
+        <name>Restrict_Manager_Comments_Field_Access</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Can be edited only by Regional Manager / Country Head / JMD / MD --></errorMessage>
+        <name>Restrict_from_Changing_status</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- &quot;The selected Product Group is not valid for the specified Opportunity Type.&quot; --></errorMessage>
+        <name>Validate_Picklist_On_Opportunity_Type</name>
+    </validationRules>
+</CustomObjectTranslation>

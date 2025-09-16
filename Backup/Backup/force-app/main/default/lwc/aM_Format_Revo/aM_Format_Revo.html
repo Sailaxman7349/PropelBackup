@@ -1,0 +1,199 @@
+<template>
+    <lightning-card title="AMC PLANT DAILY PROGRESS REPORT">
+
+        <div class= "slds-align_absolute-center">
+            <lightning-input label="Date" type="date" value={selectedDate} onchange={handleDateChange}>
+            </lightning-input>
+        </div>
+
+        <lightning-accordion allow-multiple-sections-open>
+            <lightning-accordion-section name="crushingProduction" label="A. CRUSHING PRODUCTION">
+                <template if:true={tonnageRecordsAvailable}>
+                    <lightning-layout>
+                        <lightning-layout-item size="12">
+                            <div class="table-container" tabindex="0">
+                                <table
+                                    class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                                    <thead>
+                                        <tr class="slds-line-height_reset">
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Description">Description</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Unit">Unit</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Qty for the Day">Qty for the Day</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Cumulative for the Month">Cum for the Month</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Cumulative till Date">Cum till Date</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Remarks">Remarks</div>
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <template if:true={crushingProductionData}>
+                                            <template for:each={crushingProductionData} for:item="row">
+                                                <tr key={row.id}>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.description}> {row.description}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.unit}>{row.unit}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.qtyForTheDay}> {row.qtyForTheDay}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.cumForTheMonth}> {row.cumForTheMonth}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.cumTillDate}> {row.cumTillDate}</div>
+                                                    </td>
+                                                    <td>
+                                                        <template if:true={row.isRemarksEditable}>
+                                                        <lightning-input type="text" name="remarks" value={row.remarks}
+                                                            data-id={row.id} onchange={handletonnageValueChange}>
+                                                        </lightning-input>
+                                                        </template>
+                                                    </td>
+                                                </tr>
+                                            </template>
+                                        </template>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </template>
+                <template if:false={tonnageRecordsAvailable}>
+                    <div class="slds-text-align_center slds-text-title_caps">No Tonnage Readings data found.</div>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="plantHmrRun" label="B. PLANT HMR RUN DETAILS">
+                <template if:true={hoursReadingsAvailable}>
+                    <lightning-layout>
+                        <lightning-layout-item size="12">
+                            <div class="table-container" tabindex="0">
+                                <table
+                                    class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                                    <thead>
+                                        <tr class="slds-line-height_reset">
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Description">Description</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Unit">Unit</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="HMR run for the day">HMR run for the day</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Cum HMR For the month">Cum HMR For the month</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Cum Hrs Till date">Cum Hrs Till date</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Remarks">Remarks</div>
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <template if:true={hoursReadingData}>
+                                            <template for:each={hoursReadingData} for:item="row">
+                                                <tr key={row.id}>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.description}> {row.asset}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.unit}>{row.unit}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.qtyForTheDay}>{row.hmrForTheDay}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.cumForTheMonth}> {row.cumHmrForTheMonth}</div>
+                                                    </td>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.cumTillDate}> {row.cumHmrTillDate}</div>
+                                                    </td>
+                                                    <td>
+                                                        <lightning-input class="slds-truncate" type="text" name="remarks" data-id={row.id} value={row.remarks} onchange={handleHoursValueChange}></lightning-input>
+                                                    </td>
+                                                </tr>
+                                            </template>
+                                        </template>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </template>
+                <template if:false={hoursReadingsAvailable}>
+                    <div class="slds-text-align_center slds-text-title_caps">No Hours Reading data found.</div>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="majorMaintenance" label="C. MAJOR MAINTENANCE DETAILS">
+                <template if:true={amcOmcRemarksAvailable}>
+                    <lightning-layout>
+                        <lightning-layout-item size="12">
+                            <div class="table-container" tabindex="0">
+                                <table
+                                    class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                                    <thead>
+                                        <tr class="slds-line-height_reset">
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Description">Description</div>
+                                            </th>
+                                            <th scope="col">
+                                                <div class="slds-truncate" title="Remarks">Remarks</div>
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <template if:true={amcOmcRemarks}>
+                                            <template for:each={amcOmcRemarks} for:item="row">
+                                                <tr key={row.id}>
+                                                    <td>
+                                                        <div class="slds-truncate" title={row.Name}> {row.Name}</div>
+                                                    </td>
+                                                    <td>
+                                                        <lightning-input type="text" value={row.remarks} data-id={row.id} onchange={handleRemarksChange}></lightning-input>
+                                                    </td>
+                                                </tr>
+                                            </template>
+                                        </template>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </template>
+                <template if:false={amcOmcRemarksAvailable}>
+                    <div class="slds-text-align_center slds-text-title_caps">No Hours Reading data found.</div>
+                </template>
+            </lightning-accordion-section>
+        </lightning-accordion>
+        <template if:true={amcOmcRemarksAvailable}>
+            <template for:each={otherRemarks} for:item="row">
+            <lightning-input key={row.id} label={row.Name} data-id={row.id} value={row.remarks} onchange={handleRemarksChange}></lightning-input>
+            </template>
+        </template>
+        <div if:true={displayFooter} class="c_footer">
+            <div class="slds-modal__footer">
+                <button class="slds-button slds-button_neutral" aria-label="Cancel and close" onclick={handleCancel}>Cancel
+                </button>
+                <button class="slds-button slds-button_brand" disabled={disableSaveAction} onclick={handleSave}>Save
+                </button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BDM_Visiblity__c</fullName>
+    <formula>IF($UserRole.DeveloperName == &apos;BDM_Manager&apos;,
+ Owner:User.ManagerId == $User.Id
+, OR($UserRole.DeveloperName != &apos;Executive_BDM&apos;, OwnerId ==   $User.Id   ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>BDM Visiblity</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

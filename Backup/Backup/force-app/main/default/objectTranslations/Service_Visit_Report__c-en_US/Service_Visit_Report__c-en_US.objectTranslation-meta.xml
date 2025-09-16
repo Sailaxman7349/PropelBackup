@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Service Visit Report</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Service Visit Reports</value>
+    </caseValues>
+    <layouts>
+        <layout>Service Visit Report Layout</layout>
+        <sections>
+            <label><!-- Application Details --></label>
+            <section>Application Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Customer Details --></label>
+            <section>Customer Details</section>
+        </sections>
+        <sections>
+            <label><!-- Maintenance Observation &amp; Suggestions for Customer --></label>
+            <section>Maintenance Observation &amp; Suggestions for Customer</section>
+        </sections>
+        <sections>
+            <label><!-- Observations &amp; Action Taken --></label>
+            <section>Observations &amp; Action Taken</section>
+        </sections>
+        <sections>
+            <label><!-- Plant Information --></label>
+            <section>Plant Information</section>
+        </sections>
+        <sections>
+            <label><!-- Recommended Spares --></label>
+            <section>Recommended Spares</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

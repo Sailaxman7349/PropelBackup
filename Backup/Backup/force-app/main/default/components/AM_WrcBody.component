@@ -1,0 +1,414 @@
+<apex:component >
+    <apex:attribute name="wrc" type="Warranty_Registration_Certificate__c" description="WRC Record" required="true"/>
+    <apex:attribute name="checkpointRecords" type="AM_WrcCheckpointsWrapper[]" description="Equipment Record" required="true"/>
+    <apex:attribute name="equipmentName" type="String" description="Equipment Name" required="false"/>
+    <apex:attribute name="imageURL" type="String" description="URL of the signature image" required="false"/>
+    <apex:attribute name="traineeDetails" type="Trainee_Details__c[]" description="Trainee details" required="false"/>
+    <html>
+        <head>
+            <style type="text/css" media="print">
+                @page {
+                    size: A4;
+                    @middle-left {
+                        content: element(header);
+                    }
+                    @bottom-left {
+                        content: element(footer);
+                    }
+                    @bottom-right {
+                        font-family: Arial Unicode MS;
+                        font-size: 6pt;
+                        content: " ";
+                    }
+                }
+                div.header {
+                    padding: 2px;
+                    position: running(header);
+                }
+                div.body {
+                    padding: 4px;
+                }
+                div.footer {
+                    display: block;
+                    padding: 5px;
+                    position: running(footer);
+                }     
+                .pagenumber:before {
+                    content: counter(page);
+                }
+                .pagecount:before {
+                    content: counter(pages);
+                }
+                .table-container {
+                    font-weight: lighter;
+                    font-family: verdana;
+                    font-size: 9px;
+                    border: 1px solid black;
+                    width: 100%;        
+                }
+                .page-break {
+                    page-break-before: always;
+                }
+                /* Make both tables the same height */
+                .table-wrapper {
+                    display: flex;
+                    flex-direction: column;
+                    height: 100%;
+                }
+                .table-wrapper .table {
+                    flex-grow: 1;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="footer">
+                <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+            </div>
+            <div style="text-align: center;">
+                <h1 style="font-family: verdana; font-size: 14px; font-weight: bold;">{!equipmentName}</h1>
+            </div>
+            <table style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 50%; vertical-align: top;">
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <td style="width: 33%; text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>MODEL</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Machine_Model_Name__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width: 33%; text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Complaint/Activity Id</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Activity__r.Complaint_Activity_Id__c}" /> , &nbsp; <apex:outputText value="{!wrc.Activity__r.CaseNumber}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>COMMISSIONING DATE</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                        <apex:param value="{!wrc.Commissioning_Date__c}" />
+                                    </apex:outputText>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>CUSTOMER NAME</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Activity__r.Account.Name}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>PHONE NUMBER</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Customer_Phone_Number__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>COMMUNICATION ADDRESS</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Name))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Name}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Service_Region__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Service_Region__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_Address1__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_Address1__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_Address_2__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_Address_2__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_Address_3__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_Address_3__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_City__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_City__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_District__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_District__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_State__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_State__c}" />, &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_Country__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_Country__c}" /> &nbsp; - &nbsp;
+                                    </apex:outputPanel>
+                                    <apex:outputPanel rendered="{!NOT(ISBLANK(wrc.Activity__r.Plant__r.Plant_Pincode__c))}">
+                                        <apex:outputText value="{!wrc.Activity__r.Plant__r.Plant_Pincode__c}" /><br/>
+                                    </apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>CUSTOMER REPRESENTATIVE</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Activity__r.Contact.Name}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>POSITION</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Activity__r.Contact.Designation__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>CONTACT NUMBER</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputText value="{!wrc.Activity__r.ContactPhone}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td style="width: 50%; vertical-align: top;">
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <td style="width: 85%; text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Warranty Certificate Received</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_1__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_1__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Operation &amp; Maintanence Manual Received</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_2__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_2__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Delivery Date as Promised</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_3__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_3__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Installation &amp; Comissioning Performance</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_4__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_4__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Resposive to meet requirement</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_5__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_5__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Critical Operation and Maintanence Points Explained</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_6__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_6__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Safety Precautions Explained</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_7__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_7__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>Generally satisfied with all Management Contacts</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <apex:outputPanel layout="none" rendered="{!wrc.WRC_Status_8__c}">Yes</apex:outputPanel>
+                                    <apex:outputPanel layout="none" rendered="{!NOT(wrc.WRC_Status_8__c)}">No</apex:outputPanel>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: middle; font-weight:bold">
+                                    <div>&nbsp;</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: middle;">
+                                    <div></div>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 30%; text-align: left; vertical-align: middle; font-weight:bold">
+                        <div>APPLICATION</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!wrc.Application__c}" />
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 48%; vertical-align: top;">
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">SL. No.</th>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">EQUIPMENT : {!equipmentName}</th>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">Checked</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <apex:repeat value="{!checkpointRecords}" var="record">
+                                    <tr>
+                                        <td style="text-align: left; vertical-align: middle">{!record.slNo}</td>
+                                        <td style="text-align: left; vertical-align: middle">{!record.checkPoint}</td>
+                                        <td style="text-align: left; vertical-align: middle">
+                                            <apex:outputPanel layout="none" rendered="{!record.status}">Yes</apex:outputPanel>
+                                            <apex:outputPanel layout="none" rendered="{!NOT(record.status)}">No</apex:outputPanel>
+                                        </td>
+                                    </tr>
+                                </apex:repeat>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td style="width: 48%; vertical-align: top;">
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">TRAINING to OPERATORS</th>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">Yes/No</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="text-align: left; vertical-align: middle">Training of safety Installations</td>
+                                    <td style="text-align: left; vertical-align: middle">
+                                        <apex:outputPanel layout="none" rendered="{!wrc.Training_of_safety_Installations__c}">Yes</apex:outputPanel>
+                                        <apex:outputPanel layout="none" rendered="{!NOT(wrc.Training_of_safety_Installations__c)}">No</apex:outputPanel>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: left; vertical-align: middle">Working Operation of the Equipment</td>
+                                    <td style="text-align: left; vertical-align: middle">
+                                        <apex:outputPanel layout="none" rendered="{!wrc.Working_Operation_of_the_Equipment__c}">Yes</apex:outputPanel>
+                                        <apex:outputPanel layout="none" rendered="{!NOT(wrc.Working_Operation_of_the_Equipment__c)}">No</apex:outputPanel>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: left; vertical-align: middle">Maintanence of the Equipment</td>
+                                    <td style="text-align: left; vertical-align: middle">
+                                        <apex:outputPanel layout="none" rendered="{!wrc.Maintenance_of_the_Equipment__c}">Yes</apex:outputPanel>
+                                        <apex:outputPanel layout="none" rendered="{!NOT(wrc.Maintenance_of_the_Equipment__c)}">No</apex:outputPanel>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <br/>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">Name of Participant Attended Training</th>
+                                    <th style="text-align: left; vertical-align: middle; font-weight:bold">Yes/No</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <apex:repeat value="{!traineeDetails}" var="td">
+                                    <tr>
+                                        <td style="text-align: left; vertical-align: middle">{!td.Designation__c} - {!td.Trainee_Name__c}</td>
+                                        <td style="text-align: left; vertical-align: middle">
+                                            <apex:outputPanel layout="none" rendered="{!td.Attented__c}">Yes</apex:outputPanel>
+                                            <apex:outputPanel layout="none" rendered="{!NOT(td.Attented__c)}">No</apex:outputPanel>
+                                        </td>
+                                    </tr>
+                                </apex:repeat>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: {!IF(wrc.RecordType.DeveloperName == 'CONE_AVC_F' || wrc.RecordType.DeveloperName == 'CONE_QM_PM', '33.33%', '50%')}">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Equipment SL. No. 
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!wrc.Machine_Serial_Number__c}" />
+                            </span>
+                        </div>
+                    </td>
+                    <apex:outputPanel layout="none" rendered="{!wrc.RecordType.DeveloperName == 'CONE_AVC_F' || wrc.RecordType.DeveloperName == 'CONE_QM_PM'}">
+                        <td style="width: 33.33%;">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                    Power Pack SL. No. 
+                                </span>
+                                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                    <apex:outputText value="{!wrc.Power_Pack_SL_No__c}" />
+                                </span>
+                            </div>
+                        </td>
+                    </apex:outputPanel>
+                    <td style="width: {!IF(wrc.RecordType.DeveloperName == 'CONE_AVC_F' || wrc.RecordType.DeveloperName == 'CONE_QM_PM', '33.33%', '50%')}">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Erection Date
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!wrc.Erection_Date__c}" />
+                                </apex:outputText>
+                            </span>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+            <p style="font-family: verdana; font-size: 10px; text-align: justify;">
+                Propel warranty is valid for a period of 12-months of their Equipment performances with effect from the date of commissioning of plant or 18-months from the date of invoice or 4000hrs of Operation, which ever is earlier. The same will be considered against metallurgical / manufacturing defect due to bad workman ship only. This warranty is not applicable if the plant is not erected / signed and ready for commissioning within 3-months from the date of invoice. Warranty will not be applicable for Rubber items, Wear Parts (items which directly in contact with feed material), Electrical Components, Bearings (@2000 working hours Life only for Screen Bearings), Fasteners and Items damage caused by improper operation; wear and tear of spares, alterations done by the buyer without OEM (Original Equipment Manufacturers) approval like "use of VFD / others", or Non-Propel Spares parts is used during the period of warranty or consequential damages caused due to improper feed material. 
+            </p>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 50%; vertical-align: bottom;">
+                        (For PROPEL)<br/>
+                        Name - {!wrc.CreatedBy.Name}
+                    </td>
+                    <td style="width: 50%">
+                        <apex:image url="{!imageURL}" width="80px" height="50px"/><br/>
+                        (Signature of Customer)<br/>
+                        Name - {!wrc.Activity__r.Contact.Name}
+                    </td>
+                </tr>
+            </table>
+        </body>
+    </html>
+</apex:component>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SAP_Order_Callout_Sales_Document_Type__c</fullName>
+    <label>Sales Document Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SD</fullName>
+                <default>false</default>
+                <label>Subs.Dlv.Free of Ch.</label>
+            </value>
+            <value>
+                <fullName>ZAMC</fullName>
+                <default>false</default>
+                <label>Standard Order</label>
+            </value>
+            <value>
+                <fullName>ZAST</fullName>
+                <default>false</default>
+                <label>AV:Asset Order</label>
+            </value>
+            <value>
+                <fullName>ZBPO</fullName>
+                <default>false</default>
+                <label>AV:Batch.Plant Sales</label>
+            </value>
+            <value>
+                <fullName>ZCMR</fullName>
+                <default>false</default>
+                <label>AV:Credit Memo Requ.</label>
+            </value>
+            <value>
+                <fullName>ZDEO</fullName>
+                <default>false</default>
+                <label>AV:Equipment Sales</label>
+            </value>
+            <value>
+                <fullName>ZDMR</fullName>
+                <default>false</default>
+                <label>AV:Debit Memo Requ.</label>
+            </value>
+            <value>
+                <fullName>ZEFC</fullName>
+                <default>false</default>
+                <label>AV:Export FOC</label>
+            </value>
+            <value>
+                <fullName>ZEFO</fullName>
+                <default>false</default>
+                <label>AV:Export FOC OPEL</label>
+            </value>
+            <value>
+                <fullName>ZEJO</fullName>
+                <default>false</default>
+                <label>AV:Export Jobwork</label>
+            </value>
+            <value>
+                <fullName>ZEKR</fullName>
+                <default>false</default>
+                <label>Exhibition Returns</label>
+            </value>
+            <value>
+                <fullName>ZEOR</fullName>
+                <default>false</default>
+                <label>AV:Export Order</label>
+            </value>
+            <value>
+                <fullName>ZESE</fullName>
+                <default>false</default>
+                <label>AV:Export Ser. Order</label>
+            </value>
+            <value>
+                <fullName>ZESO</fullName>
+                <default>false</default>
+                <label>AV:Export Spare Ope.</label>
+            </value>
+            <value>
+                <fullName>ZESR</fullName>
+                <default>false</default>
+                <label>AV:Export Spare Ord.</label>
+            </value>
+            <value>
+                <fullName>ZEVO</fullName>
+                <default>false</default>
+                <label>AV:EV Truck Sales</label>
+            </value>
+            <value>
+                <fullName>ZEXE</fullName>
+                <default>false</default>
+                <label>Exhibition Issue</label>
+            </value>
+            <value>
+                <fullName>ZEXF</fullName>
+                <default>false</default>
+                <label>Exhibition Fill up</label>
+            </value>
+            <value>
+                <fullName>ZEXH</fullName>
+                <default>false</default>
+                <label>AV:Exhibition Order</label>
+            </value>
+            <value>
+                <fullName>ZEXI</fullName>
+                <default>false</default>
+                <label>AV:Export Incentive</label>
+            </value>
+            <value>
+                <fullName>ZEXL</fullName>
+                <default>false</default>
+                <label>AV:Export License</label>
+            </value>
+            <value>
+                <fullName>ZEXP</fullName>
+                <default>false</default>
+                <label>Exhibition Pick-up</label>
+            </value>
+            <value>
+                <fullName>ZEXR</fullName>
+                <default>false</default>
+                <label>AV:Exhibition Sales</label>
+            </value>
+            <value>
+                <fullName>ZFDC</fullName>
+                <default>false</default>
+                <label>AV:FOC Delivery</label>
+            </value>
+            <value>
+                <fullName>ZFOC</fullName>
+                <default>false</default>
+                <label>AV:FOC Sale</label>
+            </value>
+            <value>
+                <fullName>ZFRE</fullName>
+                <default>false</default>
+                <label>AV:Plant Return</label>
+            </value>
+            <value>
+                <fullName>ZICJ</fullName>
+                <default>false</default>
+                <label>AV:Inter CO Jobwork</label>
+            </value>
+            <value>
+                <fullName>ZICO</fullName>
+                <default>false</default>
+                <label>AV:Inter. Comp.Order</label>
+            </value>
+            <value>
+                <fullName>ZISA</fullName>
+                <default>false</default>
+                <label>AV:Inter CO Sales</label>
+            </value>
+            <value>
+                <fullName>ZIUS</fullName>
+                <default>false</default>
+                <label>AV:Inter Unit Sales</label>
+            </value>
+            <value>
+                <fullName>ZJOR</fullName>
+                <default>false</default>
+                <label>AV:Pro.Cust.Jobwork</label>
+            </value>
+            <value>
+                <fullName>ZLEA</fullName>
+                <default>false</default>
+                <label>AV:Lease Rent</label>
+            </value>
+            <value>
+                <fullName>ZMIS</fullName>
+                <default>false</default>
+                <label>AV:Misc Sales</label>
+            </value>
+            <value>
+                <fullName>ZOMF</fullName>
+                <default>false</default>
+                <label>O&amp;M Fill-up</label>
+            </value>
+            <value>
+                <fullName>ZOMI</fullName>
+                <default>false</default>
+                <label>O&amp;M Issue</label>
+            </value>
+            <value>
+                <fullName>ZOMP</fullName>
+                <default>false</default>
+                <label>O&amp;M Pickup</label>
+            </value>
+            <value>
+                <fullName>ZOMR</fullName>
+                <default>false</default>
+                <label>O&amp;M Return</label>
+            </value>
+            <value>
+                <fullName>ZPFR</fullName>
+                <default>false</default>
+                <label>AV:Profast Sales</label>
+            </value>
+            <value>
+                <fullName>ZPLN</fullName>
+                <default>false</default>
+                <label>AV:Plant Sales</label>
+            </value>
+            <value>
+                <fullName>ZPOR</fullName>
+                <default>false</default>
+                <label>AV:Inter Comp. Order</label>
+            </value>
+            <value>
+                <fullName>ZRAS</fullName>
+                <default>false</default>
+                <label>AV:Repairs/Service</label>
+            </value>
+            <value>
+                <fullName>ZRE</fullName>
+                <default>false</default>
+                <label>AV:Returns Order</label>
+            </value>
+            <value>
+                <fullName>ZREX</fullName>
+                <default>false</default>
+                <label>AV:Exhibition Return</label>
+            </value>
+            <value>
+                <fullName>ZROR</fullName>
+                <default>false</default>
+                <label>AV:Rework Sale Order</label>
+            </value>
+            <value>
+                <fullName>ZRPO</fullName>
+                <default>false</default>
+                <label>AV:Road Paver Sales</label>
+            </value>
+            <value>
+                <fullName>ZRWC</fullName>
+                <default>false</default>
+                <label>AV:Rework Order Cust</label>
+            </value>
+            <value>
+                <fullName>ZSCR</fullName>
+                <default>false</default>
+                <label>AV:Scrap Order</label>
+            </value>
+            <value>
+                <fullName>ZSPR</fullName>
+                <default>false</default>
+                <label>AV:Spare Order</label>
+            </value>
+            <value>
+                <fullName>ZSRE</fullName>
+                <default>false</default>
+                <label>AV:SaleReturns Order</label>
+            </value>
+            <value>
+                <fullName>ZTOR</fullName>
+                <default>false</default>
+                <label>AV:Track Sales</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

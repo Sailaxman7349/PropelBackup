@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Feed Material Name and Type --></label>
+    <name>Feed_Material_Name_and_Type__c</name>
+    <picklistValues>
+        <masterLabel>Basalt</masterLabel>
+        <translation><!-- Basalt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bauxite</masterLabel>
+        <translation><!-- Bauxite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Black Basalt</masterLabel>
+        <translation><!-- Black Basalt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coal</masterLabel>
+        <translation><!-- Coal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gabbro</masterLabel>
+        <translation><!-- Gabbro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Granite</masterLabel>
+        <translation><!-- Granite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gypsum</masterLabel>
+        <translation><!-- Gypsum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Iron Ore</masterLabel>
+        <translation><!-- Iron Ore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limestone</masterLabel>
+        <translation><!-- Limestone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quartz</masterLabel>
+        <translation><!-- Quartz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>River Bed Material</masterLabel>
+        <translation><!-- River Bed Material --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sandstone</masterLabel>
+        <translation><!-- Sandstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Slag</masterLabel>
+        <translation><!-- Slag --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

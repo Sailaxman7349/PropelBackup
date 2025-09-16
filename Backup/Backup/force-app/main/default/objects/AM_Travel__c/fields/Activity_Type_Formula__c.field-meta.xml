@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Type_Formula__c</fullName>
+    <description>Field Used for reporting</description>
+    <externalId>false</externalId>
+    <formula>IF(ISPICKVAL(Activity_Type__c, &apos;Visit&apos;) || ISPICKVAL(Activity_Type__c, &apos;Visit - Company&apos;) || ISPICKVAL(Activity_Type__c, &apos;Visit - Other&apos;),&apos;Visit&apos;, IF(ISPICKVAL(Activity_Type__c, &apos;Call&apos;) || ISPICKVAL(Activity_Type__c, &apos;Call - Company&apos;) || ISPICKVAL(Activity_Type__c, &apos;Call - Other&apos;),&apos;Call&apos;, NULL))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Activity Type (Formula)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

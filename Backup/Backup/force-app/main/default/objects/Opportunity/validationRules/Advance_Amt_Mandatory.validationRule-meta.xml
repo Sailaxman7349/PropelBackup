@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Advance_Amt_Mandatory</fullName>
+    <active>true</active>
+    <description>Advance Amount need to be filled if the status is changed from Advance Collection to Closed Won or Above</description>
+    <errorConditionFormula>AND
+   (
+    ISPICKVAL(PRIORVALUE(StageName), &quot;Advance Collection&quot;),
+    OR(
+       ISBLANK(Advance_Amount__c),
+       Advance_Amount__c = 0 
+      ),
+    OR(
+       ISPICKVAL(StageName, &quot;Closed Won&quot;),
+       ISPICKVAL(StageName, &quot;Closed Lost&quot;) ,
+       ISPICKVAL(StageName, &quot;Closed Future&quot;),
+       ISPICKVAL(StageName, &quot;Closed Suspended&quot;),
+       ISPICKVAL(StageName, &quot;Closed Hold&quot;),
+       ISPICKVAL(StageName, &quot;Closed Obsolete&quot;),
+       ISPICKVAL(StageName, &quot;Closed Dropped&quot;),
+       ISPICKVAL(StageName, &quot;Opportunity Lost Request Approval&quot;)
+     )
+   )</errorConditionFormula>
+    <errorMessage>Please Fill the Advance Amount Before changing the Opportunity stage</errorMessage>
+</ValidationRule>

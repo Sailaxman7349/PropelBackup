@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sales Document Type --></label>
+    <name>Sales_Document_Type__c</name>
+    <picklistValues>
+        <masterLabel>ZDOR</masterLabel>
+        <translation><!-- ZDOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZEOR</masterLabel>
+        <translation><!-- ZEOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZPFR</masterLabel>
+        <translation><!-- ZPFR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZPLN</masterLabel>
+        <translation><!-- ZPLN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZTOR</masterLabel>
+        <translation><!-- ZTOR --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

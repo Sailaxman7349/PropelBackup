@@ -1,0 +1,12 @@
+/* CSS to center the title of the lightning-card */
+.slds-card__header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.slds-card__header .slds-text-heading_medium {
+    width: 100%;
+    text-align: center;
+}

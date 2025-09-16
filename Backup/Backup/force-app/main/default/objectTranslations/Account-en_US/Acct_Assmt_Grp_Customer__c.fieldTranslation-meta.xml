@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Acct Assmt Grp.Customer --></label>
+    <name>Acct_Assmt_Grp_Customer__c</name>
+    <picklistValues>
+        <masterLabel>Domestic Customer</masterLabel>
+        <translation><!-- Domestic Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Export Customer</masterLabel>
+        <translation><!-- Export Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inter Company</masterLabel>
+        <translation><!-- Inter Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intercompany Service</masterLabel>
+        <translation><!-- Intercompany Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intercompany Spares</masterLabel>
+        <translation><!-- Intercompany Spares --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jobwork-Domestic</masterLabel>
+        <translation><!-- Jobwork-Domestic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jobwork-Export</masterLabel>
+        <translation><!-- Jobwork-Export --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product rental</masterLabel>
+        <translation><!-- Product rental --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scrap Customer</masterLabel>
+        <translation><!-- Scrap Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service</masterLabel>
+        <translation><!-- Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solar</masterLabel>
+        <translation><!-- Solar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Transfer(Branc</masterLabel>
+        <translation><!-- Stock Transfer(Branc --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

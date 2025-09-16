@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Manager_Comments_Closed_Lost</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ ISPICKVAL( StageName , &apos;Closed Lost&apos;),
+ ISBLANK( Manager_s_Comments__c) 
+)</errorConditionFormula>
+    <errorMessage>Manager&apos;s Comments are required when marking the Opportunity as closed lost.</errorMessage>
+</ValidationRule>

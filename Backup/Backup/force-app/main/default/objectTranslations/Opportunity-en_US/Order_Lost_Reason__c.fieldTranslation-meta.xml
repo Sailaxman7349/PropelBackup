@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Opportunity Lost Reason --></label>
+    <name>Order_Lost_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Bad Referral from Propel Customer</masterLabel>
+        <translation><!-- Bad Referral from Propel Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bad Referral in the area</masterLabel>
+        <translation><!-- Bad Referral in the area --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brand Preference</masterLabel>
+        <translation><!-- Brand Preference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Terms &amp; Conditions</masterLabel>
+        <translation><!-- Commercial Terms &amp; Conditions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Transaction</masterLabel>
+        <translation><!-- Commercial Transaction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Dis-satisfied</masterLabel>
+        <translation><!-- Customer Dis-satisfied --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Preference</masterLabel>
+        <translation><!-- Customer Preference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not in Propel Scope</masterLabel>
+        <translation><!-- Not in Propel Scope --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Price</masterLabel>
+        <translation><!-- Price --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Propel Reach not on-time</masterLabel>
+        <translation><!-- Propel Reach not on-time --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

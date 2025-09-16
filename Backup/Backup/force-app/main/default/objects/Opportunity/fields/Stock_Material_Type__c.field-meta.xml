@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stock_Material_Type__c</fullName>
+    <label>Stock Material Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stock Pile</fullName>
+                <default>false</default>
+                <label>Stock Pile</label>
+            </value>
+            <value>
+                <fullName>Surgebin</fullName>
+                <default>false</default>
+                <label>Surgebin</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bo_validate_Cost</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(Spare_Stage__c, &quot;Awaiting RM Approval&quot;),
+OR(
+ISNULL( Estimated_Cost__c ),
+Estimated_Cost__c &lt; 0
+)
+)</errorConditionFormula>
+    <errorMessage>Please Fill Estimated Cost Before submit to RM</errorMessage>
+</ValidationRule>

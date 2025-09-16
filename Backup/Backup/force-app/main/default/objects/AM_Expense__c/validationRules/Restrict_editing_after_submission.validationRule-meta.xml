@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_editing_after_submission</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(OR(ISPICKVAL(Claim__r.Approval_Status__c, &apos;Submitted&apos;),ISPICKVAL(Claim__r.Approval_Status__c , &apos;Approved by Manager&apos;), ISPICKVAL(Claim__r.Approval_Status__c , &apos;Approved by Officer Sales Operation&apos;), ISPICKVAL(Claim__r.Approval_Status__c , &apos;Approved by Officer Sales Operation&apos;), ISPICKVAL(Claim__r.Approval_Status__c , &apos;Approved by Manager Finance&apos;))  &amp;&amp;  $User.Id  =  ExpenseUser__c , true, false)</errorConditionFormula>
+    <errorMessage>Can&apos;t edit the Expense record once the Claim submitted for approval</errorMessage>
+</ValidationRule>

@@ -1,0 +1,45 @@
+<apex:component >
+    <apex:attribute name="equipment" type="UE_and_MP_Service_Report__c" description="Equipment Record" required="true"/>
+    <div style="padding: 6px;">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div style="font-size: 13px;">
+                            Parameter
+                        </div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Feed Gradation</div>
+                        <div style="font-weight:lighter;">(%)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Choke Feed</div>
+                        <div style="font-weight:lighter;">(80% of Jaw Plate)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Central Feed</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Feed Drop Height</div>
+                        <div style="font-weight:lighter;">(max. upto @ 0-0.5m)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Discharge Drop Height</div>
+                        <div style="font-weight:lighter;">(max. upto @ 1-1.5m)</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle;">OK / NOT OK</td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Gradation__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Choke_Feed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Central_Feed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Drop_Height__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Discharge_Drop_Height__c}" /></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>      
+</apex:component>

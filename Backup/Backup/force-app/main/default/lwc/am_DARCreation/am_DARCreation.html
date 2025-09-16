@@ -1,0 +1,393 @@
+<template>
+    <template if:true={isSales}>
+        <lightning-card class="card-container">
+            <div class="card-header">
+                <h1>New DAR : Sales</h1>
+            </div>
+            <lightning-record-edit-form object-api-name={objectApiName}>
+                <div class="section">
+                    Travel Information
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="CurrencyIsoCode"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="TravelUser__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Main_Category__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Type__c"
+                            onchange={handleActivityTypeChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Category__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Purpose__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="From_Date__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="To_Date__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Company_Name__c" value={accountId}
+                            onchange={handleAccountSelection}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Lead__c" value={leadId}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <template if:true={contacts}>
+                        <div class="slds-col slds-wrap slds-size_6-of-12 slds-p-horizontal_medium">
+                            <!-- <div class="slds-grid slds-grid_vertical-align-center slds-p-horizontal_medium">
+                            <label class="slds-form-element__label slds-size_1-of-3" for="contact">Contact</label>
+                            <div class="slds-form-element__control slds-size_9-of-12 slds-align_absolute-center"> -->
+                            <lightning-combobox label="Contact" value={selectedContactId} options={contacts}
+                                field-name="Contact_Name__c" onchange={handleContactSelection}>
+                            </lightning-combobox>
+                            <!-- </div> -->
+                        </div>
+                    </template>
+                    <template if:true={opportunities}>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <!-- <div class="slds-grid slds-grid_vertical-align-center slds-p-horizontal_medium"> -->
+                            <!-- <label class="slds-form-element__label slds-size_2-of-3" for="opportunity">Opportunity</label>
+                            <div class="slds-form-element__control slds-size_9-of-12 slds-align_absolute-center"> -->
+                            <lightning-combobox label="Opportunity" value={selectedOpportunityId}
+                                field-name="Opportunity__c" options={opportunities}
+                                onchange={handleOpportunitySelection}>
+                            </lightning-combobox>
+                            <!-- </div> -->
+                        </div>
+                    </template>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Contact_Number__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Contact_Email__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="AM_Claim_URL__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <template if:true={jointVisit}>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="Joint_Visit__c"
+                                onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                    </template>
+                    <template if:true={isJointVisit}>
+                        <div class="slds-col slds-wrap slds-size_12-of-12 slds-p-horizontal_medium">
+                            <lightning-dual-listbox class="responsive-dual-listbox" name="users"
+                                label="Joint Visit Members" field-name="Joint_Visit_Users__c"
+                                source-label="Available Users" selected-label="Selected Users"
+                                field-level-help="Choose users for this activity" options={JointVisitMembers}
+                                value={selectedUsers} onchange={handleSelectionChange}>
+                            </lightning-dual-listbox>
+                        </div>
+                    </template>
+                </div>
+                <div class="section">
+                    Address Information
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Address_1__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Address_2__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Country__c" value={countryValue}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="State__c" value={stateValue}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="District__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Area__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Region__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="District_Class__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Postal_Code__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                </div>
+                <div class="section">
+                    Travel Outcome
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="MOM__c" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Result__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Status__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <template if:true={isFutureDARPlanned}>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="DAR_From_Date__c"
+                                onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="DAR_To_Date__c"
+                                onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="Follow_up_Travel__c"
+                                onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                    </template>
+                </div>
+                <template if:true={isError}>
+                    <div class="slds-notify_container slds-is-relative">
+                        <div class="slds-notify slds-notify_toast slds-theme_info" role="status">
+                            <span class="slds-assistive-text">info</span>
+                            <span
+                                class="slds-icon_container slds-icon-utility-info slds-m-right_small slds-no-flex slds-align-top"
+                                title="Description of icon when needed">
+                                <svg class="slds-icon slds-icon_small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg#info"></use>
+                                </svg>
+                            </span>
+                            <div class="slds-notify__content">
+                                <h2 class="slds-text-heading_small">{errorMessage}
+
+                                </h2>
+                            </div>
+                            <div class="slds-notify__close">
+                                <button class="slds-button slds-button_icon slds-button_icon-inverse" title="Close"
+                                    onclick={handleClose}>
+                                    <svg class="slds-button__icon slds-button__icon_large" aria-hidden="true">
+                                        <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg#close"></use>
+
+                                    </svg>
+
+                                    <span class="slds-assistive-text">Close</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+                <div class="slds-button-container">
+                    <lightning-button variant="neutral" onclick={handleCancelClick} label="Cancel"></lightning-button>
+                    <lightning-button variant="brand" onclick={handleSave} label="Save"></lightning-button>
+                </div>
+            </lightning-record-edit-form>
+        </lightning-card>
+    </template>
+
+    <template if:true={isService}>
+        <lightning-card class="card-container">
+            <div class="card-header">
+                <h1>New DAR : Service</h1>
+            </div>
+            <lightning-record-edit-form object-api-name={objectApiName}>
+                <div class="section">
+                    Travel Information
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="CurrencyIsoCode"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="TravelUser__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="From_Date__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="To_Date__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Call_Type__c" value={callType}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Call_Name_Purpose_of_Visit__c" value={callNamePurpose}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Call_Code__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Case__c" value={caseId}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Company_Name__c" value={accountId}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Contact_Name__c" value={caseContactId}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Attendance__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Service_Type__c"  value={serviceType}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Day__c" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Spent_Amount__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Joint_Visit__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Contact_Number__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Contact_Email__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="AM_Claim_URL__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                </div>
+                <div class="section">
+                    Address Information
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Address_1__c" value={address1}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Address_2__c" 
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Country__c" value={plantCountry}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="State__c" value={plantState}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="District__c" value={plantDistrict}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="District_Class__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Area__c"  value={area}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Region__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Service_Region__c" value={serviceRegion}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Postal_Code__c" value={postalCode}
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                </div>
+                <div class="section">
+                    Travel Outcome
+                </div>
+                <div class="slds-grid slds-wrap slds-p-around--medium">
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Status__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Remarks__c"
+                            onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                </div>
+                <template if:true={isError}>
+                    <div class="slds-notify_container slds-is-relative">
+                        <div class="slds-notify slds-notify_toast slds-theme_info" role="status">
+                            <span class="slds-assistive-text">info</span>
+                            <span
+                                class="slds-icon_container slds-icon-utility-info slds-m-right_small slds-no-flex slds-align-top"
+                                title="Description of icon when needed">
+                                <svg class="slds-icon slds-icon_small" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg#info"></use>
+                                </svg>
+                            </span>
+                            <div class="slds-notify__content">
+                                <h2 class="slds-text-heading_small">{errorMessage}
+
+                                </h2>
+                            </div>
+                            <div class="slds-notify__close">
+                                <button class="slds-button slds-button_icon slds-button_icon-inverse" title="Close"
+                                    onclick={handleClose}>
+                                    <svg class="slds-button__icon slds-button__icon_large" aria-hidden="true">
+                                        <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg#close"></use>
+
+                                    </svg>
+
+                                    <span class="slds-assistive-text">Close</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+                <div class="slds-button-container">
+                    <lightning-button variant="neutral" onclick={handleCancelClick} label="Cancel"></lightning-button>
+                    <lightning-button variant="brand" onclick={handleSave} label="Save"></lightning-button>
+                </div>
+            </lightning-record-edit-form>
+
+        </lightning-card>
+    </template>
+</template>

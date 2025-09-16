@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Conveyance --></label>
+    <name>Conveyance__c</name>
+    <picklistValues>
+        <masterLabel>Chemicals purchase</masterLabel>
+        <translation><!-- Chemicals purchase --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumable</masterLabel>
+        <translation><!-- Consumable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Crane</masterLabel>
+        <translation><!-- Crane --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO - Repair &amp; Service</masterLabel>
+        <translation><!-- HO - Repair &amp; Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>House Keeping</masterLabel>
+        <translation><!-- House Keeping --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local - Repair &amp; Service</masterLabel>
+        <translation><!-- Local - Repair &amp; Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local Purchase</masterLabel>
+        <translation><!-- Local Purchase --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local Transport</masterLabel>
+        <translation><!-- Local Transport --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medical Expenses</masterLabel>
+        <translation><!-- Medical Expenses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Parcel &amp; Courier</masterLabel>
+        <translation><!-- Parcel &amp; Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stationary</masterLabel>
+        <translation><!-- Stationary --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

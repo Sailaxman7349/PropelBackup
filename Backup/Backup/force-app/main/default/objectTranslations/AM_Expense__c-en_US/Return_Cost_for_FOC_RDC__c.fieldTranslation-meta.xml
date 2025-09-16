@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Return Cost for FOC/RDC --></label>
+    <name>Return_Cost_for_FOC_RDC__c</name>
+</CustomFieldTranslation>

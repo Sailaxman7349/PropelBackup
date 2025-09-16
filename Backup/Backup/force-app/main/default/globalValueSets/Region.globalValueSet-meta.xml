@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>North</fullName>
+        <default>false</default>
+        <label>North</label>
+    </customValue>
+    <customValue>
+        <fullName>East</fullName>
+        <default>false</default>
+        <label>East</label>
+    </customValue>
+    <customValue>
+        <fullName>West</fullName>
+        <default>false</default>
+        <label>West</label>
+    </customValue>
+    <customValue>
+        <fullName>South</fullName>
+        <default>false</default>
+        <label>South</label>
+    </customValue>
+    <customValue>
+        <fullName>Central</fullName>
+        <default>false</default>
+        <label>Central</label>
+    </customValue>
+    <customValue>
+        <fullName>South 1</fullName>
+        <default>false</default>
+        <label>South 1</label>
+    </customValue>
+    <customValue>
+        <fullName>South 2</fullName>
+        <default>false</default>
+        <label>South 2</label>
+    </customValue>
+    <customValue>
+        <fullName>South 3</fullName>
+        <default>false</default>
+        <label>South 3</label>
+    </customValue>
+    <customValue>
+        <fullName>Track</fullName>
+        <default>false</default>
+        <label>Track</label>
+    </customValue>
+    <customValue>
+        <fullName>OMC</fullName>
+        <default>false</default>
+        <label>OMC</label>
+    </customValue>
+    <customValue>
+        <fullName>AMC</fullName>
+        <default>false</default>
+        <label>AMC</label>
+    </customValue>
+    <masterLabel>Region</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

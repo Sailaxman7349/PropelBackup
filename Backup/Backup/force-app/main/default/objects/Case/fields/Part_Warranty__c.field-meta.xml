@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Part_Warranty__c</fullName>
+    <label>Part Warranty</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Standard Warranty</fullName>
+                <default>false</default>
+                <label>Standard Warranty</label>
+            </value>
+            <value>
+                <fullName>CSD Warranty</fullName>
+                <default>false</default>
+                <label>CSD Warranty</label>
+            </value>
+            <value>
+                <fullName>Spare Warranty</fullName>
+                <default>false</default>
+                <label>Spare Warranty</label>
+            </value>
+            <value>
+                <fullName>Vendor Warranty</fullName>
+                <default>false</default>
+                <label>Vendor Warranty</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

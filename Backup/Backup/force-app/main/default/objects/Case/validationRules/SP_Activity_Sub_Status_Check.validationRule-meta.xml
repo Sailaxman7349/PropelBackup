@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SP_Activity_Sub_Status_Check</fullName>
+    <active>true</active>
+    <description>Case Stage cannot be changed to Engineer Allocation unless the Activity Sub Status is HOD Approved when the Activity Description is Sales Promotion</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Activity_Description__c, &apos;Sales Promotion&apos;),
+    OR(
+        ISPICKVAL(Case_Stage__c, &apos;Engineer Allocation&apos;),
+        ISPICKVAL(Case_Stage__c, &apos;Engineer Action (Call)&apos;),
+        ISPICKVAL(Case_Stage__c, &apos;Engineer Action (Visit)&apos;),
+        ISPICKVAL(Case_Stage__c, &apos;RM Final Action&apos;),
+        ISPICKVAL(Case_Stage__c, &apos;Short Closed&apos;),
+        ISPICKVAL(Case_Stage__c, &apos;Re Open&apos;)
+    ),
+    ISBLANK(TEXT(Activity_Sub_Status__c))
+)</errorConditionFormula>
+    <errorMessage>HOD approval is required before changing the Case Stage.</errorMessage>
+</ValidationRule>

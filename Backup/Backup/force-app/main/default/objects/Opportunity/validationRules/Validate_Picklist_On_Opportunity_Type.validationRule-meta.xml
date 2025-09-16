@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Picklist_On_Opportunity_Type</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(
+AND(
+NOT(ISPICKVAL(Product_Group__c, &quot;&quot;)),
+NOT(ISPICKVAL(Product_Group__c, &quot;Mobile&quot;)),
+NOT(ISPICKVAL(Product_Group__c, &quot;Skid&quot;)),
+NOT(ISPICKVAL(Product_Group__c, &quot;UE&quot;)),
+NOT(ISPICKVAL(Product_Group__c, &quot;Profast&quot;)),
+NOT(ISPICKVAL(Product_Group__c, &quot;Combination&quot;)),
+Opportunity_type__c = &quot;Domestic&quot;
+),
+AND(
+NOT(ISPICKVAL(Product_Group__c, &quot;Export&quot;)),
+Opportunity_type__c = &quot;Export&quot;
+)
+)</errorConditionFormula>
+    <errorMessage>&quot;The selected Product Group is not valid for the specified Opportunity Type.&quot;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Payment Terms --></label>
+    <name>Payment_Terms__c</name>
+    <picklistValues>
+        <masterLabel>10% ADV Balance L/C in 6 Week</masterLabel>
+        <translation><!-- 10% ADV Balance L/C in 6 Week --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>25 % ADV,BAL AGAINST PI</masterLabel>
+        <translation><!-- 25 % ADV,BAL AGAINST PI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>25%ADV 50% AGST 25%AFCW</masterLabel>
+        <translation><!-- 25%ADV 50% AGST 25%AFCW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>50% Advance and Balance after 30 days of Delivery</masterLabel>
+        <translation><!-- 50% Advance and Balance after 30 days of Delivery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>50% Advance and Balance against Delivery</masterLabel>
+        <translation><!-- 50% Advance and Balance against Delivery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance 100%</masterLabel>
+        <translation><!-- Advance 100% --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Against irrevocable LC 60 days from BL date</masterLabel>
+        <translation><!-- Against irrevocable LC 60 days from BL date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Against irrevocable LC 60 days from Invoice date</masterLabel>
+        <translation><!-- Against irrevocable LC 60 days from Invoice date --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash on delivery of goods by transporter</masterLabel>
+        <translation><!-- Cash on delivery of goods by transporter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash on delivery of goods on receipt of DD</masterLabel>
+        <translation><!-- Cash on delivery of goods on receipt of DD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payable immediately Due net</masterLabel>
+        <translation><!-- Payable immediately Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payment against receipt of goods</masterLabel>
+        <translation><!-- Payment against receipt of goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 10 days Due net</masterLabel>
+        <translation><!-- within 10 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 120 days Due net</masterLabel>
+        <translation><!-- within 120 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 15 days Due net</masterLabel>
+        <translation><!-- within 15 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 30 days Due net</masterLabel>
+        <translation><!-- within 30 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 45 days Due net</masterLabel>
+        <translation><!-- within 45 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 60 days Due net</masterLabel>
+        <translation><!-- within 60 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 7 days Due net</masterLabel>
+        <translation><!-- within 7 days Due net --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>within 90 days Due net</masterLabel>
+        <translation><!-- within 90 days Due net --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

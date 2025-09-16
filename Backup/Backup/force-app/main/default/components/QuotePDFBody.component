@@ -1,0 +1,453 @@
+<apex:component controller="QuoteLineItemsExtension">
+
+    <apex:attribute name="Quote" type="Quote" description="Quote Record" required="true"/>
+    <apex:variable var="totalAmountInWords" value="{!TotalAmountInWords}"/>
+    <table class="table-container">
+        <tr>
+            <td style="text-align: center; ">
+                <p style="font-weight: bold; font-family: verdana; font-size: 13px; margin-bottom: 0;">
+                    <apex:outputText value="{!$Label.Propel_Name}" /> <br/> 
+                </p>
+                <p style="font-weight: lighter; font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    <apex:outputText value="{!$Label.Address_Line_1}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_2}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_3}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_4}" style="padding: 5px;" />
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <table class="table-container">
+        <tr>
+            <td style="text-align: center; ">
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px; padding: 10px; color: rgb(0, 0, 0); margin: 0;">
+                    {!$Label.Quotation}
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <table class="table-container">
+        <tr>
+            <td style="text-align: left; vertical-align: top; width: 60%;">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    {!Quote.Customer__r.Name}
+                     <br /> 
+                    {!Quote.Billing_Address_1__c}
+                    <br /> 
+                    {!Quote.Billing_Address_2__c}
+                    <br /> 
+                    {!Quote.Billing_Area__c}
+                    <br /> 
+                    {!Quote.Billing_District__c}&nbsp;{!Quote.BillingState__c}
+                    <br /> 
+                    {!Quote.BillingCountry__c}&nbsp;{!Quote.Billing_Postal_Code__c}
+                    <br /> 
+
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.GSTIN} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Customer__r.GST_Number__c}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Mobile} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Contact.MobilePhone}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.E_Mail} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Contact.Email}" />
+                    </span>
+                </p>
+            </td>
+            <td style="text-align: left; width: 40%;">
+                <p style="font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Date}:" />
+                    </span>
+                    <span style="font-weight: lighter;margin-bottom: 5px;">
+                        <apex:outputText style="font-weight:lighter;font-family:verdana;font-size:9PX;padding:3px" value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!Quote.Quotation_Date__c}" />
+                        </apex:outputText>
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Quote_Number} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.QuoteNumber}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Validity}:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Validity__c}" />
+                    </span>
+                    <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Prepared_By}:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.createdBy.Name}" />
+                    </span>
+                    <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Transportation}:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Transportation__c}" />
+                    </span>
+                </p>
+            </td>
+        </tr>
+    </table>
+
+
+    <table  border="0.5px" style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%;"    cellspacing="0" cellpadding="4">
+        <tr>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 50%;" rowspan="2" >{!$label.Product_Description}</th>
+            <!-- <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.HSN_CODE}</th> -->
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.RATE}</th>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.AMOUNT}</th>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td style="text-align: center"><apex:outputField value="{!Quote.Product_Description__c}"/></td>
+            <!-- <td style="text-align: center"> 
+                <apex:outputText >
+                    <apex:repeat value="{!hsnCodes}" var="hsn">
+                        {!hsn}<br/>
+                    </apex:repeat>
+                </apex:outputText>
+            </td> -->
+        
+            <td style="text-align: right"><apex:outputField value="{!Quote.Basic_Total__c}"/></td>
+            <td style="text-align: right"><apex:outputField value="{!Quote.Basic_Total__c}"/></td>
+        </tr>
+
+        <tr>
+            <td>
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px;margin-bottom: 0;text-align: center; ">
+                    <apex:outputText value="{!$Label.Bank_Deatils}" /> <br/> 
+                </p>
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;">
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Beneficiary_Name} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.Name}" />
+                    </span> <br/>  
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Bank} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.BankName__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Bank_Address} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.Bank_Address__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Account_Number} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.Account_Number__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Type_Of_Account} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.Type_Of_Account__c}" />
+                    </span>
+                    <br/>
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.IFSC_Code} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Quote.Bank_Account__r.IFSC_Code__c}" />
+                    </span>
+                </p>
+            </td>
+            <td style="text-align: right">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;">
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Discount_Total}" />
+                    </span>
+                    <br /> <br />
+                   
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!IF(ISBLANK(Quote.GST__c), 'TAX', Quote.GST__c)}" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputField value="{!Quote.Tax__c}" />
+                    </span> 
+                    <br /> <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.TCS}" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputField value="{!Quote.TCS__c}" />
+                    </span> 
+                    <br /> <br /> <br />
+                </p>
+            </td>
+            <td style="text-align: right">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; text-align: right; padding: 5px;">
+                    <apex:outputField style="text-align: right" value="{!Quote.Discounted_Basic_Total__c}" />
+                    <br /> <br /> 
+                    <apex:outputField style="text-align: right" value="{!Quote.GST_For_Discounted_Basic__c}" />
+                    <br /> <br /> 
+                    <apex:outputField style="text-align: right" value="{!Quote.TCS_For_Discounted_Basic__c}" />
+                    <br /> <br /> <br />
+                </p>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                    <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!totalAmountInWords}"/>
+            </td>
+            <td style="text-align: right;">
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.Total_Amount}"/>
+            </td>
+            <td style="text-align: right;">
+                <apex:outputField style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!Quote.Discounted_Total__c}"/>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.disclaimer_1}"/>
+                <hr style="border: none; border-bottom: 1px solid black; margin: 0;"/>
+                <br/>
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.disclaimer_2}"/>
+            </td>
+            <td colspan="2">
+                    <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;text-align:center;">
+                    {!$Label.Company_Label}
+                    <br/><br/><br/><br/><br/><br/><br/><br/>
+                    {!$Label.AUTHORISED_SIGNATORY}
+                    </p>
+            </td>
+        </tr>
+    </table>
+    
+
+    
+    
+    <apex:outputPanel rendered="{!Quote.Show_Line_Item__c}">
+        <div style="page-break-after: always"/>
+        <apex:variable var="serialNumbervar" value="{!NextSerialNumber}" />
+        <table style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%; margin-top: 0px;" border="0.5px" cellspacing="0" cellpadding="4">
+            <caption style="font-weight:bold;font-family:verdana;font-size:11PX; padding:2.5px; ">{!$label.Line_Items}</caption>
+            <tr>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 5%;" rowspan="2" >{!$label.SL_No}</th>
+                <!-- <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 45%;" rowspan="2" >{!$label.List_of_Equipments_and_Components}</th> -->
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 22%;" rowspan="2" >{!$label.Product_Code}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 22%;" rowspan="2" >{!$label.Product_Description_1}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.Quantity}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.UOM}</th>
+                <apex:outputText rendered="{!Quote.Show_Price__c}">
+                    <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.Value} ({!Quote.CurrencyIsoCode})</th>
+                </apex:outputText>
+                
+            </tr>
+            <tr></tr>
+    
+            <apex:repeat value="{!quoteLineItems}" var="line">
+                <tr>
+                    
+                    <td style="text-align: center"><apex:outputText value="{!IF(serialNumbervar != null, serialNumbervar, '')}"/>
+                        <apex:variable var="lineNo" value="{!serialNumbervar}"/>
+                        <apex:variable var="serialNumbervar" value="{!IF(lineNo != null, lineNo + 1, null)}"/>
+                    </td>
+                    <!-- <td style="text-align: center">
+                        <apex:outputField value="{!line.Product2.Name}" />
+                        <apex:outputText rendered="{!NOT(ISBLANK(line.Product2.Description))}">
+                            <apex:outputText value="  -  " /> 
+                            <apex:outputField value="{!line.Product2.Description}" />
+                        </apex:outputText>
+                    </td> -->
+                    <td style="text-align: left">
+                        <apex:outputField value="{!line.Product2.Name}" />
+                    </td>
+                    <td style="text-align: left">
+                        <apex:outputText rendered="{!NOT(ISBLANK(line.Product2.Description))}">
+                            <apex:outputField value="{!line.Product2.Description}" />
+                        </apex:outputText>
+                    </td>
+                    <td style="text-align: center"><apex:outputField value="{!line.Quantity}"/></td>
+                    <td style="text-align: center"><apex:outputField value="{!line.Product2.QuantityUnitOfMeasure}"/></td>
+                    <apex:outputText rendered="{!Quote.Show_Price__c}">
+                        <td style="text-align: right">
+                            <apex:outputText value="{0,number,###,###,###}">
+                                <apex:param value="{!line.TotalPrice}" />
+                            </apex:outputText>
+                        </td>
+                    </apex:outputText>
+                </tr>
+            </apex:repeat>
+    
+        </table>
+    </apex:outputPanel>
+
+
+
+    <apex:outputPanel rendered="{!Quote.Show_Price__c}">
+        <div style="page-break-after: always"/>
+        <table style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%; margin-top: 0px;" border="0.5px" cellspacing="0" cellpadding="4">
+            <caption style="font-weight:bold;font-family:verdana;font-size:11PX; padding:2.5px; ">Price Working</caption>
+            <tr>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 5%;" rowspan="2" >{!$label.SL_No}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 45%;" rowspan="2" >Charges</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 20%;" rowspan="2" >{!$label.Value}  ({!Quote.CurrencyIsoCode})</th>
+            </tr>
+            <tr></tr>
+            <tr>
+                <td style="text-align: center">1</td>
+                <td style="text-align: left">Line Item Total</td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.TotalPrice}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">2</td>
+                <td style="text-align: left">Boarding &amp; Lodging</td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Boarding_Lodging__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">3</td>
+                <td style="text-align: left">Erection &amp; Commissioning</td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Erection_Commissioning__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">4</td>
+                <td style="text-align: left">Overhead &nbsp;<apex:outputField value="{!Quote.OverHeads__c}" /></td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.OverHeads_Value__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">5</td>
+                <td style="text-align: left">Transportation Value </td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Transportation_Value__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">6</td>
+                <td style="text-align: left">Insurance &nbsp; <apex:outputField value="{!Quote.Insurance__c}"/></td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Insurance_Value__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">7</td>
+                <td style="text-align: left">Basic Total Value</td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Basic_Total__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">8</td>
+                <td style="text-align: left">Discount &nbsp;<apex:outputField value="{!Quote.Discount__c}"/></td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Discount_Value__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">9</td>
+                <td style="text-align: left">GST &nbsp;<apex:outputField value="{!Quote.Tax__c}"/></td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.GST_For_Discounted_Basic__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">10</td>
+                <td style="text-align: left">TCS &nbsp;<apex:outputField value="{!Quote.TCS__c}"/></td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.TCS_For_Discounted_Basic__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center">11</td>
+                <td style="text-align: left">Total Value</td>
+                <td style="text-align: right">
+                    <apex:outputText value="{0,number,###,###,###}">
+                        <apex:param value="{!Quote.Discounted_Total__c}" />
+                    </apex:outputText>
+                </td>
+            </tr>
+        </table>
+        
+        <!-- <div style="width: 100%; text-align: right;">
+            <apex:panelGrid columns="2" width="100%">
+                <apex:outputPanel style="font-weight: lighter; font-family: verdana; font-size: 9px;text-align: justify;">Basic Total Value</apex:outputPanel>
+                <apex:outputPanel style="text-align: right;font-weight: lighter; font-family: verdana; font-size: 9px;"><apex:outputField value="{!Quote.Basic_Total__c}"/></apex:outputPanel>
+        
+                <apex:outputPanel style="font-weight: lighter; font-family: verdana; font-size: 9px;text-align: justify;">Discount &nbsp;<apex:outputField value="{!Quote.Discount__c}" style="font-weight: lighter; font-family: verdana; font-size: 9px;"/></apex:outputPanel>
+                <apex:outputPanel style="text-align: right;font-weight: lighter; font-family: verdana; font-size: 9px;"><apex:outputField value="{!Quote.Discount_Value__c}"/></apex:outputPanel>
+        
+                <apex:outputPanel style="font-weight: lighter; font-family: verdana; font-size: 9px;text-align: justify;">GST &nbsp;<apex:outputField value="{!Quote.Tax__c}" style="font-weight: lighter; font-family: verdana; font-size: 9px;"/></apex:outputPanel>
+                <apex:outputPanel style="text-align: right;font-weight: lighter; font-family: verdana; font-size: 9px;"><apex:outputField value="{!Quote.GST_For_Discounted_Basic__c}"/></apex:outputPanel>
+        
+                <apex:outputPanel style="font-weight: lighter; font-family: verdana; font-size: 9px;text-align: justify;">TCS &nbsp;<apex:outputField value="{!Quote.TCS__c}" style="font-weight: lighter; font-family: verdana; font-size: 9px;"/></apex:outputPanel>
+                <apex:outputPanel style="text-align: right;font-weight: lighter; font-family: verdana; font-size: 9px;"><apex:outputField value="{!Quote.TCS_For_Discounted_Basic__c}"/></apex:outputPanel>
+        
+                <apex:outputPanel style="font-weight: lighter; font-family: verdana; font-size: 9px; text-align: right;">Total Value</apex:outputPanel>
+                <apex:outputPanel style="text-align: right;font-weight: lighter; font-family: verdana; font-size: 9px;"><apex:outputField value="{!Quote.Discounted_Total__c}"/></apex:outputPanel>
+            </apex:panelGrid>
+        </div> -->
+        
+
+
+
+
+        
+        
+    </apex:outputPanel>
+    
+    
+        
+    
+</apex:component>

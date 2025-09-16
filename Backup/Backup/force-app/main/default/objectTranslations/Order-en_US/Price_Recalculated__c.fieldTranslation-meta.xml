@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Price Recalculation should be done before submitting for approval --></help>
+    <label><!-- Price Recalculated --></label>
+    <name>Price_Recalculated__c</name>
+</CustomFieldTranslation>

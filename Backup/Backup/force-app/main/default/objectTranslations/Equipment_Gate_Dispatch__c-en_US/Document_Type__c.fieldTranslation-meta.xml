@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Document Type --></label>
+    <name>Document_Type__c</name>
+    <picklistValues>
+        <masterLabel>ZDF2</masterLabel>
+        <translation><!-- ZDF2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZEF2</masterLabel>
+        <translation><!-- ZEF2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZPF1</masterLabel>
+        <translation><!-- ZPF1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZPLR</masterLabel>
+        <translation><!-- ZPLR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ZTF2</masterLabel>
+        <translation><!-- ZTF2 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

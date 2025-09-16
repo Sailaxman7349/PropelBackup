@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Field_If_FS_or_Layout_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT(ISPICKVAL(StageName, &quot;New&quot;)),
+OR(
+ISBLANK(Feed_Size__c),
+ISPICKVAL( Stock_Material_Type__c , &quot;&quot;),
+ISPICKVAL( Rock_Source_Type__c , &quot;&quot;),
+ISBLANK(Output_Product_Size__c)
+),
+OR(
+(Flowsheet_Required__c),
+(Layout_Required__c )
+)
+)</errorConditionFormula>
+    <errorMessage>Mandatory fields needs to be filled. Please check the following Fields are filled :
+Feed Size, Output Product Size, Stock Material Type, Rock Source Type.</errorMessage>
+</ValidationRule>

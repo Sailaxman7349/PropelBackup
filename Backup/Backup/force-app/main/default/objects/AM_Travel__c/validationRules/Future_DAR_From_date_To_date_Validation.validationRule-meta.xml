@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Future_DAR_From_date_To_date_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(NOT(ISBLANK(DAR_From_Date__c)), DAR_To_Date__c &lt;=  DAR_From_Date__c , false)</errorConditionFormula>
+    <errorDisplayField>DAR_To_Date__c</errorDisplayField>
+    <errorMessage>To Date must be after From Date</errorMessage>
+</ValidationRule>

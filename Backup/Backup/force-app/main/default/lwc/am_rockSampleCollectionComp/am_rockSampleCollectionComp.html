@@ -1,0 +1,91 @@
+<template>
+    <lightning-card title="SAMPLES LIST" icon-name="utility:check" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+        <lightning-layout>
+            <lightning-layout-item size="12">
+                <div class="table-container" tabindex="0">
+                    <table
+                        class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                        <!-- #################### Table Header Start #################### -->
+                        <thead>
+                            <tr class="slds-line-height_reset slds-gutters" style="height:45px">
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="SL. No.">SL. No.</div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="Output machine">Output machine <br/><i>(Kindly mention Equipment name Ex: AVC220, PW200,AVJ811)</i></div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="Rock sample type">Rock sample type<br/><i>(Kindly mention the sample size Ex: 40mm, 20mm,Dust, Msand, Psand)</i></div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="No of sample">No of sample</div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="Weight of the sample">Weight of the sample (in Kg)</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={sampleList} for:item="item" for:index="indx">
+                                <tr class="slds-hint-parent slds-wrap" key={item.rowNo}>
+                                    <td data-rownumber={item.rowNo}>
+                                        {item.rowNo}
+                                    </td>
+                                    <td data-rownumber={item.rowNo}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="Output machine"
+                                                data-rownumber={item.rowNo} name="Output machine" label="Output machine"
+                                                variant="label-hidden" value={item.Output_machine}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-rownumber={item.rowNo}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="Rock sample type"
+                                                data-rownumber={item.rowNo} name="Rock sample type" label="Rock sample type"
+                                                variant="label-hidden" value={item.Rock_sample_type}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-rownumber={item.rowNo}>
+                                        <div align="center">
+                                            <lightning-input type="number" data-colname="No of sample"
+                                                data-rownumber={item.rowNo} name="No of sample" label="No of sample"
+                                                variant="label-hidden" value={item.No_of_sample}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-rownumber={item.rowNo}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="Weight of the sample"
+                                                data-rownumber={item.rowNo} name="Weight of the sample" label="Weight of the sample"
+                                                variant="label-hidden" value={item.Weight_of_the_sample}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+                <div if:true={displayFooter} class="c_footer">
+                    <div class="slds-modal__footer">
+                        <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                            onclick={handleCancel}>Cancel
+                        </button>
+                        <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                            onclick={handleSave}>Save
+                        </button>
+                    </div>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

@@ -1,0 +1,80 @@
+.c__tdBackgroundColor {
+	background: rgb(250, 255, 189);
+}
+
+.c_footer {
+	position: sticky !important;
+	bottom: 0 !important;
+}
+
+.slds-modal__footer {
+	text-align: center !important;
+}
+
+.c__iconHidden {
+	visibility: hidden;
+}
+
+.c__editButtonCss {
+	float: right;
+	opacity: 0.6;
+}
+
+.table-container {
+	overflow-x: auto;
+	max-width: 100%;
+}
+
+.scrollable-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.scrollable-table th,
+.scrollable-table td {
+	/* border: 1px solid #dddddd; */
+	text-align: left;
+	padding: 8px;
+}
+
+/* th.slds-text-title_caps {
+	background-color: #f3f2f2;
+	border-bottom: 2px solid #d8d8d8;
+} */
+
+.scrollable-table th {
+	position: sticky;
+	top: 0;
+	/* 	background-color: #f2f2f2; */
+}
+
+.tableborder {
+	border: 1px solid;
+	padding: 2px;
+}
+
+.modalBodySpinner{
+    position: relative;;
+}
+
+.button-solid {
+	padding: 5px 10px;
+	background-color: #ddd;
+	color: #000;
+	border: none;
+    outline: none;
+}
+
+.button-solid:focus {
+    border: none;
+    outline: none;
+}
+
+
+.resizable-input {
+    width: 50px; /* Set a default width for the input field */
+    min-width: 50px; /* Minimum width of the input field */
+    max-width: 150px; /* Maximum width of the input field */
+    display: inline-block; /* Allow the input field to resize horizontally */
+    box-sizing: border-box; /* Include padding and border in the element's total width */
+}

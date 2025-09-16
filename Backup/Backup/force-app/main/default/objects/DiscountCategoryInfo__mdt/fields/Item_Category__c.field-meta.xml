@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Item_Category__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Item Category</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Equipment</fullName>
+                <default>true</default>
+                <label>Equipment</label>
+            </value>
+            <value>
+                <fullName>Structural</fullName>
+                <default>false</default>
+                <label>Structural</label>
+            </value>
+            <value>
+                <fullName>Electrical</fullName>
+                <default>false</default>
+                <label>Electrical</label>
+            </value>
+            <value>
+                <fullName>Conveyor</fullName>
+                <default>false</default>
+                <label>Conveyor</label>
+            </value>
+            <value>
+                <fullName>Bought-out</fullName>
+                <default>false</default>
+                <label>Bought-out</label>
+            </value>
+            <value>
+                <fullName>Motorized Pulley - Diff.</fullName>
+                <default>false</default>
+                <label>Motorized Pulley - Diff.</label>
+            </value>
+            <value>
+                <fullName>BoughtOut</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>BoughtOut</label>
+            </value>
+            <value>
+                <fullName>Motorized Pulley</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Motorized Pulley</label>
+            </value>
+            <value>
+                <fullName>Structure</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Structure</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

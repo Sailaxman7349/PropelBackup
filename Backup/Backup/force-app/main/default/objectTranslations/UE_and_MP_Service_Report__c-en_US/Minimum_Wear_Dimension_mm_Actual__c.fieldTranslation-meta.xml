@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Minimum Wear Dimension (mm)-Actual --></label>
+    <name>Minimum_Wear_Dimension_mm_Actual__c</name>
+</CustomFieldTranslation>

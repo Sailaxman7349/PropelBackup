@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- SO Summary --></label>
+    <name>SO_Summary__c</name>
+    <relationshipLabel><!-- SO Summary Line Items --></relationshipLabel>
+</CustomFieldTranslation>

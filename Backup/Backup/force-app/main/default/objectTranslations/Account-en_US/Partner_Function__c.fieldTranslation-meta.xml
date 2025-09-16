@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Partner Function --></label>
+    <name>Partner_Function__c</name>
+    <picklistValues>
+        <masterLabel>Bill-to party</masterLabel>
+        <translation><!-- Bill-to party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commision Agent</masterLabel>
+        <translation><!-- Commision Agent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deal Closing Supp By</masterLabel>
+        <translation><!-- Deal Closing Supp By --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GST PARTNER</masterLabel>
+        <translation><!-- GST PARTNER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Key Account Manager</masterLabel>
+        <translation><!-- Key Account Manager --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Notify Party 1</masterLabel>
+        <translation><!-- Notify Party 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Notify Party 2</masterLabel>
+        <translation><!-- Notify Party 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Booked By</masterLabel>
+        <translation><!-- Order Booked By --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payer</masterLabel>
+        <translation><!-- Payer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ship-to party</masterLabel>
+        <translation><!-- Ship-to party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sold-to party</masterLabel>
+        <translation><!-- Sold-to party --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

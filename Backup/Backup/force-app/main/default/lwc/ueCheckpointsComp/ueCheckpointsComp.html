@@ -1,0 +1,35 @@
+<template>
+    <template if:true={isJawCruher}>
+        <c-jaw-crusher-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-jaw-crusher-checkpoints>
+    </template>
+    <template if:true={isConeAvc}>
+        <c-cone-a-v-cand-sand-master-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave} ></c-cone-a-v-cand-sand-master-checkpoints>
+    </template>
+    <template if:true={isAvcSandmaster}>
+        <c-avc-and-sand-master-interlocking record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave} ></c-avc-and-sand-master-interlocking>
+    </template>
+    <template if:true={isConeQmPm}>
+        <c-cone-q-mand-p-mcheckpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-cone-q-mand-p-mcheckpoints>
+    </template>
+    <template if:true={isQmPmInterlocking}>
+        <c-qm-pm-interlocking-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-qm-pm-interlocking-checkpoints>
+    </template>
+    <template if:true={isVsi}>
+        <c-vsi-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-vsi-checkpoints>
+    </template>
+    <template if:true={isFeeder}>
+        <c-feeder-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-feeder-checkpoints>
+    </template>
+    <template if:true={isScreen1}>
+        <c-screen1-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-screen1-checkpoints>
+    </template>
+    <template if:true={isSandWasher}>
+        <c-sand-washer-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-sand-washer-checkpoints>
+    </template>
+    <template if:true={isEcoWash}>
+        <c-eco-wash-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-eco-wash-checkpoints>
+    </template>
+    <template if:true={isProWash}>
+        <c-pro-wash-checkpoints record-id={recordId} ue-me-records={ueMeRecords} custom-records={customSettingsRecords} onchange={handleOnchange} onsave={handleOnsave}></c-pro-wash-checkpoints>
+    </template>
+</template>

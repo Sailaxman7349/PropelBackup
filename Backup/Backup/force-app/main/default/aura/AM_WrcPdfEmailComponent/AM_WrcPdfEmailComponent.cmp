@@ -1,0 +1,27 @@
+<aura:component 
+    description="Case Warranty Registration Certificate Email Component" 
+    implements="flexipage:availableForRecordHome,lightning:actionOverride,flexipage:availableForAllPageTypes,force:hasRecordId,force:lightningQuickAction" 
+    access="global" 
+    controller="AM_WrcPdfEmailController">
+    
+    <aura:attribute name="showSpinner" type="Boolean" default="false"/>
+    
+    <aura:html tag="style">             
+        .slds-modal__container{        
+            width: 100% !important;
+            height: 100% !important;
+            max-width: 80rem !important;
+            max-height: 200rem !important;
+        }        
+    </aura:html>    
+
+    <aura:handler name="init" value="{!this}" action="{!c.sendCaseEmail}"/>
+    
+    <lightning:quickActionAPI aura:id="quickActionAPI"/>
+    <lightning:navigation aura:id="navService"/>
+    <lightning:pageReferenceUtils aura:id="pageRefUtil"/>
+
+    <aura:if isTrue="{!v.showSpinner}">
+        <lightning:spinner alternativeText="Loading data, please wait..." size="medium"/>
+    </aura:if>
+</aura:component>

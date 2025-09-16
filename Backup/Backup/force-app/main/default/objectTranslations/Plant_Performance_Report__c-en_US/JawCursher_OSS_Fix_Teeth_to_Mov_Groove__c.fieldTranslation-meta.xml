@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- OSS(mm)Fix Teeth to Mov Groove --></label>
+    <name>JawCursher_OSS_Fix_Teeth_to_Mov_Groove__c</name>
+</CustomFieldTranslation>

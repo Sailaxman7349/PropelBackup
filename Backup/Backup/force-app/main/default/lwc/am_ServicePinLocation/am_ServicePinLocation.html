@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="My Location" icon-name="utility:checkin">
+        <div class="slds-m-top_medium slds-p-around_x-small">
+            <lightning-map map-markers={mapMarkers} zoom-level={zoomLevel}></lightning-map>
+        </div>
+        <div class="slds-m-top_medium slds-align_absolute-center slds-m-vertical_large">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col">
+                    <lightning-button label="Entry" 
+                        title="Entry" 
+                        variant="brand" 
+                        onclick={handleCreateEntryClick}>
+                    </lightning-button>
+                </div>
+                <div class="slds-col">
+                    <lightning-button label="Exit" 
+                        title="Exit" 
+                        variant="neutral" 
+                        onclick={handleCreateExitClick}>
+                    </lightning-button>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

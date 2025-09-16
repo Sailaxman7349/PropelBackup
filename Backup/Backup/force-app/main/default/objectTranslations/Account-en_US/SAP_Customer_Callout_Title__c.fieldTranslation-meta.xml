@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Title --></label>
+    <name>SAP_Customer_Callout_Title__c</name>
+    <picklistValues>
+        <masterLabel>Company</masterLabel>
+        <translation><!-- Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr.</masterLabel>
+        <translation><!-- Mr. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr. and Mrs.</masterLabel>
+        <translation><!-- Mr. and Mrs. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ms.</masterLabel>
+        <translation><!-- Ms. --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalServiceRegistration xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>NominatimAPI</label>
+    <namedCredentialReference>OpenStreetMap_Nominatim_API</namedCredentialReference>
+    <operations>
+        <active>true</active>
+        <name>nominatimapi</name>
+    </operations>
+    <registrationProviderType>SchemaInferred</registrationProviderType>
+    <schema>{&quot;openapi&quot;:&quot;3.0.1&quot;,&quot;info&quot;:{&quot;title&quot;:&quot;NominatimAPI&quot;,&quot;description&quot;:&quot;&quot;},&quot;paths&quot;:{&quot;/search&quot;:{&quot;get&quot;:{&quot;description&quot;:&quot;&quot;,&quot;operationId&quot;:&quot;NominatimAPI&quot;,&quot;parameters&quot;:[{&quot;name&quot;:&quot;q&quot;,&quot;in&quot;:&quot;query&quot;,&quot;description&quot;:&quot;Postalcode&quot;,&quot;required&quot;:true,&quot;allowEmptyValue&quot;:false,&quot;schema&quot;:{&quot;type&quot;:&quot;string&quot;}},{&quot;name&quot;:&quot;format&quot;,&quot;in&quot;:&quot;query&quot;,&quot;description&quot;:&quot;JSON format&quot;,&quot;required&quot;:true,&quot;allowEmptyValue&quot;:false,&quot;schema&quot;:{&quot;type&quot;:&quot;string&quot;}}],&quot;responses&quot;:{&quot;2XX&quot;:{&quot;description&quot;:&quot;Getting Latitude and Longitude&quot;,&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;array&quot;,&quot;items&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;place_rank&quot;:{&quot;type&quot;:&quot;integer&quot;,&quot;format&quot;:&quot;int64&quot;},&quot;licence&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;boundingbox&quot;:{&quot;type&quot;:&quot;array&quot;,&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;}},&quot;importance&quot;:{&quot;type&quot;:&quot;number&quot;,&quot;format&quot;:&quot;double&quot;},&quot;name&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;addresstype&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;lon&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;display_name&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;class&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;place_id&quot;:{&quot;type&quot;:&quot;integer&quot;,&quot;format&quot;:&quot;int64&quot;},&quot;lat&quot;:{&quot;type&quot;:&quot;string&quot;}}}}}}}}}}}}</schema>
+    <schemaType>OpenApi3</schemaType>
+    <serviceBinding>{&quot;host&quot;:&quot;&quot;,&quot;basePath&quot;:&quot;/&quot;,&quot;allowedSchemes&quot;:[],&quot;requestMediaTypes&quot;:[],&quot;responseMediaTypes&quot;:[],&quot;compatibleMediaTypes&quot;:{},&quot;extensions&quot;:{}}</serviceBinding>
+    <status>Complete</status>
+    <systemVersion>5</systemVersion>
+</ExternalServiceRegistration>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>ChangePriorityToHigh</fullName>
+        <field>Priority</field>
+        <literalValue>High</literalValue>
+        <name>Changes the case priority to high.</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Activity_Approved_Status</fullName>
+        <field>Activity_Sub_Status__c</field>
+        <literalValue>HOD Approved</literalValue>
+        <name>Update Activity Approved Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Activity_Rejected_Status</fullName>
+        <field>Activity_Sub_Status__c</field>
+        <literalValue>HOD Rejected</literalValue>
+        <name>Update Activity Rejected Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Stage_to_Engineer_Action</fullName>
+        <field>Case_Stage__c</field>
+        <literalValue>Engineer Action (Call)</literalValue>
+        <name>Update Stage to Engineer Action</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Stage_to_Pending_For_Approval</fullName>
+        <field>Case_Stage__c</field>
+        <literalValue>Pending For Approval (Visit)</literalValue>
+        <name>Update Stage to Pending For Approval</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Stage_to_awaiting_RM</fullName>
+        <field>Spare_Stage__c</field>
+        <literalValue>Awaiting RM Approval</literalValue>
+        <name>Update Stage to awaiting RM</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_Awaiting_BO</fullName>
+        <field>Spare_Stage__c</field>
+        <literalValue>Awaiting Cost Estimate</literalValue>
+        <name>Update Status Awaiting BO</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_to_Engineer_Allocation</fullName>
+        <field>Case_Stage__c</field>
+        <literalValue>Engineer Allocation</literalValue>
+        <name>Update Status to Engineer Allocation</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Sub_Status</fullName>
+        <field>Activity_Sub_Status__c</field>
+        <literalValue>Awaiting for HOD Approval</literalValue>
+        <name>Update Sub Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_To_Closed</fullName>
+        <field>Spare_Stage__c</field>
+        <literalValue>RM Approved</literalValue>
+        <name>Update To Closed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_to_new</fullName>
+        <field>Spare_Stage__c</field>
+        <literalValue>New</literalValue>
+        <name>Update to new</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

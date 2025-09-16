@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- VehicleType --></label>
+    <name>VehicleType__c</name>
+    <picklistValues>
+        <masterLabel>2W-Petrol</masterLabel>
+        <translation><!-- 2W-Petrol --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4W-Diesel</masterLabel>
+        <translation><!-- 4W-Diesel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4W-Petrol</masterLabel>
+        <translation><!-- 4W-Petrol --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

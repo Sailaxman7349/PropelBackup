@@ -1,0 +1,194 @@
+<apex:page Controller="AM_CommissioningReportVfController" renderAs="pdf" standardStylesheets="false" applyHtmlTag="false" applyBodyTag="false" showHeader="false">
+    <html>
+    <head>
+        <style type="text/css" media="print">
+            @page {
+                size: A4;
+                margin: 0.5cm; /* Added more margin for better separation */
+                margin-top: 3cm;
+                border: 2px solid black;
+                @top-center {
+                    content: element(header);
+                }
+                @bottom-center {
+                    content: element(footer);
+                }
+                @bottom-right {
+                    font-family: Arial Unicode MS;
+                    font-size: 6pt;
+                    content: " ";
+                }
+            }
+            div.header {
+                padding: 2px;
+                position: running(header);
+            }
+            div.body {
+                padding: 4px;
+            }
+            div.footer {
+                display: block;
+                padding: 5px;
+                position: running(footer);
+            }     
+            .pagenumber:before {
+                content: counter(page);
+            }
+            .pagecount:before {
+                content: counter(pages);
+            }
+            .container {
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+            .table-container {
+                font-weight: lighter;
+                font-family: verdana;
+                font-size: 9px;
+                border: 1px solid black;
+                width: 100%;        
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .content {
+                flex: 1;
+                padding-bottom: 50px; /* Adjust this value to match the height of your footer */
+            }    
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <c:AM_svrHeader headerName="Installation and Commissioning Protocol" />
+        </div>
+        <div class="body">
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 25%; text-align: left; vertical-align: top; font-weight:bold">
+                        <div>Complaint/Activity Id</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!caseRecord.Complaint_Activity_Id__c}" /> &nbsp; , &nbsp; <apex:outputText value="{!caseRecord.CaseNumber}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 25%; text-align: left; vertical-align: top; font-weight:bold">
+                        <div>Project Name</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!caseRecord.Account.Name}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: top; font-weight:bold">
+                        <div>Location / Address</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Name))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Name}" /><br/>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Service_Region__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Service_Region__c}" /><br/>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_Address1__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_Address1__c}" />, &nbsp;
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_Address_2__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_Address_2__c}" />, &nbsp;
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_Address_3__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_Address_3__c}" /><br/>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_City__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_City__c}" /> &nbsp; - &nbsp;
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_District__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_District__c}" /><br/>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_State__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_State__c}" /><br/>
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_Country__c))}">
+                            <apex:outputText value="{!caseRecord.Plant__r.Plant_Country__c}" /> &nbsp; - &nbsp;
+                        </apex:outputPanel>
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(caseRecord.Plant__r.Plant_Pincode__c))}">
+                                <apex:outputText value="{!caseRecord.Plant__r.Plant_Pincode__c}" /><br/>
+                            </apex:outputPanel>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" style="margin-top:0px; page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Completion Date of Erection</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Completion Date of Commissioning</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                <apex:param value="{!caseRecord.Completion_Date_of_Erection__c}" />
+                            </apex:outputText>
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                <apex:param value="{!caseRecord.Completion_Date_of_Commissioning__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="width: 25%; text-align: left; vertical-align: top; font-weight:bold">
+                        <div>Project Engineer Name</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!caseRecord.Project_Engineer_Name__c}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: top; font-weight:bold">
+                        <div>Mobile No.</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!caseRecord.Project_Engineer_Mobile_No__c}" />
+                    </td>
+                </tr>
+            </table>
+            <div style="padding:6px">
+                <table style="page-break-inside: avoid;">
+                    <td style="text-align: left; vertical-align: top;">
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            {!$label.SIGNATURE_OF_CUSTOMER}
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.NAME_Contact_Number}: 
+                            </span>
+                            <span style="font-weight: lighter; margin-right: 5px;">
+                                {!caseRecord.Contact.Name} &nbsp; &amp; &nbsp; {!caseRecord.Contact.Designation__c} &nbsp; &amp; &nbsp; {!caseRecord.ContactMobile}<br/>
+                            </span>
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.Signature}:
+                            </span>
+                            <apex:image url="{!imageURL}" width="80px" height="50px"/>
+                        </p>
+                    </td>
+                </table>
+            </div>
+        </div>
+        <div class="footer">
+            <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+        </div>
+    </body>
+    </html>
+</apex:page>

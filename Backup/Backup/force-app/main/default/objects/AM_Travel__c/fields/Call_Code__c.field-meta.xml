@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Call_Code__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(
+TRIM(TEXT(Call_Name_Purpose_of_Visit__c)),
+&quot;Sales Promotion&quot;, &quot;SP&quot;,
+&quot;Civil Marking&quot;, &quot;CVL&quot;,
+&quot;Arrival Inspection of New Equipment Unloading&quot;, &quot;AINU&quot;,
+&quot;Erection of Individual Equipment&quot;, &quot;EIE&quot;,
+&quot;Erection of Multiple Equipment&quot;, &quot;EME&quot;,
+&quot;Commissioning&quot;, &quot;CE&quot;,
+&quot;Joint Commissioning (Plant)&quot;, &quot;JCE&quot;,
+&quot;Training to Customer&quot;, &quot;TTC&quot;,
+&quot;Performance Guarantee Test&quot;, &quot;PG&quot;,
+&quot;Periodic Service Request&quot;, &quot;PSR&quot;,
+&quot;Preventive Visit&quot;, &quot;PV&quot;,
+&quot;Parts Replacement&quot;, &quot;PR&quot;,
+&quot;FOC Parts Replacement&quot;, &quot;PR-FOC&quot;,
+&quot;After Market Sales Promotion&quot;, &quot;AMSP&quot;,
+&quot;Parts Promotion&quot;, &quot;PP&quot;,
+&quot;On Office Training&quot;, &quot;OFT&quot;,
+&quot;Return FOC Material&quot;, &quot;RFOC&quot;,
+&quot;Additional Service Support&quot;, &quot;ASS&quot;,
+&quot;On Job Training&quot;, &quot;OJT&quot;,
+&quot;Campaign&quot;, &quot;CMP&quot;,
+&quot;Others&quot;, &quot;OTR&quot;,
+&quot;Courtesy Visit&quot;, &quot;CV&quot;,
+&quot;Travelling&quot;, &quot;TVL&quot;,
+&quot;Leave&quot;, &quot;LEA&quot;,
+&quot;Sick Leave&quot;, &quot;SL&quot;,
+&quot;Week off&quot;, &quot;WO&quot;,
+&quot;Comp off&quot;, &quot;CO&quot;,
+&quot;Major Breakdown (MB1)&quot;, &quot;Complaint&quot;,
+&quot;Minor Break down (MB2)&quot;, &quot;Complaint&quot;,
+&quot;Trouble Shooting (TS)&quot;, &quot;Complaint&quot;,
+&quot;Spare Consumption Request&quot;, &quot;SCR&quot;,
+&quot;Spare Material Request&quot;, &quot;SMR&quot;,
+&quot;Rock Sample Collection&quot;, &quot;RSC&quot;,
+&quot;Daily Plant Performance Monitoring&quot;, &quot;DPPM&quot;,
+NULL
+)</formula>
+    <label>Call Code</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Condition Type --></label>
+    <name>Condition_Type__c</name>
+    <picklistValues>
+        <masterLabel>Auto</masterLabel>
+        <translation><!-- Auto --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fuel Fare</masterLabel>
+        <translation><!-- Fuel Fare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Private Bus</masterLabel>
+        <translation><!-- Private Bus --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Site Purchase</masterLabel>
+        <translation><!-- Site Purchase --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

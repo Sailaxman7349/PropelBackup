@@ -1,0 +1,88 @@
+<template>
+    <template if:true={isActivity}>
+        <lightning-card>
+            <div class="slds-grid slds-wrap slds-p-around--medium">
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <lightning-record-picker
+                        label="Account"
+                        placeholder="Select Account..."
+                        object-api-name="Account"
+                        field-name="AccountId"
+                        value={accountId}
+                        onchange={handleAccountChange}
+                    ></lightning-record-picker>
+                </div>
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <template if:false={noContacts}>
+                    <lightning-combobox
+                        label="Contact Name"
+                        placeholder="Select Contact..."
+                        field-name="ContactId"
+                        value={contactId}
+                        options={contactOptions}
+                        onchange={handleContactChange}
+                    ></lightning-combobox>
+                </template>
+                <template if:true={noContacts}>
+                    <p>There are no contacts for this account.</p>
+                </template>
+                </div>
+            </div>
+            <div style="background: #eee; border: 1px #ddd solid; font-size: 15px; padding: 10px 20px; margin: 10px; border-radius: 0.25rem;">
+                Plant Details
+            </div>
+            <div class="slds-grid slds-wrap slds-p-around--medium">
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <lightning-combobox
+                            name="Plant__c"
+                            label="Plant Name"
+                            value={plantName}
+                            options={assetOptions}
+                            field-name="Plant__c"
+                            onchange={handleAssetChange}
+                            style="padding: 0.5rem; font-size: 1rem; border-radius: 0.25rem;"
+                    ></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <lightning-dual-listbox
+                            class="custom-combobox"
+                            name="Machine_Type_Name__c"
+                            label="Machine Type"
+                            field-name="Machine_Type_Name__c"
+                            value={selectedMachineTypes}
+                            options={machineTypeOptions}
+                            onchange={handleMachineTypeChange}
+                            style="padding: 0.5rem; font-size: 1rem; border-radius: 0.25rem;"
+                    ></lightning-dual-listbox>
+                </div>
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <lightning-dual-listbox
+                        class="custom-combobox"
+                        name="Machine_Model_Name__c"
+                        label="Machine Model"
+                        field-name="Machine_Model_Name__c"
+                        value={selectedMachineModels}
+                        options={machineModelOptions}
+                        onchange={handleMachineModelChange}
+                        style="padding: 0.5rem; font-size: 1rem; border-radius: 0.25rem;"
+                    ></lightning-dual-listbox>
+                </div>
+                <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                    <lightning-dual-listbox
+                        class="custom-combobox"
+                        name="Machine_Serial_Number__c"
+                        field-name="Machine_Serial_Number__c"
+                        label="Machine Serial"
+                        value={selectedMachineSerials}
+                        options={machineSerialOptions}
+                        onchange={handleMachineSerialChange}
+                        style=" padding: 0.5rem; font-size: 1rem; border-radius: 0.25rem;"
+                    ></lightning-dual-listbox>
+                </div>
+            </div>
+            <div style="display: flex; justify-content: center; padding: 1rem; gap: 1rem;">
+                <lightning-button variant="brand" type="submit" onclick={handleSave} label="Save"></lightning-button>
+            </div>
+        </lightning-card>
+    </template>
+</template>

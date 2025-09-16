@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tax_Category__c</fullName>
+    <defaultValue>&apos;09&apos;</defaultValue>
+    <label>Tax Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>09</fullName>
+                <default>false</default>
+                <label>B2B - Registered</label>
+            </value>
+            <value>
+                <fullName>16</fullName>
+                <default>false</default>
+                <label>Export Customer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

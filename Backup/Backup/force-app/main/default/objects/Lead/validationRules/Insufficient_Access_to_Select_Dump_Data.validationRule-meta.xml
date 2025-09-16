@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insufficient_Access_to_Select_Dump_Data</fullName>
+    <active>true</active>
+    <description>If BDM Directly Select DumpData Need to Show Error</description>
+    <errorConditionFormula>AND( ISCHANGED(Status)=true,$UserRole.DeveloperName = &apos;Executive_BDM&apos;, TEXT(Status) = &apos;Dump Data&apos;)</errorConditionFormula>
+    <errorMessage>Insufficient Access to Select Disqualified lead</errorMessage>
+</ValidationRule>

@@ -1,0 +1,56 @@
+<apex:component >
+    <apex:attribute name="equipment" type="UE_and_MP_Service_Report__c" description="Equipment Record" required="true"/>
+    <div style="padding: 6px;">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+            <thead>
+                <tr>
+                    <th colspan="7" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div style="font-size: 13px">
+                            ADDITIONAL DETAILS
+                        </div>
+                    </th>
+                </tr>
+                <tr>
+                    <th style="width: 33%; text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Observations</div>
+                    </th>
+                    <th style="width: 33%; text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Corrective Action Taken</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Preventive Action Suggested</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="width: 33%; text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!equipment.Observations__c}" />
+                    </td>
+                    <td style="width: 33%; text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!equipment.Corrective_Action_Taken__c}" />
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!equipment.Preventive_Action_Suggested__c}" />
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p style="font-family: verdana; font-size: 10px; text-align: justify;">
+            The service engineer has been relieved after successful resolution of the complaint mentioned under the "complaint details" field. In the event the complaint is not resolved to the entire satisfaction, the reasons for the same may be recorded under the "customer remarks" field. By acknowledging this Inspection report the buyer accepts the observations and is completely aware of the consequences and agrees to implement the corrective action immediately. The buyer undertakes to operate the equipment as per recommendations of Instruction Manuals and the written communication of the service engineers subsequent to the commissioning. It is strongly recommended that no electric arc welding is done either on or anywhere inside / outside the equipment without guidelines from OEM (Original Equip. Mfg). PROPEL is not liable for the Non Compliance of any Recommendations / suggestions / advise for corrective action by the buyer.
+        </p>
+
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+            <tbody>
+                <tr>
+                    <th style="width: 20%; text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Customer Remarks if any:</div>
+                    </th>
+                    <td style="width: 80%; text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!equipment.Customer_Remarks_if_any__c}" />
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</apex:component>

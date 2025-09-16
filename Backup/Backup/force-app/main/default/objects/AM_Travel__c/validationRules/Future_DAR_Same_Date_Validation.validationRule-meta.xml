@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Future_DAR_Same_Date_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>DATEVALUE( DAR_From_Date__c ) &lt;&gt; DATEVALUE( DAR_To_Date__c )</errorConditionFormula>
+    <errorDisplayField>DAR_To_Date__c</errorDisplayField>
+    <errorMessage>Future DAR To date can&apos;t be different</errorMessage>
+</ValidationRule>

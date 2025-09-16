@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Price_Recalculated__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Price Recalculation should be done before submitting for approval</inlineHelpText>
+    <label>Price Recalculated</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Distribution Channel --></label>
+    <name>Distribution_Channel__c</name>
+    <picklistValues>
+        <masterLabel>Customer Jobwork</masterLabel>
+        <translation><!-- Customer Jobwork --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deemed Export</masterLabel>
+        <translation><!-- Deemed Export --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equipment-Domestic</masterLabel>
+        <translation><!-- Equipment-Domestic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equipment-Export</masterLabel>
+        <translation><!-- Equipment-Export --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inter Company</masterLabel>
+        <translation><!-- Inter Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merchant Export</masterLabel>
+        <translation><!-- Merchant Export --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service</masterLabel>
+        <translation><!-- Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spares-Domestic</masterLabel>
+        <translation><!-- Spares-Domestic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spares-Export</masterLabel>
+        <translation><!-- Spares-Export --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Transfer</masterLabel>
+        <translation><!-- Stock Transfer --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

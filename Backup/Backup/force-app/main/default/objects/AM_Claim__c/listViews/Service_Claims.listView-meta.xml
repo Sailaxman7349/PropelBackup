@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Claims</fullName>
+    <columns>Record_Type_Name__c</columns>
+    <columns>NAME</columns>
+    <columns>Period__c</columns>
+    <columns>AM_Claim_Age__c</columns>
+    <columns>Sales_User__c</columns>
+    <columns>AM_Excess_Amount__c</columns>
+    <columns>Total_Claim_Amount__c</columns>
+    <columns>Excess_Amount_International__c</columns>
+    <columns>Total_Claim_Amount_International__c</columns>
+    <columns>Service_Approval_Status__c</columns>
+    <columns>AM_Submitter_s_Manager__c</columns>
+    <columns>AM_Submitter_s_State__c</columns>
+    <columns>Claimed_On__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>AM_Claim__c.Service</value>
+    </filters>
+    <label>Service Claims</label>
+    <sharedTo>
+        <group>Backoffice_Group</group>
+    </sharedTo>
+</ListView>

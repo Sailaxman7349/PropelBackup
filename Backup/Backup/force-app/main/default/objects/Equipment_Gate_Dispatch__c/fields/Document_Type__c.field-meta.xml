@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Type__c</fullName>
+    <label>Document Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ZEF2</fullName>
+                <default>false</default>
+                <label>ZEF2</label>
+            </value>
+            <value>
+                <fullName>ZPLR</fullName>
+                <default>false</default>
+                <label>ZPLR</label>
+            </value>
+            <value>
+                <fullName>ZDF2</fullName>
+                <default>false</default>
+                <label>ZDF2</label>
+            </value>
+            <value>
+                <fullName>ZPF1</fullName>
+                <default>false</default>
+                <label>ZPF1</label>
+            </value>
+            <value>
+                <fullName>ZTF2</fullName>
+                <default>false</default>
+                <label>ZTF2</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant_Size__c</fullName>
+    <label>Plant Size</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>043</fullName>
+                <default>false</default>
+                <label>100 TPH 2 Stage Plan</label>
+            </value>
+            <value>
+                <fullName>044</fullName>
+                <default>false</default>
+                <label>100 TPH 3 Stage Plan</label>
+            </value>
+            <value>
+                <fullName>045</fullName>
+                <default>false</default>
+                <label>100 TPH 3 Stage Plan.</label>
+            </value>
+            <value>
+                <fullName>040</fullName>
+                <default>false</default>
+                <label>100 TPH Primary Stat</label>
+            </value>
+            <value>
+                <fullName>046</fullName>
+                <default>false</default>
+                <label>100 TPH Sand Plant</label>
+            </value>
+            <value>
+                <fullName>041</fullName>
+                <default>false</default>
+                <label>100 TPH Secondary St</label>
+            </value>
+            <value>
+                <fullName>042</fullName>
+                <default>false</default>
+                <label>100 TPH Tertiary Sta</label>
+            </value>
+            <value>
+                <fullName>025</fullName>
+                <default>false</default>
+                <label>150 TPH 2 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>013</fullName>
+                <default>false</default>
+                <label>150 TPH 2 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>029</fullName>
+                <default>false</default>
+                <label>150 TPH 3 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>017</fullName>
+                <default>false</default>
+                <label>150 TPH 3 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>021</fullName>
+                <default>false</default>
+                <label>150 TPH 3 Stage Skid.</label>
+            </value>
+            <value>
+                <fullName>001</fullName>
+                <default>false</default>
+                <label>150 TPH Primary Stat</label>
+            </value>
+            <value>
+                <fullName>005</fullName>
+                <default>false</default>
+                <label>150 TPH Secondary St</label>
+            </value>
+            <value>
+                <fullName>009</fullName>
+                <default>false</default>
+                <label>150 TPH Tertiary Sta</label>
+            </value>
+            <value>
+                <fullName>026</fullName>
+                <default>false</default>
+                <label>200 TPH 2 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>014</fullName>
+                <default>false</default>
+                <label>200 TPH 2 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>030</fullName>
+                <default>false</default>
+                <label>200 TPH 3 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>018</fullName>
+                <default>false</default>
+                <label>200 TPH 3 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>022</fullName>
+                <default>false</default>
+                <label>200 TPH 3 Stage Skid.</label>
+            </value>
+            <value>
+                <fullName>002</fullName>
+                <default>false</default>
+                <label>200 TPH Primary Stat</label>
+            </value>
+            <value>
+                <fullName>006</fullName>
+                <default>false</default>
+                <label>200 TPH Secondary St</label>
+            </value>
+            <value>
+                <fullName>010</fullName>
+                <default>false</default>
+                <label>200 TPH Tertiary Sta</label>
+            </value>
+            <value>
+                <fullName>027</fullName>
+                <default>false</default>
+                <label>250 TPH 2 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>015</fullName>
+                <default>false</default>
+                <label>250 TPH 2 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>033</fullName>
+                <default>false</default>
+                <label>250 TPH 2 Stage Trac</label>
+            </value>
+            <value>
+                <fullName>037</fullName>
+                <default>false</default>
+                <label>250 TPH 2 Stage With</label>
+            </value>
+            <value>
+                <fullName>038</fullName>
+                <default>false</default>
+                <label>250 TPH 2 Stage With.</label>
+            </value>
+            <value>
+                <fullName>031</fullName>
+                <default>false</default>
+                <label>250 TPH 3 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>019</fullName>
+                <default>false</default>
+                <label>250 TPH 3 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>023</fullName>
+                <default>false</default>
+                <label>250 TPH 3 Stage Skid.</label>
+            </value>
+            <value>
+                <fullName>034</fullName>
+                <default>false</default>
+                <label>250 TPH 3 Stage Trac</label>
+            </value>
+            <value>
+                <fullName>003</fullName>
+                <default>false</default>
+                <label>250 TPH Primary Stat</label>
+            </value>
+            <value>
+                <fullName>007</fullName>
+                <default>false</default>
+                <label>250 TPH Secondary St</label>
+            </value>
+            <value>
+                <fullName>011</fullName>
+                <default>false</default>
+                <label>250 TPH Tertiary Sta</label>
+            </value>
+            <value>
+                <fullName>028</fullName>
+                <default>false</default>
+                <label>300 TPH 2 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>016</fullName>
+                <default>false</default>
+                <label>300 TPH 2 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>032</fullName>
+                <default>false</default>
+                <label>300 TPH 3 Stage Prof</label>
+            </value>
+            <value>
+                <fullName>020</fullName>
+                <default>false</default>
+                <label>300 TPH 3 Stage Skid</label>
+            </value>
+            <value>
+                <fullName>024</fullName>
+                <default>false</default>
+                <label>300 TPH 3 Stage Skid.</label>
+            </value>
+            <value>
+                <fullName>035</fullName>
+                <default>false</default>
+                <label>350 TPH 2 Stage Trac</label>
+            </value>
+            <value>
+                <fullName>036</fullName>
+                <default>false</default>
+                <label>350 TPH 3 Stage Trac</label>
+            </value>
+            <value>
+                <fullName>004</fullName>
+                <default>false</default>
+                <label>350 TPH Primary Stat</label>
+            </value>
+            <value>
+                <fullName>008</fullName>
+                <default>false</default>
+                <label>350 TPH Secondary St</label>
+            </value>
+            <value>
+                <fullName>012</fullName>
+                <default>false</default>
+                <label>350 TPH Tertiary Sta</label>
+            </value>
+            <value>
+                <fullName>048</fullName>
+                <default>false</default>
+                <label>Electric Vechicle</label>
+            </value>
+            <value>
+                <fullName>047</fullName>
+                <default>false</default>
+                <label>Road Paver</label>
+            </value>
+            <value>
+                <fullName>039</fullName>
+                <default>false</default>
+                <label>Unit Equipment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

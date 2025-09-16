@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RECON_ACCT --></label>
+    <name>RECON_ACCT__c</name>
+    <picklistValues>
+        <masterLabel>15500000</masterLabel>
+        <translation><!-- 15500000 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>15500010</masterLabel>
+        <translation><!-- 15500010 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

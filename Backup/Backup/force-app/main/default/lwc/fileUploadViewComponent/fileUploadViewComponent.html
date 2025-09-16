@@ -1,0 +1,153 @@
+<template>
+    <lightning-button-group>
+        <lightning-button data-colname="Attachments" onclick={openFileUpload}
+            data-recid={item.Id} data-rowindx={indx} data-name={item.Name}
+            data-checkpoint={item.Check_Points__c} variant="bare"
+            icon-name="utility:upload" alternative-text="Upload File"></lightning-button>
+        <lightning-button data-colname="Attachments"
+            data-checkpoint={item.Check_Points__c} onclick={openFileView}
+            data-recid={item.Id} data-rowindx={indx} data-name={item.Name} variant="bare"
+            icon-name="utility:preview" alternative-text="View File"></lightning-button>
+    </lightning-button-group>
+
+    <!-- Show file upload starts here -->
+    <template if:true={showFileUpload}>
+        <section aria-modal="true" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container slds-modal_small">
+                <header class="slds-modal__header">
+                    <h2 class="slds-text-heading_small">File Upload</h2>
+                    <h2 class="slds-cell-wrap">Checkpoint : {checkpoint}</h2>
+                    <lightning-icon class="slds-modal__close" icon-name="utility:close" size="small"
+                        onclick={hideFileUpload}></lightning-icon>
+                </header>
+                <div class="slds-modal__content modalBodySpinner">
+                    <template if:true={isFileLoading}>
+                        <lightning-spinner variant="brand" alternative-text="Loading"
+                            size="small"></lightning-spinner>
+                    </template>
+                    <div class="slds-modal__content slds-p-around_medium slds-align_absolute-center">
+                        <!-- <lightning-input class="fileTitle" type="text" value={fileTitle} label="Enter file name" onchange={handleNameChange}></lightning-input> -->
+                        <!-- <lightning-combobox name="Category" label="Category" value={fileTitle} placeholder="Select Category"
+          options={titleOptions} onchange={handleNameChange}>
+        </lightning-combobox> -->
+        <lightning-tabset>
+            <!-- Tab for Image Upload -->
+            <lightning-tab label="Image Upload">
+                <lightning-input class="fileUpload" type="file" accept={acceptedFormatsImage}
+                                 label="Image Upload" onchange={handlefileUpload}></lightning-input>
+                <template if:true={fileData}>
+                    <p>{fileData.filename}</p>
+                </template>
+            </lightning-tab>
+            
+            <!-- Tab for Video Upload -->
+            <lightning-tab label="Video Upload">
+                <lightning-file-upload
+                    label="Video Upload"
+                    name="fileUploader"
+                    accept={acceptedFormatsVideo}
+                    record-id={recordId}
+                    file-field-name={fileFieldName}
+                    file-field-value={fieldValue}
+                    onuploadfinished={handleUploadFinished}>
+                </lightning-file-upload>
+            </lightning-tab>
+        </lightning-tabset>
+                    </div>
+                    <!-- <template if:true={showAddedFiles}>
+    <div class="slds-p-around_medium">
+      <div class="slds-p-bottom_small"><h2 class="slds-text-heading_small">Added files</h2></div>
+      <template for:each={addedFiles} for:item="rec" for:index="indx">
+        <tr class="slds-hint-parent" key={rec.Id}><td><div class="slds-p-bottom_small">{rec.Title}</div></td></tr>
+      </template>
+    </div>
+  </template> -->
+                </div>
+                <footer class="slds-modal__footer">
+                    <div class="slds-float_right">
+                        <lightning-button label="Cancel" onclick={hideFileUpload}></lightning-button>
+                        <lightning-button class="slds-m-left_x-small" label="Save & New" variant="brand"
+                            onclick={handleFileSaveAndNew} data-saveaction="saveandnew"></lightning-button>
+                        <lightning-button class="slds-m-left_x-small" label="Save" variant="brand"
+                            onclick={handleFileSave} data-saveaction="save"></lightning-button>
+                    </div>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+    <!-- Show file view starts here -->
+    <template if:true={showFileView}>
+        <section aria-modal="true" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container slds-modal_small">
+                <header class="slds-modal__header">
+                    <h2 class="slds-text-heading_small">File View</h2>
+                    <h2 class="slds-cell-wrap">Checkpoint : {checkpoint}</h2>
+                    <lightning-icon class="slds-modal__close" icon-name="utility:close" size="small"
+                        onclick={hideFileView}></lightning-icon>
+                </header>
+                <div class="slds-modal__content modalBodySpinner">
+                    <template if:true={isFileViewLoading}>
+                        <lightning-spinner variant="brand" alternative-text="Loading"
+                            size="small"></lightning-spinner>
+                    </template>
+                    <template if:true={showFilesList}>
+                        <div class="slds-modal__content slds-p-around_medium table-container">
+                            <table class="custom-table slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                                <!-- #################### Table Header Start #################### -->
+                                <thead>
+                                    <tr class="slds-line-height_reset slds-gutters">
+                                        <th class="slds-col" scope="col">
+                                            <div class="slds-truncate c__headerWidth"
+                                                title="Attachment Name">S. No
+                                            </div>
+                                        </th>
+                                        <th class="slds-col" scope="col">
+                                            <div class="slds-truncate c__headerWidth slds-cell-wrap"
+                                                title="Attachment Name">Attachment
+                                                Name
+                                            </div>
+                                        </th>
+                                        <th class="slds-col" scope="col">
+                                            <div class="slds-truncate c__headerWidth slds-cell-wrap"
+                                                title="Actions"></div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <template for:each={attachments} for:item="rec" for:index="indx">
+                                        <tr class="slds-hint-parent" key={rec.Id}>
+                                            <td>
+                                                <div>{rec.no}</div>
+                                            </td>
+                                            <td><lightning-button variant="base" label={rec.fileName}
+                                                    data-recid={rec.Id} onclick={handleFileView}
+                                                    class="slds-m-left_x-small"></lightning-button>
+                                            </td>
+                                            <td><lightning-button variant="destructive" label='Delete'
+                                                    data-recid={rec.Id} onclick={handleFileDelete}
+                                                    data-rowindx={indx}
+                                                    class="slds-m-left_x-small"></lightning-button>
+                                            </td>
+                                        </tr>
+                                    </template>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+                    <template if:false={showFilesList}>
+                        <div class="slds-align_absolute-center" style="height:5rem">No Attachments to show
+                        </div>
+                    </template>
+                </div>
+                <footer class="slds-modal__footer">
+                    <div class="slds-float_right">
+                        <lightning-button label="Cancel" onclick={hideFileView}></lightning-button>
+                    </div>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

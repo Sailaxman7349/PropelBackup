@@ -1,0 +1,20 @@
+<aura:component description="CreatePDFAura" implements="flexipage:availableForRecordHome,lightning:actionOverride,flexipage:availableForAllPageTypes,force:hasRecordId,force:lightningQuickAction" access="global" controller="QuotePDFController">
+
+
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <lightning:quickActionAPI aura:id="quickActionAPI"/>
+    
+    <lightning:navigation aura:id="navService"/>
+    <lightning:pageReferenceUtils aura:id="pageRefUtil"/>
+    <aura:attribute name="showSpinner" type="Boolean" default="false" />
+
+    <aura:if isTrue="{!v.showSpinner}">
+    <div class="slds-spinner_container">
+        <div role="status" class="slds-spinner slds-spinner_medium"> <!-- Changed class to slds-spinner_small -->
+            <span class="slds-assistive-text">Loading</span>
+            <div class="slds-spinner__dot-a"></div>
+            <div class="slds-spinner__dot-b"></div>
+        </div>
+    </div>
+</aura:if>
+</aura:component>

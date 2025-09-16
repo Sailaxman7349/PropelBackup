@@ -1,0 +1,1524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Model__c</fullName>
+    <label>Model</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AVJ 508</fullName>
+                <default>false</default>
+                <label>AVJ 508</label>
+            </value>
+            <value>
+                <fullName>AVJ 709</fullName>
+                <default>false</default>
+                <label>AVJ 709</label>
+            </value>
+            <value>
+                <fullName>AVJ 811</fullName>
+                <default>false</default>
+                <label>AVJ 811</label>
+            </value>
+            <value>
+                <fullName>AVJ 811 S</fullName>
+                <default>false</default>
+                <label>AVJ 811 S</label>
+            </value>
+            <value>
+                <fullName>AVJ 912</fullName>
+                <default>false</default>
+                <label>AVJ 912</label>
+            </value>
+            <value>
+                <fullName>AVJ 912 - HYD</fullName>
+                <default>false</default>
+                <label>AVJ 912 - HYD</label>
+            </value>
+            <value>
+                <fullName>AVJ 1214</fullName>
+                <default>false</default>
+                <label>AVJ 1214</label>
+            </value>
+            <value>
+                <fullName>AVC 125</fullName>
+                <default>false</default>
+                <label>AVC 125</label>
+            </value>
+            <value>
+                <fullName>AVC 160</fullName>
+                <default>false</default>
+                <label>AVC 160</label>
+            </value>
+            <value>
+                <fullName>AVC 220</fullName>
+                <default>false</default>
+                <label>AVC 220</label>
+            </value>
+            <value>
+                <fullName>AVC 250</fullName>
+                <default>false</default>
+                <label>AVC 250</label>
+            </value>
+            <value>
+                <fullName>SM 100</fullName>
+                <default>false</default>
+                <label>SM 100</label>
+            </value>
+            <value>
+                <fullName>SM 150</fullName>
+                <default>false</default>
+                <label>SM 150</label>
+            </value>
+            <value>
+                <fullName>SM 200</fullName>
+                <default>false</default>
+                <label>SM 200</label>
+            </value>
+            <value>
+                <fullName>SM 250</fullName>
+                <default>false</default>
+                <label>SM 250</label>
+            </value>
+            <value>
+                <fullName>SM 320</fullName>
+                <default>false</default>
+                <label>SM 320</label>
+            </value>
+            <value>
+                <fullName>QM 250</fullName>
+                <default>false</default>
+                <label>QM 250</label>
+            </value>
+            <value>
+                <fullName>QM 350</fullName>
+                <default>false</default>
+                <label>QM 350</label>
+            </value>
+            <value>
+                <fullName>SQM 230</fullName>
+                <default>false</default>
+                <label>SQM 230</label>
+            </value>
+            <value>
+                <fullName>SQM 320</fullName>
+                <default>false</default>
+                <label>SQM 320</label>
+            </value>
+            <value>
+                <fullName>AVCG 600</fullName>
+                <default>false</default>
+                <label>AVCG 600</label>
+            </value>
+            <value>
+                <fullName>AVC 350</fullName>
+                <default>false</default>
+                <label>AVC 350</label>
+            </value>
+            <value>
+                <fullName>AVCG 350</fullName>
+                <default>false</default>
+                <label>AVCG 350</label>
+            </value>
+            <value>
+                <fullName>VSI 55 3P</fullName>
+                <default>false</default>
+                <label>VSI 55 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 55 4P</fullName>
+                <default>false</default>
+                <label>VSI 55 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 75 3P</fullName>
+                <default>false</default>
+                <label>VSI 75 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 75 4P</fullName>
+                <default>false</default>
+                <label>VSI 75 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 100 3P</fullName>
+                <default>false</default>
+                <label>VSI 100 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 100 4P</fullName>
+                <default>false</default>
+                <label>VSI 100 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 150 3P</fullName>
+                <default>false</default>
+                <label>VSI 150 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 150 4P</fullName>
+                <default>false</default>
+                <label>VSI 150 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 200 3P</fullName>
+                <default>false</default>
+                <label>VSI 200 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 200 4P</fullName>
+                <default>false</default>
+                <label>VSI 200 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 200 5P</fullName>
+                <default>false</default>
+                <label>VSI 200 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 250 3P</fullName>
+                <default>false</default>
+                <label>VSI 250 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 250 4P</fullName>
+                <default>false</default>
+                <label>VSI 250 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 250 5P</fullName>
+                <default>false</default>
+                <label>VSI 250 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 300 3P</fullName>
+                <default>false</default>
+                <label>VSI 300 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 300 4P</fullName>
+                <default>false</default>
+                <label>VSI 300 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 300 5P</fullName>
+                <default>false</default>
+                <label>VSI 300 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 500 3P</fullName>
+                <default>false</default>
+                <label>VSI 500 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 500 4P</fullName>
+                <default>false</default>
+                <label>VSI 500 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 500 5P</fullName>
+                <default>false</default>
+                <label>VSI 500 5P</label>
+            </value>
+            <value>
+                <fullName>DS 1860 4D</fullName>
+                <default>false</default>
+                <label>DS 1860 4D</label>
+            </value>
+            <value>
+                <fullName>MVS 1540 2D</fullName>
+                <default>false</default>
+                <label>MVS 1540 2D</label>
+            </value>
+            <value>
+                <fullName>MVS 1540 3D</fullName>
+                <default>false</default>
+                <label>MVS 1540 3D</label>
+            </value>
+            <value>
+                <fullName>MVS 1540 4D</fullName>
+                <default>false</default>
+                <label>MVS 1540 4D</label>
+            </value>
+            <value>
+                <fullName>MVS 1845 2D</fullName>
+                <default>false</default>
+                <label>MVS 1845 2D</label>
+            </value>
+            <value>
+                <fullName>MVS 1845 3D</fullName>
+                <default>false</default>
+                <label>MVS 1845 3D</label>
+            </value>
+            <value>
+                <fullName>MVS 1845 4D</fullName>
+                <default>false</default>
+                <label>MVS 1845 4D</label>
+            </value>
+            <value>
+                <fullName>MVS 2060 2D</fullName>
+                <default>false</default>
+                <label>MVS 2060 2D</label>
+            </value>
+            <value>
+                <fullName>MVS 2060 3D</fullName>
+                <default>false</default>
+                <label>MVS 2060 3D</label>
+            </value>
+            <value>
+                <fullName>MVS 2060 4D</fullName>
+                <default>false</default>
+                <label>MVS 2060 4D</label>
+            </value>
+            <value>
+                <fullName>MVS 2561 3D</fullName>
+                <default>false</default>
+                <label>MVS 2561 3D</label>
+            </value>
+            <value>
+                <fullName>MVS 2561 4D</fullName>
+                <default>false</default>
+                <label>MVS 2561 4D</label>
+            </value>
+            <value>
+                <fullName>AVPF 158</fullName>
+                <default>false</default>
+                <label>AVPF 158</label>
+            </value>
+            <value>
+                <fullName>AVPF 208</fullName>
+                <default>false</default>
+                <label>AVPF 208</label>
+            </value>
+            <value>
+                <fullName>AVPF 210</fullName>
+                <default>false</default>
+                <label>AVPF 210</label>
+            </value>
+            <value>
+                <fullName>AVF 930</fullName>
+                <default>false</default>
+                <label>AVF 930</label>
+            </value>
+            <value>
+                <fullName>AVF 1136</fullName>
+                <default>false</default>
+                <label>AVF 1136</label>
+            </value>
+            <value>
+                <fullName>AVF 1340</fullName>
+                <default>false</default>
+                <label>AVF 1340</label>
+            </value>
+            <value>
+                <fullName>AVF 1650</fullName>
+                <default>false</default>
+                <label>AVF 1650</label>
+            </value>
+            <value>
+                <fullName>AVGF 940</fullName>
+                <default>false</default>
+                <label>AVGF 940</label>
+            </value>
+            <value>
+                <fullName>AVGF 1142</fullName>
+                <default>false</default>
+                <label>AVGF 1142</label>
+            </value>
+            <value>
+                <fullName>AVGF 1142 (5 D)</fullName>
+                <default>false</default>
+                <label>AVGF 1142 (5 D)</label>
+            </value>
+            <value>
+                <fullName>AVGF 1344</fullName>
+                <default>false</default>
+                <label>AVGF 1344</label>
+            </value>
+            <value>
+                <fullName>AVGF 1344 (5 D)</fullName>
+                <default>false</default>
+                <label>AVGF 1344 (5 D)</label>
+            </value>
+            <value>
+                <fullName>AVGF 1353</fullName>
+                <default>false</default>
+                <label>AVGF 1353</label>
+            </value>
+            <value>
+                <fullName>AVGF 1353 (5 D)</fullName>
+                <default>false</default>
+                <label>AVGF 1353 (5 D)</label>
+            </value>
+            <value>
+                <fullName>AVGF 1661</fullName>
+                <default>false</default>
+                <label>AVGF 1661</label>
+            </value>
+            <value>
+                <fullName>AVGS 925</fullName>
+                <default>false</default>
+                <label>AVGS 925</label>
+            </value>
+            <value>
+                <fullName>AVGS 1125</fullName>
+                <default>false</default>
+                <label>AVGS 1125</label>
+            </value>
+            <value>
+                <fullName>AVGS 1325</fullName>
+                <default>false</default>
+                <label>AVGS 1325</label>
+            </value>
+            <value>
+                <fullName>AVGS 1630</fullName>
+                <default>false</default>
+                <label>AVGS 1630</label>
+            </value>
+            <value>
+                <fullName>PW 100 V2</fullName>
+                <default>false</default>
+                <label>PW 100 V2</label>
+            </value>
+            <value>
+                <fullName>PW 150 V2</fullName>
+                <default>false</default>
+                <label>PW 150 V2</label>
+            </value>
+            <value>
+                <fullName>PW 200 V2</fullName>
+                <default>false</default>
+                <label>PW 200 V2</label>
+            </value>
+            <value>
+                <fullName>PW 250 V2</fullName>
+                <default>false</default>
+                <label>PW 250 V2</label>
+            </value>
+            <value>
+                <fullName>DW 75</fullName>
+                <default>false</default>
+                <label>DW 75</label>
+            </value>
+            <value>
+                <fullName>DW 100</fullName>
+                <default>false</default>
+                <label>DW 100</label>
+            </value>
+            <value>
+                <fullName>DW 150</fullName>
+                <default>false</default>
+                <label>DW 150</label>
+            </value>
+            <value>
+                <fullName>DW 200</fullName>
+                <default>false</default>
+                <label>DW 200</label>
+            </value>
+            <value>
+                <fullName>DW 250</fullName>
+                <default>false</default>
+                <label>DW 250</label>
+            </value>
+            <value>
+                <fullName>SW 75</fullName>
+                <default>false</default>
+                <label>SW 75</label>
+            </value>
+            <value>
+                <fullName>SW 100</fullName>
+                <default>false</default>
+                <label>SW 100</label>
+            </value>
+            <value>
+                <fullName>DUAL SW 100</fullName>
+                <default>false</default>
+                <label>DUAL SW 100</label>
+            </value>
+            <value>
+                <fullName>SW 150</fullName>
+                <default>false</default>
+                <label>SW 150</label>
+            </value>
+            <value>
+                <fullName>SW 200</fullName>
+                <default>false</default>
+                <label>SW 200</label>
+            </value>
+            <value>
+                <fullName>EW 100</fullName>
+                <default>false</default>
+                <label>EW 100</label>
+            </value>
+            <value>
+                <fullName>EW 150</fullName>
+                <default>false</default>
+                <label>EW 150</label>
+            </value>
+            <value>
+                <fullName>EW 200</fullName>
+                <default>false</default>
+                <label>EW 200</label>
+            </value>
+            <value>
+                <fullName>CDW 100</fullName>
+                <default>false</default>
+                <label>CDW 100</label>
+            </value>
+            <value>
+                <fullName>CDW 200</fullName>
+                <default>false</default>
+                <label>CDW 200</label>
+            </value>
+            <value>
+                <fullName>CDW 250</fullName>
+                <default>false</default>
+                <label>CDW 250</label>
+            </value>
+            <value>
+                <fullName>AVAC 100</fullName>
+                <default>false</default>
+                <label>AVAC 100</label>
+            </value>
+            <value>
+                <fullName>AVAC 150</fullName>
+                <default>false</default>
+                <label>AVAC 150</label>
+            </value>
+            <value>
+                <fullName>AVAC 200</fullName>
+                <default>false</default>
+                <label>AVAC 200</label>
+            </value>
+            <value>
+                <fullName>TH 06M</fullName>
+                <default>false</default>
+                <label>TH 06M</label>
+            </value>
+            <value>
+                <fullName>TH 08M</fullName>
+                <default>false</default>
+                <label>TH 08M</label>
+            </value>
+            <value>
+                <fullName>TH 10M</fullName>
+                <default>false</default>
+                <label>TH 10M</label>
+            </value>
+            <value>
+                <fullName>TH 12M</fullName>
+                <default>false</default>
+                <label>TH 12M</label>
+            </value>
+            <value>
+                <fullName>TMJ 811 SCANIA</fullName>
+                <default>false</default>
+                <label>TMJ 811 SCANIA</label>
+            </value>
+            <value>
+                <fullName>TMJ 811 CAT</fullName>
+                <default>false</default>
+                <label>TMJ 811 CAT</label>
+            </value>
+            <value>
+                <fullName>TMJ 811 CUMMINS</fullName>
+                <default>false</default>
+                <label>TMJ 811 CUMMINS</label>
+            </value>
+            <value>
+                <fullName>TMC C220</fullName>
+                <default>false</default>
+                <label>TMC C220</label>
+            </value>
+            <value>
+                <fullName>TMC SM200</fullName>
+                <default>false</default>
+                <label>TMC SM200</label>
+            </value>
+            <value>
+                <fullName>TMC C250</fullName>
+                <default>false</default>
+                <label>TMC C250</label>
+            </value>
+            <value>
+                <fullName>TMC QM250</fullName>
+                <default>false</default>
+                <label>TMC QM250</label>
+            </value>
+            <value>
+                <fullName>TMC Q250S (Endurer)</fullName>
+                <default>false</default>
+                <label>TMC Q250S (Endurer)</label>
+            </value>
+            <value>
+                <fullName>TMV 200</fullName>
+                <default>false</default>
+                <label>TMV 200</label>
+            </value>
+            <value>
+                <fullName>TS 1561 E - Tipping (1200BW)</fullName>
+                <default>false</default>
+                <label>TS 1561 E - Tipping (1200BW)</label>
+            </value>
+            <value>
+                <fullName>TS 1561 E - Vibrating (1200BW)</fullName>
+                <default>false</default>
+                <label>TS 1561 E - Vibrating (1200BW)</label>
+            </value>
+            <value>
+                <fullName>TS 1861</fullName>
+                <default>false</default>
+                <label>TS 1861</label>
+            </value>
+            <value>
+                <fullName>TMSS 1550 (With Belt Feeder)</fullName>
+                <default>false</default>
+                <label>TMSS 1550 (With Belt Feeder)</label>
+            </value>
+            <value>
+                <fullName>TMJ 912</fullName>
+                <default>false</default>
+                <label>TMJ 912</label>
+            </value>
+            <value>
+                <fullName>TMC QM350</fullName>
+                <default>false</default>
+                <label>TMC QM350</label>
+            </value>
+            <value>
+                <fullName>TMV 300</fullName>
+                <default>false</default>
+                <label>TMV 300</label>
+            </value>
+            <value>
+                <fullName>TMSS 1550 (With Apron Feeder)</fullName>
+                <default>false</default>
+                <label>TMSS 1550 (With Apron Feeder)</label>
+            </value>
+            <value>
+                <fullName>TS 2060</fullName>
+                <default>false</default>
+                <label>TS 2060</label>
+            </value>
+            <value>
+                <fullName>TMJ 811</fullName>
+                <default>false</default>
+                <label>TMJ 811</label>
+            </value>
+            <value>
+                <fullName>PRMJ 912</fullName>
+                <default>false</default>
+                <label>PRMJ 912</label>
+            </value>
+            <value>
+                <fullName>100 &amp; 150 TPH</fullName>
+                <default>false</default>
+                <label>100 &amp; 150 TPH</label>
+            </value>
+            <value>
+                <fullName>200 &amp; 250 TPH</fullName>
+                <default>false</default>
+                <label>200 &amp; 250 TPH</label>
+            </value>
+            <value>
+                <fullName>350 &amp; &gt; 350 TPH</fullName>
+                <default>false</default>
+                <label>350 &amp; &gt; 350 TPH</label>
+            </value>
+            <value>
+                <fullName>GANTRY CONVEYOR</fullName>
+                <default>false</default>
+                <label>GANTRY CONVEYOR</label>
+            </value>
+            <value>
+                <fullName>500BW-6M</fullName>
+                <default>false</default>
+                <label>500BW-6M</label>
+            </value>
+            <value>
+                <fullName>500BW-8M</fullName>
+                <default>false</default>
+                <label>500BW-8M</label>
+            </value>
+            <value>
+                <fullName>500BW-10M</fullName>
+                <default>false</default>
+                <label>500BW-10M</label>
+            </value>
+            <value>
+                <fullName>500BW-12M</fullName>
+                <default>false</default>
+                <label>500BW-12M</label>
+            </value>
+            <value>
+                <fullName>500BW-15M</fullName>
+                <default>false</default>
+                <label>500BW-15M</label>
+            </value>
+            <value>
+                <fullName>500BW-18M</fullName>
+                <default>false</default>
+                <label>500BW-18M</label>
+            </value>
+            <value>
+                <fullName>500BW-21M</fullName>
+                <default>false</default>
+                <label>500BW-21M</label>
+            </value>
+            <value>
+                <fullName>650BW-6M</fullName>
+                <default>false</default>
+                <label>650BW-6M</label>
+            </value>
+            <value>
+                <fullName>650BW-8M</fullName>
+                <default>false</default>
+                <label>650BW-8M</label>
+            </value>
+            <value>
+                <fullName>650BW-10M</fullName>
+                <default>false</default>
+                <label>650BW-10M</label>
+            </value>
+            <value>
+                <fullName>650BW-12M</fullName>
+                <default>false</default>
+                <label>650BW-12M</label>
+            </value>
+            <value>
+                <fullName>650BW-15M</fullName>
+                <default>false</default>
+                <label>650BW-15M</label>
+            </value>
+            <value>
+                <fullName>650BW-18M</fullName>
+                <default>false</default>
+                <label>650BW-18M</label>
+            </value>
+            <value>
+                <fullName>650BW-21M</fullName>
+                <default>false</default>
+                <label>650BW-21M</label>
+            </value>
+            <value>
+                <fullName>650BW-25M</fullName>
+                <default>false</default>
+                <label>650BW-25M</label>
+            </value>
+            <value>
+                <fullName>800BW-6M</fullName>
+                <default>false</default>
+                <label>800BW-6M</label>
+            </value>
+            <value>
+                <fullName>800BW-8M</fullName>
+                <default>false</default>
+                <label>800BW-8M</label>
+            </value>
+            <value>
+                <fullName>800BW-10M</fullName>
+                <default>false</default>
+                <label>800BW-10M</label>
+            </value>
+            <value>
+                <fullName>800BW-12M</fullName>
+                <default>false</default>
+                <label>800BW-12M</label>
+            </value>
+            <value>
+                <fullName>800BW-15M</fullName>
+                <default>false</default>
+                <label>800BW-15M</label>
+            </value>
+            <value>
+                <fullName>800BW-18M</fullName>
+                <default>false</default>
+                <label>800BW-18M</label>
+            </value>
+            <value>
+                <fullName>800BW-21M</fullName>
+                <default>false</default>
+                <label>800BW-21M</label>
+            </value>
+            <value>
+                <fullName>800BW-25M</fullName>
+                <default>false</default>
+                <label>800BW-25M</label>
+            </value>
+            <value>
+                <fullName>800BW-30M</fullName>
+                <default>false</default>
+                <label>800BW-30M</label>
+            </value>
+            <value>
+                <fullName>1000BW-6M</fullName>
+                <default>false</default>
+                <label>1000BW-6M</label>
+            </value>
+            <value>
+                <fullName>1000BW-8M</fullName>
+                <default>false</default>
+                <label>1000BW-8M</label>
+            </value>
+            <value>
+                <fullName>1000BW-10M</fullName>
+                <default>false</default>
+                <label>1000BW-10M</label>
+            </value>
+            <value>
+                <fullName>1000BW-12M</fullName>
+                <default>false</default>
+                <label>1000BW-12M</label>
+            </value>
+            <value>
+                <fullName>1000BW-15M</fullName>
+                <default>false</default>
+                <label>1000BW-15M</label>
+            </value>
+            <value>
+                <fullName>1000BW-18M</fullName>
+                <default>false</default>
+                <label>1000BW-18M</label>
+            </value>
+            <value>
+                <fullName>1000BW-21M</fullName>
+                <default>false</default>
+                <label>1000BW-21M</label>
+            </value>
+            <value>
+                <fullName>1000BW-25M</fullName>
+                <default>false</default>
+                <label>1000BW-25M</label>
+            </value>
+            <value>
+                <fullName>1000BW-30M</fullName>
+                <default>false</default>
+                <label>1000BW-30M</label>
+            </value>
+            <value>
+                <fullName>1200BW-10M</fullName>
+                <default>false</default>
+                <label>1200BW-10M</label>
+            </value>
+            <value>
+                <fullName>800BW-33M</fullName>
+                <default>false</default>
+                <label>800BW-33M</label>
+            </value>
+            <value>
+                <fullName>800BW-40M</fullName>
+                <default>false</default>
+                <label>800BW-40M</label>
+            </value>
+            <value>
+                <fullName>1000BW-33M</fullName>
+                <default>false</default>
+                <label>1000BW-33M</label>
+            </value>
+            <value>
+                <fullName>1000BW-40M</fullName>
+                <default>false</default>
+                <label>1000BW-40M</label>
+            </value>
+            <value>
+                <fullName>Primary Jaw</fullName>
+                <default>false</default>
+                <label>Primary Jaw</label>
+            </value>
+            <value>
+                <fullName>Secondary Cone AVC</fullName>
+                <default>false</default>
+                <label>Secondary Cone AVC</label>
+            </value>
+            <value>
+                <fullName>Secondary Cone QM</fullName>
+                <default>false</default>
+                <label>Secondary Cone QM</label>
+            </value>
+            <value>
+                <fullName>Tertiary VSI</fullName>
+                <default>false</default>
+                <label>Tertiary VSI</label>
+            </value>
+            <value>
+                <fullName>Fourth SM</fullName>
+                <default>false</default>
+                <label>Fourth SM</label>
+            </value>
+            <value>
+                <fullName>Fourth SQM</fullName>
+                <default>false</default>
+                <label>Fourth SQM</label>
+            </value>
+            <value>
+                <fullName>Tertiary SM</fullName>
+                <default>false</default>
+                <label>Tertiary SM</label>
+            </value>
+            <value>
+                <fullName>Tertiary SQM</fullName>
+                <default>false</default>
+                <label>Tertiary SQM</label>
+            </value>
+            <value>
+                <fullName>Fourth PW</fullName>
+                <default>false</default>
+                <label>Fourth PW</label>
+            </value>
+            <value>
+                <fullName>Fourth EW</fullName>
+                <default>false</default>
+                <label>Fourth EW</label>
+            </value>
+            <value>
+                <fullName>Fourth AVAC</fullName>
+                <default>false</default>
+                <label>Fourth AVAC</label>
+            </value>
+            <value>
+                <fullName>Fourth Thickner</fullName>
+                <default>false</default>
+                <label>Fourth Thickner</label>
+            </value>
+            <value>
+                <fullName>Tunnel Pan Feeder</fullName>
+                <default>false</default>
+                <label>Tunnel Pan Feeder</label>
+            </value>
+            <value>
+                <fullName>Metal Detector</fullName>
+                <default>false</default>
+                <label>Metal Detector</label>
+            </value>
+            <value>
+                <fullName>Control Room Acc.</fullName>
+                <default>false</default>
+                <label>Control Room Acc.</label>
+            </value>
+            <value>
+                <fullName>Electrical Conveyor</fullName>
+                <default>false</default>
+                <label>Electrical Conveyor</label>
+            </value>
+            <value>
+                <fullName>Permanent Magnet</fullName>
+                <default>false</default>
+                <label>Permanent Magnet</label>
+            </value>
+            <value>
+                <fullName>Magnetic Seperator</fullName>
+                <default>false</default>
+                <label>Magnetic Seperator</label>
+            </value>
+            <value>
+                <fullName>Weighing Scale</fullName>
+                <default>false</default>
+                <label>Weighing Scale</label>
+            </value>
+            <value>
+                <fullName>Drive</fullName>
+                <default>false</default>
+                <label>Drive</label>
+            </value>
+            <value>
+                <fullName>Individual Panel</fullName>
+                <default>false</default>
+                <label>Individual Panel</label>
+            </value>
+            <value>
+                <fullName>VFD + Enclosure</fullName>
+                <default>false</default>
+                <label>VFD + Enclosure</label>
+            </value>
+            <value>
+                <fullName>Lighting Accessories</fullName>
+                <default>false</default>
+                <label>Lighting Accessories</label>
+            </value>
+            <value>
+                <fullName>Overhead Cable Tray</fullName>
+                <default>false</default>
+                <label>Overhead Cable Tray</label>
+            </value>
+            <value>
+                <fullName>500 BW</fullName>
+                <default>false</default>
+                <label>500 BW</label>
+            </value>
+            <value>
+                <fullName>650 BW</fullName>
+                <default>false</default>
+                <label>650 BW</label>
+            </value>
+            <value>
+                <fullName>800 BW</fullName>
+                <default>false</default>
+                <label>800 BW</label>
+            </value>
+            <value>
+                <fullName>1000 BW</fullName>
+                <default>false</default>
+                <label>1000 BW</label>
+            </value>
+            <value>
+                <fullName>OIL &amp; GREASE</fullName>
+                <default>false</default>
+                <label>OIL &amp; GREASE</label>
+            </value>
+            <value>
+                <fullName>Track Optional - VFD PANEL</fullName>
+                <default>false</default>
+                <label>Track Optional - VFD PANEL</label>
+            </value>
+            <value>
+                <fullName>Track Optional - Radio Remote Control</fullName>
+                <default>false</default>
+                <label>Track Optional - Radio Remote Control</label>
+            </value>
+            <value>
+                <fullName>Track Optional - Light Mast</fullName>
+                <default>false</default>
+                <label>Track Optional - Light Mast</label>
+            </value>
+            <value>
+                <fullName>Track Optional - Water Pump</fullName>
+                <default>false</default>
+                <label>Track Optional - Water Pump</label>
+            </value>
+            <value>
+                <fullName>Track Optional - Change Over Panel</fullName>
+                <default>false</default>
+                <label>Track Optional - Change Over Panel</label>
+            </value>
+            <value>
+                <fullName>Base Frame</fullName>
+                <default>false</default>
+                <label>Base Frame</label>
+            </value>
+            <value>
+                <fullName>Combined Structure</fullName>
+                <default>false</default>
+                <label>Combined Structure</label>
+            </value>
+            <value>
+                <fullName>Structure - Screen</fullName>
+                <default>false</default>
+                <label>Structure - Screen</label>
+            </value>
+            <value>
+                <fullName>Operating Platform</fullName>
+                <default>false</default>
+                <label>Operating Platform</label>
+            </value>
+            <value>
+                <fullName>Structure - Powerpack</fullName>
+                <default>false</default>
+                <label>Structure - Powerpack</label>
+            </value>
+            <value>
+                <fullName>Stool &amp; Ladder</fullName>
+                <default>false</default>
+                <label>Stool &amp; Ladder</label>
+            </value>
+            <value>
+                <fullName>Structure - AVC</fullName>
+                <default>false</default>
+                <label>Structure - AVC</label>
+            </value>
+            <value>
+                <fullName>Structure - GF</fullName>
+                <default>false</default>
+                <label>Structure - GF</label>
+            </value>
+            <value>
+                <fullName>Structure - Jaw</fullName>
+                <default>false</default>
+                <label>Structure - Jaw</label>
+            </value>
+            <value>
+                <fullName>Strucutre - HSI</fullName>
+                <default>false</default>
+                <label>Strucutre - HSI</label>
+            </value>
+            <value>
+                <fullName>Structure - Pan Feeder</fullName>
+                <default>false</default>
+                <label>Structure - Pan Feeder</label>
+            </value>
+            <value>
+                <fullName>Chute - Bye Pass</fullName>
+                <default>false</default>
+                <label>Chute - Bye Pass</label>
+            </value>
+            <value>
+                <fullName>Chute - Cone</fullName>
+                <default>false</default>
+                <label>Chute - Cone</label>
+            </value>
+            <value>
+                <fullName>Dry Sand</fullName>
+                <default>false</default>
+                <label>Dry Sand</label>
+            </value>
+            <value>
+                <fullName>Chute - HSI</fullName>
+                <default>false</default>
+                <label>Chute - HSI</label>
+            </value>
+            <value>
+                <fullName>Chute - GSB with Structure</fullName>
+                <default>false</default>
+                <label>Chute - GSB with Structure</label>
+            </value>
+            <value>
+                <fullName>Delivery Chute - Jaw</fullName>
+                <default>false</default>
+                <label>Delivery Chute - Jaw</label>
+            </value>
+            <value>
+                <fullName>Inlet Chute - Jaw</fullName>
+                <default>false</default>
+                <label>Inlet Chute - Jaw</label>
+            </value>
+            <value>
+                <fullName>Chute - Screen</fullName>
+                <default>false</default>
+                <label>Chute - Screen</label>
+            </value>
+            <value>
+                <fullName>Delivery Chute - Pan Feeder</fullName>
+                <default>false</default>
+                <label>Delivery Chute - Pan Feeder</label>
+            </value>
+            <value>
+                <fullName>Scalp Chute - GF</fullName>
+                <default>false</default>
+                <label>Scalp Chute - GF</label>
+            </value>
+            <value>
+                <fullName>Chute - Y</fullName>
+                <default>false</default>
+                <label>Chute - Y</label>
+            </value>
+            <value>
+                <fullName>Primary Hopper</fullName>
+                <default>false</default>
+                <label>Primary Hopper</label>
+            </value>
+            <value>
+                <fullName>Secondary Hopper</fullName>
+                <default>false</default>
+                <label>Secondary Hopper</label>
+            </value>
+            <value>
+                <fullName>Surge Hopper</fullName>
+                <default>false</default>
+                <label>Surge Hopper</label>
+            </value>
+            <value>
+                <fullName>Surge Bin</fullName>
+                <default>false</default>
+                <label>Surge Bin</label>
+            </value>
+            <value>
+                <fullName>Mixing Bin</fullName>
+                <default>false</default>
+                <label>Mixing Bin</label>
+            </value>
+            <value>
+                <fullName>SILO</fullName>
+                <default>false</default>
+                <label>SILO</label>
+            </value>
+            <value>
+                <fullName>Small Bin</fullName>
+                <default>false</default>
+                <label>Small Bin</label>
+            </value>
+            <value>
+                <fullName>Steel Bridge</fullName>
+                <default>false</default>
+                <label>Steel Bridge</label>
+            </value>
+            <value>
+                <fullName>Structure - QM</fullName>
+                <default>false</default>
+                <label>Structure - QM</label>
+            </value>
+            <value>
+                <fullName>Structure - SM</fullName>
+                <default>false</default>
+                <label>Structure - SM</label>
+            </value>
+            <value>
+                <fullName>Structure - SQM</fullName>
+                <default>false</default>
+                <label>Structure - SQM</label>
+            </value>
+            <value>
+                <fullName>WEIGHT - STRUCTURE &amp; CHUTE</fullName>
+                <default>false</default>
+                <label>WEIGHT - STRUCTURE &amp; CHUTE</label>
+            </value>
+            <value>
+                <fullName>WEIGHT - STRUCTURE</fullName>
+                <default>false</default>
+                <label>WEIGHT - STRUCTURE</label>
+            </value>
+            <value>
+                <fullName>WEIGHT - CHUTE</fullName>
+                <default>false</default>
+                <label>WEIGHT - CHUTE</label>
+            </value>
+            <value>
+                <fullName>AVJ 811 V2</fullName>
+                <default>false</default>
+                <label>AVJ 811 V2</label>
+            </value>
+            <value>
+                <fullName>AVJ 811 V2 - HYD</fullName>
+                <default>false</default>
+                <label>AVJ 811 V2 - HYD</label>
+            </value>
+            <value>
+                <fullName>QM 220</fullName>
+                <default>false</default>
+                <label>QM 220</label>
+            </value>
+            <value>
+                <fullName>VSI 90 3P</fullName>
+                <default>false</default>
+                <label>VSI 90 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 90 4P</fullName>
+                <default>false</default>
+                <label>VSI 90 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 110 3P</fullName>
+                <default>false</default>
+                <label>VSI 110 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 110 4P</fullName>
+                <default>false</default>
+                <label>VSI 110 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 130 3P</fullName>
+                <default>false</default>
+                <label>VSI 130 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 130 4P</fullName>
+                <default>false</default>
+                <label>VSI 130 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 160 3P</fullName>
+                <default>false</default>
+                <label>VSI 160 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 160 4P</fullName>
+                <default>false</default>
+                <label>VSI 160 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 190 3P</fullName>
+                <default>false</default>
+                <label>VSI 190 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 190 4P</fullName>
+                <default>false</default>
+                <label>VSI 190 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 190 5P</fullName>
+                <default>false</default>
+                <label>VSI 190 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 220 3P</fullName>
+                <default>false</default>
+                <label>VSI 220 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 220 4P</fullName>
+                <default>false</default>
+                <label>VSI 220 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 220 5P</fullName>
+                <default>false</default>
+                <label>VSI 220 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 260 3P</fullName>
+                <default>false</default>
+                <label>VSI 260 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 260 4P</fullName>
+                <default>false</default>
+                <label>VSI 260 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 260 5P</fullName>
+                <default>false</default>
+                <label>VSI 260 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 320 3P</fullName>
+                <default>false</default>
+                <label>VSI 320 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 320 4P</fullName>
+                <default>false</default>
+                <label>VSI 320 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 320 5P</fullName>
+                <default>false</default>
+                <label>VSI 320 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 375 3P</fullName>
+                <default>false</default>
+                <label>VSI 375 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 375 4P</fullName>
+                <default>false</default>
+                <label>VSI 375 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 375 5P</fullName>
+                <default>false</default>
+                <label>VSI 375 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 450 3P</fullName>
+                <default>false</default>
+                <label>VSI 450 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 450 4P</fullName>
+                <default>false</default>
+                <label>VSI 450 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 450 5P</fullName>
+                <default>false</default>
+                <label>VSI 450 5P</label>
+            </value>
+            <value>
+                <fullName>VSI 630 3P</fullName>
+                <default>false</default>
+                <label>VSI 630 3P</label>
+            </value>
+            <value>
+                <fullName>VSI 630 4P</fullName>
+                <default>false</default>
+                <label>VSI 630 4P</label>
+            </value>
+            <value>
+                <fullName>VSI 630 5P</fullName>
+                <default>false</default>
+                <label>VSI 630 5P</label>
+            </value>
+            <value>
+                <fullName>PSS 1550</fullName>
+                <default>false</default>
+                <label>PSS 1550</label>
+            </value>
+            <value>
+                <fullName>AVGF 1661 (5 D)</fullName>
+                <default>false</default>
+                <label>AVGF 1661 (5 D)</label>
+            </value>
+            <value>
+                <fullName>AVGF 1325 (10 D)</fullName>
+                <default>false</default>
+                <label>AVGF 1325 (10 D)</label>
+            </value>
+            <value>
+                <fullName>TMC SQM230</fullName>
+                <default>false</default>
+                <label>TMC SQM230</label>
+            </value>
+            <value>
+                <fullName>DPW 250</fullName>
+                <default>false</default>
+                <label>DPW 250</label>
+            </value>
+            <value>
+                <fullName>PW 250 S</fullName>
+                <default>false</default>
+                <label>PW 250 S</label>
+            </value>
+            <value>
+                <fullName>CDW 200 V2</fullName>
+                <default>false</default>
+                <label>CDW 200 V2</label>
+            </value>
+            <value>
+                <fullName>CONTAINER</fullName>
+                <default>false</default>
+                <label>CONTAINER</label>
+            </value>
+            <value>
+                <fullName>100-150 TPH</fullName>
+                <default>false</default>
+                <label>100-150 TPH</label>
+            </value>
+            <value>
+                <fullName>200-250 TPH</fullName>
+                <default>false</default>
+                <label>200-250 TPH</label>
+            </value>
+            <value>
+                <fullName>350 TPH</fullName>
+                <default>false</default>
+                <label>350 TPH</label>
+            </value>
+            <value>
+                <fullName>1200 BW</fullName>
+                <default>false</default>
+                <label>1200 BW</label>
+            </value>
+            <value>
+                <fullName>150 TPH 2S WG</fullName>
+                <default>false</default>
+                <label>150 TPH 2S WG</label>
+            </value>
+            <value>
+                <fullName>150 TPH 2S WG CS</fullName>
+                <default>false</default>
+                <label>150 TPH 2S WG CS</label>
+            </value>
+            <value>
+                <fullName>150 TPH 2S WOG</fullName>
+                <default>false</default>
+                <label>150 TPH 2S WOG</label>
+            </value>
+            <value>
+                <fullName>150 TPH 2S WOG CS</fullName>
+                <default>false</default>
+                <label>150 TPH 2S WOG CS</label>
+            </value>
+            <value>
+                <fullName>200 TPH 2S WG</fullName>
+                <default>false</default>
+                <label>200 TPH 2S WG</label>
+            </value>
+            <value>
+                <fullName>200 TPH 2S WG CS</fullName>
+                <default>false</default>
+                <label>200 TPH 2S WG CS</label>
+            </value>
+            <value>
+                <fullName>200 TPH 2S WOG</fullName>
+                <default>false</default>
+                <label>200 TPH 2S WOG</label>
+            </value>
+            <value>
+                <fullName>200 TPH 2S WOG CS</fullName>
+                <default>false</default>
+                <label>200 TPH 2S WOG CS</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WG AVC</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WG AVC</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WG CS AVC</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WG CS AVC</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WG CS QM</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WG CS QM</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WG QM</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WG QM</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WOG AVC</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WOG AVC</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WOG CS AVC</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WOG CS AVC</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WOG CS QM</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WOG CS QM</label>
+            </value>
+            <value>
+                <fullName>250 TPH 2S WOG QM</fullName>
+                <default>false</default>
+                <label>250 TPH 2S WOG QM</label>
+            </value>
+            <value>
+                <fullName>JAW_STATION</fullName>
+                <default>false</default>
+                <label>JAW_STATION</label>
+            </value>
+            <value>
+                <fullName>SURGE_BIN_STATION</fullName>
+                <default>false</default>
+                <label>SURGE_BIN_STATION</label>
+            </value>
+            <value>
+                <fullName>TUNNEL_STATION</fullName>
+                <default>false</default>
+                <label>TUNNEL_STATION</label>
+            </value>
+            <value>
+                <fullName>CONE_STATION</fullName>
+                <default>false</default>
+                <label>CONE_STATION</label>
+            </value>
+            <value>
+                <fullName>SCREEN_STATION</fullName>
+                <default>false</default>
+                <label>SCREEN_STATION</label>
+            </value>
+            <value>
+                <fullName>SURGE_HOPPER_STATION</fullName>
+                <default>false</default>
+                <label>SURGE_HOPPER_STATION</label>
+            </value>
+            <value>
+                <fullName>CONE_COMBINED_STATION</fullName>
+                <default>false</default>
+                <label>CONE_COMBINED_STATION</label>
+            </value>
+            <value>
+                <fullName>SCREEN PATH CHUTES</fullName>
+                <default>false</default>
+                <label>SCREEN PATH CHUTES</label>
+            </value>
+            <value>
+                <fullName>CONE COMBINED PATH CHUTE</fullName>
+                <default>false</default>
+                <label>CONE COMBINED PATH CHUTE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

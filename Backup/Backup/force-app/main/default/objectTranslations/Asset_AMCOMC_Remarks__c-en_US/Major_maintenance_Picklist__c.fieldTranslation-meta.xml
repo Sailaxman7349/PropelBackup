@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Major maintenance Picklist --></label>
+    <name>Major_maintenance_Picklist__c</name>
+    <picklistValues>
+        <masterLabel>Breakdown(if any)</masterLabel>
+        <translation><!-- Breakdown(if any) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Constraints/Remarks</masterLabel>
+        <translation><!-- Constraints/Remarks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Conveyors</masterLabel>
+        <translation><!-- Conveyors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Feeders</masterLabel>
+        <translation><!-- Feeders --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grizzly Feeder</masterLabel>
+        <translation><!-- Grizzly Feeder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Screen 1 &amp; 2</masterLabel>
+        <translation><!-- Screen 1 &amp; 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Structures</masterLabel>
+        <translation><!-- Structures --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

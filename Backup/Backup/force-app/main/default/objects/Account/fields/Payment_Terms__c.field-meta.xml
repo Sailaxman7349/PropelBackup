@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Terms__c</fullName>
+    <defaultValue>&apos;Z001&apos;</defaultValue>
+    <label>Payment Terms</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Z001</fullName>
+                <default>true</default>
+                <label>Payable immediately Due net</label>
+            </value>
+            <value>
+                <fullName>Z002</fullName>
+                <default>false</default>
+                <label>within 7 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z003</fullName>
+                <default>false</default>
+                <label>within 10 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z004</fullName>
+                <default>false</default>
+                <label>within 15 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z005</fullName>
+                <default>false</default>
+                <label>within 30 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z006</fullName>
+                <default>false</default>
+                <label>within 45 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z007</fullName>
+                <default>false</default>
+                <label>within 60 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z008</fullName>
+                <default>false</default>
+                <label>within 90 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z009</fullName>
+                <default>false</default>
+                <label>Advance 100%</label>
+            </value>
+            <value>
+                <fullName>Z010</fullName>
+                <default>false</default>
+                <label>Payment against receipt of goods</label>
+            </value>
+            <value>
+                <fullName>Z011</fullName>
+                <default>false</default>
+                <label>50% Advance and Balance against Delivery</label>
+            </value>
+            <value>
+                <fullName>Z012</fullName>
+                <default>false</default>
+                <label>50% Advance and Balance after 30 days of Delivery</label>
+            </value>
+            <value>
+                <fullName>Z013</fullName>
+                <default>false</default>
+                <label>within 120 days Due net</label>
+            </value>
+            <value>
+                <fullName>Z015</fullName>
+                <default>false</default>
+                <label>10% ADV Balance L/C in 6 Week</label>
+            </value>
+            <value>
+                <fullName>Z021</fullName>
+                <default>false</default>
+                <label>Against irrevocable LC 60 days from BL date</label>
+            </value>
+            <value>
+                <fullName>Z022</fullName>
+                <default>false</default>
+                <label>Against irrevocable LC 60 days from Invoice date</label>
+            </value>
+            <value>
+                <fullName>Z023</fullName>
+                <default>false</default>
+                <label>Cash on delivery of goods by transporter</label>
+            </value>
+            <value>
+                <fullName>Z024</fullName>
+                <default>false</default>
+                <label>Cash on delivery of goods on receipt of DD</label>
+            </value>
+            <value>
+                <fullName>Z026</fullName>
+                <default>false</default>
+                <label>25 % ADV,BAL AGAINST PI</label>
+            </value>
+            <value>
+                <fullName>Z027</fullName>
+                <default>false</default>
+                <label>25%ADV 50% AGST 25%AFCW</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

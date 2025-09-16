@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insft_Acc_To_Select_SQL_For_OSM_Profile</fullName>
+    <active>true</active>
+    <description>Insufficient Access to Select Sales Qualified Lead For Operation Sales Manager</description>
+    <errorConditionFormula>AND( $Profile.Name = &apos;Operations Sales Manager&apos;, ISCHANGED(Status)=true,TEXT(Status) = &apos;Sales Qualified Lead&apos;)</errorConditionFormula>
+    <errorMessage>Insufficient Access to Select Sales Qualified Lead</errorMessage>
+</ValidationRule>

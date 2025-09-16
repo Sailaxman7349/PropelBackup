@@ -1,0 +1,26 @@
+<template>
+    <template if:true={isModal}>
+        <lightning-modal-header label="New DAR" class="my-modal-header"></lightning-modal-header>
+        <lightning-modal-body class="my-modal-body"> 
+            <div class="slds-grid slds-grid_vertical-align-center slds-p-around_medium">
+                <lightning-radio-group 
+                name="options"
+                label="Select a Record Type"
+                options={options}
+                value={selectedOption}
+                onchange={handleOptionChange}
+                type="radio">
+            </lightning-radio-group> 
+        </div>
+            </lightning-modal-body>
+        <lightning-modal-footer class="my-modal-footer">
+            <div class="slds-button-container">
+            <lightning-button label="Cancel" onclick={handleCancel}></lightning-button>
+            <lightning-button variant= brand label="Next" onclick={handleNext}></lightning-button>
+            </div>
+        </lightning-modal-footer>
+    </template>
+        <template if:false={isModal}>
+            <c-am_-d-a-r-creation selected-record-type={selectedRecordType} object-api-name="AM_Travel__c" account-record-id={accountRecordId} lead-record-id={leadRecordId} opportunity-record-id={opportunityRecordId} contact-id={contactId} case-record-id={caseRecordId}></c-am_-d-a-r-creation>
+        </template>
+</template>

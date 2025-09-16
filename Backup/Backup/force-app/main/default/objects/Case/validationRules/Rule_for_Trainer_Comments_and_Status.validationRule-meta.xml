@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_for_Trainer_Comments_and_Status</fullName>
+    <active>true</active>
+    <description>Validation rule to prevent users other than the trainer from editing the Trainer Comments and Training Status fields.</description>
+    <errorConditionFormula>AND(
+NOT( $User.Id =  Trainer__c ),
+OR(ISCHANGED(Trainer_Comments__c),
+   ISCHANGED(Training_Status__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Only Trainer can edit this field.</errorMessage>
+</ValidationRule>

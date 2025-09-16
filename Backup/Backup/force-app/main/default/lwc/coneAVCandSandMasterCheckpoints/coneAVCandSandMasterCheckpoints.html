@@ -1,0 +1,131 @@
+<template>
+    <lightning-card title="CHECK POINTS" icon-name="utility:check" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+        <lightning-layout>
+            <lightning-layout-item size="12">
+                <div class="table-container" tabindex="0">
+                    <table
+                        class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                        <!-- #################### Table Header Start #################### -->
+                        <thead>
+                            <tr class="slds-line-height_reset slds-gutters" style="height:45px">
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate c__headerWidth slds-cell-wrap" title="M/c Type">M/c
+                                        Type
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="SL. No.">SL. No.
+                                    </div>
+                                </th>
+                                <th class="slds-col sticky-column-header" scope="col">
+                                    <div class="slds-truncate c__headerWidth slds-cell-wrap" style="width: 100px;"
+                                        title="CHECK POINTS">CHECK POINTS
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="ATTACHMENTS">
+                                        ATTACHMENTS
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="STATUS">STATUS</div>    
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate c__headerWidth slds-cell-wrap" style="width: 100px;"
+                                        title="REMARKS">REMARKS
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate c__headerWidth slds-cell-wrap" style="width: 100px;"
+                                        title="PARAMETER">PARAMETER
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap"
+                                        title="EVALUATION METHOD">EVALUATION METHOD
+                                    </div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <!-- #################### Table Header End #################### -->
+                        <!-- #################### Table Body Start #################### -->
+                        <tbody>
+                            <template for:each={checkpointRecords} for:item="item" for:index="indx">
+                                <tr class="slds-hint-parent slds-wrap" key={item.Id}>
+                                    <template if:true={item.idleLoad}>
+                                        <td role="gridcell" rowspan="25" class="mc-type">
+                                            <div><strong>When Crusher is running idle &amp; load</strong></div>
+                                        </td>
+                                    </template>
+                                    <template if:true={item.stopCondition}>
+                                        <td role="gridcell" rowspan="20" class="mc-type">
+                                            <div><strong>When Crusher at Stop Condition</strong></div>
+                                        </td>
+                                    </template>
+                                    <template if:true={item.driveArrangement}>
+                                        <td role="gridcell" rowspan="15"  class="mc-type">
+                                            <div><strong>Drive Arrangement &amp; Electricals</strong></div>
+                                        </td>
+                                    </template>
+                                    <template if:true={item.others}>
+                                        <td role="gridcell" rowspan="3"  class="mc-type">
+                                            <div><strong>Others</strong></div>
+                                        </td>
+                                    </template>
+                                    <td role="gridcell">
+                                        <div>{item.SL_No__c}</div>
+                                    </td>
+                                    <td role="gridcell" class="sticky-column-body c__headerWidth">
+                                        <div class="slds-truncate slds-cell-wrap">{item.Check_Points__c}</div>
+                                    </td>
+                                    <td>
+                                        <template if:true={item.showFileUploadButton}>
+                                            <c-file-upload-view-component record-id={recordId} item={item}></c-file-upload-view-component>
+                                        </template>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="checkbox" data-colname="Status"
+                                                data-recid={item.Id} data-rowindx={indx} label="Status"
+                                                variant="label-hidden" value={indx} onchange={handleInputChange}
+                                                checked={item.Status__c}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-textarea data-colname="Remarks" data-recid={item.Id}
+                                                data-rowindx={indx} name="Remarks" label="Remarks"
+                                                variant="label-hidden" value={item.Remarks__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-textarea>
+                                        </div>
+                                    </td>
+                                    <td role="gridcell" class="c__headerWidth">
+                                        <div class="slds-truncate slds-cell-wrap">{item.Parameter__c}</div>
+                                    </td>
+                                    <td role="gridcell">
+                                        <div>{item.Evaluation_Method__c}</div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+                <div if:true={displayFooter} class="c_footer">
+                    <div class="slds-modal__footer">
+                        <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                            onclick={handleCancel}>Cancel
+                        </button>
+                        <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                            onclick={handleSave}>Save
+                        </button>
+                    </div>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

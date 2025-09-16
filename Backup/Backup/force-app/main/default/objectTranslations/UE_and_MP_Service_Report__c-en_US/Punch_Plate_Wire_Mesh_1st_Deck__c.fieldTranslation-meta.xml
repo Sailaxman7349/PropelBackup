@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Punch Plate/Wire-Mesh 1st Deck --></label>
+    <name>Punch_Plate_Wire_Mesh_1st_Deck__c</name>
+</CustomFieldTranslation>

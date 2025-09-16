@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Schedule_Days__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(
+    TEXT(Visit_Frequency_In_Months__c),
+    &apos;1&apos;, 30.44,
+    &apos;2&apos;, 60.88,
+    &apos;3&apos;, 91.32,
+    &apos;4&apos;, 121.76,
+    &apos;5&apos;, 152.20,
+    &apos;6&apos;, 182.64,
+    &apos;7&apos;, 213.08,
+    &apos;8&apos;, 243.52,
+    &apos;9&apos;, 273.96,
+    &apos;10&apos;, 304.40,
+    &apos;11&apos;, 334.84,
+    &apos;12&apos;, 365.28,
+    0
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Schedule Days</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

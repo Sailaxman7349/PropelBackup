@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Dump_Lead_Rejected_Alert</fullName>
+        <description>Dump Lead Rejected Alert</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Dump_Lead_Rejection</template>
+    </alerts>
+    <alerts>
+        <fullName>Dump_Lead_accepted_Alert</fullName>
+        <description>Dump Lead accepted Alert</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Dump_Lead_Accepted</template>
+    </alerts>
+    <alerts>
+        <fullName>Lead_Assignment_Email_Notification</fullName>
+        <description>Lead Assignment Email Notification</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/LeadsNewassignmentnotificationSAMPLE</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Change_to_DumpData</fullName>
+        <field>Status</field>
+        <literalValue>Dump Data</literalValue>
+        <name>Change to DumpData</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Revert_Back_to_Followup_Status</fullName>
+        <field>Status</field>
+        <literalValue>Follow up</literalValue>
+        <name>Revert Back to Followup</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>revert_back_to_Followup</fullName>
+        <field>Status</field>
+        <literalValue>Follow up</literalValue>
+        <name>revert back  to Followup</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

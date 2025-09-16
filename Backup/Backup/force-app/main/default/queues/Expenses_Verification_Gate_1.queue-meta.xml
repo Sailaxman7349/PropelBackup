@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Expenses Verification - Gate-1</name>
+    <queueMembers>
+        <roles>
+            <role>Manager_Sales_Operation</role>
+            <role>Officer_Sales_Operation</role>
+        </roles>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>AM_Claim__c</sobjectType>
+    </queueSobject>
+</Queue>

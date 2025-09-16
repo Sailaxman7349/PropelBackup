@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Designation__c</fullName>
+    <label>Designation</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Application</fullName>
+                <default>false</default>
+                <label>Application</label>
+            </value>
+            <value>
+                <fullName>BDM</fullName>
+                <default>false</default>
+                <label>BDM</label>
+            </value>
+            <value>
+                <fullName>Cluster Head</fullName>
+                <default>false</default>
+                <label>Cluster Head</label>
+            </value>
+            <value>
+                <fullName>Country Head</fullName>
+                <default>false</default>
+                <label>Country Head</label>
+            </value>
+            <value>
+                <fullName>JMD</fullName>
+                <default>false</default>
+                <label>JMD</label>
+            </value>
+            <value>
+                <fullName>MD</fullName>
+                <default>false</default>
+                <label>MD</label>
+            </value>
+            <value>
+                <fullName>Offer Management</fullName>
+                <default>false</default>
+                <label>Offer Management</label>
+            </value>
+            <value>
+                <fullName>Proposal Engineering</fullName>
+                <default>false</default>
+                <label>Proposal Engineering</label>
+            </value>
+            <value>
+                <fullName>Regional Head</fullName>
+                <default>false</default>
+                <label>Regional Head</label>
+            </value>
+            <value>
+                <fullName>Sales Manager</fullName>
+                <default>false</default>
+                <label>Sales Manager</label>
+            </value>
+            <value>
+                <fullName>Sales Operation</fullName>
+                <default>false</default>
+                <label>Sales Operation</label>
+            </value>
+            <value>
+                <fullName>State Head</fullName>
+                <default>false</default>
+                <label>State Head</label>
+            </value>
+            <value>
+                <fullName>Territory Head</fullName>
+                <default>false</default>
+                <label>Territory Head</label>
+            </value>
+            <value>
+                <fullName>Manager Quote</fullName>
+                <default>false</default>
+                <label>Manager Quote</label>
+            </value>
+            <value>
+                <fullName>Engineer Quote</fullName>
+                <default>false</default>
+                <label>Engineer Quote</label>
+            </value>
+            <value>
+                <fullName>Manager HRD</fullName>
+                <default>false</default>
+                <label>Manager HRD</label>
+            </value>
+            <value>
+                <fullName>Manager Finance</fullName>
+                <default>false</default>
+                <label>Manager Finance</label>
+            </value>
+            <value>
+                <fullName>Officer Sales Operation</fullName>
+                <default>false</default>
+                <label>Officer Sales Operation</label>
+            </value>
+            <value>
+                <fullName>Manager Application</fullName>
+                <default>false</default>
+                <label>Manager Application</label>
+            </value>
+            <value>
+                <fullName>Engineer Application</fullName>
+                <default>false</default>
+                <label>Engineer Application</label>
+            </value>
+            <value>
+                <fullName>Manager Sales Operation</fullName>
+                <default>false</default>
+                <label>Manager Sales Operation</label>
+            </value>
+            <value>
+                <fullName>Executive BDM</fullName>
+                <default>false</default>
+                <label>Executive BDM</label>
+            </value>
+            <value>
+                <fullName>BDM Manager</fullName>
+                <default>false</default>
+                <label>BDM Manager</label>
+            </value>
+            <value>
+                <fullName>Manager Proposal Engineering</fullName>
+                <default>false</default>
+                <label>Manager Proposal Engineering</label>
+            </value>
+            <value>
+                <fullName>Engineer Proposal Engineering</fullName>
+                <default>false</default>
+                <label>Engineer Proposal Engineering</label>
+            </value>
+            <value>
+                <fullName>Service Engineer</fullName>
+                <default>false</default>
+                <label>Service Engineer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

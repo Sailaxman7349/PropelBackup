@@ -1,0 +1,213 @@
+<apex:page id="page" sidebar="false" docType="html-5.0" applyBodyTag="false" showHeader="false" controller="AM_RscEsignPageController">
+    <head>
+        <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+        
+        <script>var $ = jQuery.noConflict();</script>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: #f9f9f9;
+            }
+            .container {
+                width: 100%;
+                max-width: 400px;
+                padding: 20px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                background-color: white;
+                border-radius: 10px;
+                text-align: center;
+            }
+            .canvas-container {
+                border: 2px solid black;
+                margin: 10px 0;
+                border-radius: 5px;
+                overflow: hidden;
+            }
+            .button-group {
+                display: flex;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 300px;
+                margin: 10px auto;
+            }
+            .button-group button {
+                width: 48%;
+                padding: 10px;
+                font-size: 16px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                color: black;
+            }
+            .submitButton {
+                background-color: ##0070d2;
+                
+            }
+            .clearButton {
+                background-color: ##0070d2;
+                
+            }
+            .submitButton:hover {
+                background-color: #439af0;
+            }
+            .clearButton:hover {
+                background-color: #439af0;
+            }
+        </style>
+    </head> 
+       <body>
+        <div class="container" data-role="none">
+            <apex:form id="Form">
+                <p style="color: black; font-size: 20px">Please sign below</p>
+                <div class="canvas-container">
+                    <canvas id="myCanvas" width="500" height="200"></canvas>
+                </div>
+                <div class="button-group">
+                    <button class="slds-button slds-button_success submitButton" onclick="Submit(); return false;">Submit</button>
+                    <button class="clearButton" onclick="clearArea(); return false;">Clear Signature</button>
+                </div>
+            </apex:form>
+        </div>
+    <script>
+        var parentId = '{!objParentId}';
+        var canvas = document.querySelector("canvas");
+        var ctx = canvas.getContext("2d");
+        canvas.height = 200;
+        canvas.width = 500;
+
+        ctx.strokeStyle = "#000000";
+        ctx.lineWidth = '3';
+        var dibujando = false;
+        var m = { x: 0, y: 0 };
+
+        var eventsRy = [
+            { event: "mousedown", func: "onStart" },
+            { event: "touchstart", func: "onStart" },
+            { event: "mousemove", func: "onMove" },
+            { event: "touchmove", func: "onMove" },
+            { event: "mouseup", func: "onEnd" },
+            { event: "touchend", func: "onEnd" },
+            { event: "mouseout", func: "onEnd" }
+        ];
+
+        function onStart(evt) {
+            m = oMousePos(canvas, evt);
+            ctx.beginPath();
+            dibujando = true;
+        }
+
+        function onMove(evt) {
+            if (dibujando) {
+                ctx.moveTo(m.x, m.y);
+                m = oMousePos(canvas, evt);
+                ctx.lineTo(m.x, m.y);
+                ctx.stroke();
+            }
+        }
+
+        function onEnd(evt) {
+            dibujando = false;
+        }
+
+        function oMousePos(canvas, evt) {
+            var ClientRect = canvas.getBoundingClientRect();
+            var e = evt.touches ? evt.touches[0] : evt;
+
+            return {
+                x: Math.round(e.clientX - ClientRect.left),
+                y: Math.round(e.clientY - ClientRect.top)
+            };
+        }
+
+        for (var i = 0; i < eventsRy.length; i++) {
+            (function(i) {
+                var e = eventsRy[i].event;
+                var f = eventsRy[i].func;
+                canvas.addEventListener(e, function(evt) {
+                    evt.preventDefault();
+                    window[f](evt);
+                    return;
+                }, false);
+            })(i);
+        }
+
+        function clearArea() {
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+        }
+
+        function Submit() {
+            var canvas = document.getElementById('myCanvas');
+            var ctx = canvas.getContext('2d');
+            var w = 500;
+            var w1 = 200;
+            var drawn = '';
+            var d = ctx.getImageData(0, 0, w, w1);
+            var len = d.data.length;
+            for (var i = 0; i < len; i++) {
+                if (!d.data[i]) {
+                    drawn = 'false';
+                } else if (d.data[i]) {
+                    drawn = 'true';
+                    break;
+                }
+            }
+            if (drawn == 'false') {
+                alert("Signature cannot be empty");
+            } else {
+                saveSignature();
+            }
+        }
+
+        function Save() {
+            alert("Save button clicked");
+            // Add your save functionality here
+        }
+
+        function saveSignature() {
+            var strDataURI = canvas.toDataURL();
+            strDataURI = strDataURI.replace(/^data:image\/(png|jpg);base64,/, "");
+            Visualforce.remoting.Manager.invokeAction(
+                '{!$RemoteAction.AM_RscEsignPageController.saveSignature}',
+                strDataURI, parentId,
+                function(result, event) {
+                    if (result) {
+                        saveForm(result);
+                    }
+                }
+            );
+        }
+
+        function saveForm(result) {
+            
+            Visualforce.remoting.Manager.invokeAction(
+                '{!$RemoteAction.AM_RscEsignPageController.saveAsPDF}',
+                result, parentId,
+                function(result, event) {
+                    console.log("event status:", event.status);
+                    console.log("result:", result);
+                    if (result) {
+                        alert("PDF saved successfully");
+                        clearArea();
+                        if ((navigator.userAgent.match(/iPhone/i)) || (navigator.userAgent.match(/iPod/i)) || (navigator.userAgent.match(/Android/i))) {
+                            window.parent.location.href = 'salesforce1://sObject/' + parentId + '/view';
+                        }else{
+                            var wsParam = '/lightning/r/Case/' + parentId + '/view';
+                            var encodedWsParam = encodeURIComponent(wsParam);
+                            window.parent.location.href = '/lightning/r/Case/' + parentId + '/related/CombinedAttachments/view?ws=' + encodedWsParam;
+                        }
+                    } else {
+                        alert("PDF generation failed");
+                    }
+                }
+            );
+        }
+    </script>
+    </body>
+</apex:page>

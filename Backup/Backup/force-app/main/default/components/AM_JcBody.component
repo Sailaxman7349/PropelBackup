@@ -1,0 +1,206 @@
+<apex:component >
+    <apex:attribute name="jc" type="Joint_Commissioning_Report__c" description="jc Record" required="true"/>
+    <apex:attribute name="checklistRecords" type="AM_JcChecklistWrapper[]" description="jc Checklist" required="true"/>
+    <apex:attribute name="peSignUrl" type="String" description="URL of the Project Engineer signature" required="false"/>
+    <apex:attribute name="qeSignUrl" type="String" description="URL of the Quality Engineer signature" required="false"/>
+    <apex:attribute name="seSignUrl" type="String" description="URL of the Service Engineer signature" required="false"/>
+    <apex:attribute name="tableHeader" type="String" description="URL of the Service Engineer signature" required="false"/>
+    <html>
+        <head>
+            <style type="text/css" media="print">
+                @page {
+                    size: A4;
+                    @top-center {
+                        content: element(header);
+                    }
+                    @bottom-center {
+                        content: element(footer);
+                    }
+                    @bottom-right {
+                        font-family: Arial Unicode MS;
+                        font-size: 6pt;
+                        content: " ";
+                    }
+                }
+                div.header {
+                    padding: 2px;
+                    position: running(header);
+                }
+                div.body {
+                    padding: 4px;
+                }
+                div.footer {
+                    display: block;
+                    padding: 5px;
+                    position: running(footer);
+                }     
+                .pagenumber:before {
+                    content: counter(page);
+                }
+                .pagecount:before {
+                    content: counter(pages);
+                }
+                .table-container {
+                    font-weight: lighter;
+                    font-family: verdana;
+                    font-size: 9px;
+                    border: 1px solid black;
+                    width: 100%;        
+                }
+                .page-break {
+                    page-break-before: always;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="footer">
+                <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+            </div>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>Doc No:</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Doc_No__c}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>Complaint/Activity Id:</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Case__r.Complaint_Activity_Id__c}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.CaseNumber}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>Rev Date:</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!jc.Rev_Date__c}" />
+                        </apex:outputText>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>CUSTOMER NAME &amp; SO NUMBER</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Case__r.Account.Name}" /> &amp; &nbsp; <apex:outputText value="{!jc.SO_Number__c}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>PLANT DESCRIPTION &amp; LOCATION</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(jc.Case__r.Plant__r.Name))}">
+                            <apex:outputText value="{!jc.Case__r.Plant__r.Name}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Service_Region__c}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_Address1__c}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_Address_2__c}" />, &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_Address_3__c}" />, &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_City__c}" /> , &nbsp;  <apex:outputText value="{!jc.Case__r.Plant__r.Plant_District__c}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_State__c}" /> , &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_Country__c}" /> &nbsp; - &nbsp; <apex:outputText value="{!jc.Case__r.Plant__r.Plant_Pincode__c}" />
+                        </apex:outputPanel>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>INSPECTION DATE :</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!jc.Inspection_Date__c}" />
+                        </apex:outputText>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>MODEL NO OF THE EQUIPMENTS:</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Model_no_of_the_equipments__c}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>PROJECT ENGINEER ( NAME &amp; MOB NO)</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Project_Engineer_Name__c}" />
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(jc.Project_Engineer_Mobile_No__c))}"> &amp; &nbsp; <apex:outputText value="{!jc.Project_Engineer_Mobile_No__c}" /></apex:outputPanel>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>SERVICE ENGINEER:( NAME &amp; MOB NO)</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Service_Engineer_Name__c}" />
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(jc.Service_Engineer_Name__c))}"> &amp; &nbsp; <apex:outputText value="{!jc.Service_Engineer_Mobile_No__c}" /></apex:outputPanel>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: middle; font-weight:bold; width: 30%;">
+                        <div>QUALITY ENGINEER:( NAME &amp; MOB NO)</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <apex:outputText value="{!jc.Quality_Engineer_Name__c}" />
+                        <apex:outputPanel rendered="{!NOT(ISBLANK(jc.Quality_Engineer_Name__c))}"> &amp; &nbsp; <apex:outputText value="{!jc.Quality_Engineer_Mobile_No__c}" /></apex:outputPanel>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4">
+                <thead>
+                    <tr>
+                        <th colspan="9" style="text-align: center; vertical-align: middle; font-weight:bold;">{!tableHeader}</th>
+                    </tr>
+                    <tr>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">SL. No.</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">Description</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">UOM</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">Specification</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">Checking Method</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">*Responsibility</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" colspan="2">Observation</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;" rowspan="2">Remarks</th>
+                    </tr>
+                    <tr>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;">Project Engineer</th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold;">Service/Quality Engineer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <apex:repeat value="{!checklistRecords}" var="record">
+                        <tr>
+                            <td style="text-align: left; vertical-align: middle">{!record.slNo}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.description}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.uom}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.specification}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.checkingMethod}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.responsibility}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.peObservation}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.seQeObservation}</td>
+                            <td style="text-align: left; vertical-align: middle">{!record.remarks}</td>
+                        </tr>
+                    </apex:repeat>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container"  border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: center; vertical-align: middle;">
+                        <div>Project Engineer sign: </div><br/>
+                        <apex:image url="{!peSignUrl}" width="80px" height="50px"/>
+                    </td>
+                    <td style="text-align: center; vertical-align: middle;">
+                        <div>Quality Engineer sign: </div><br/>
+                        <apex:image url="{!qeSignUrl}" width="80px" height="50px"/>
+                    </td>
+                    <td style="text-align: center; vertical-align: middle;">
+                        <div>Service Engineer sign: </div><br/>
+                        <apex:image url="{!seSignUrl}" width="80px" height="50px"/>
+                    </td>
+                </tr>
+            </table>
+        </body>
+    </html>
+</apex:component>

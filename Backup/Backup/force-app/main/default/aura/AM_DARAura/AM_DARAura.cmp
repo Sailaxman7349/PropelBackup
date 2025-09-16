@@ -1,0 +1,20 @@
+<aura:component implements="flexipage:availableForRecordHome,force:hasRecordId,force:appHostable,lightning:isUrlAddressable,lightning:actionOverride" access="global" controller="UtilDAR">
+    <aura:attribute name="recordId" type="String"/>
+    <aura:attribute name="isSuccess" type="String" default="false"/>
+    <aura:attribute name="isServiceRecord" type="String" default="false"/>
+    <aura:attribute name="selectedRecordType" type="Object" />
+    <aura:attribute name="recordTypeId" type="String"/> <!-- Attribute for Record Type ID -->
+    <aura:attribute name="recordTypeName" type="String"/> <!-- Attribute for Record Type Name -->
+    <aura:attribute name="showSalesDARRecordForm" type="Boolean" default="false"/><!-- Attribute to Control LWC Visibility -->
+    <aura:attribute name="showServiceDARRecordForm" type="Boolean" default="false"/>
+    <lightning:navigation aura:id="navService" />
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:if isTrue="{!v.isSuccess}">
+     <c:am_DARCreation
+            objectApiName="AM_Travel__c"
+            recordTypeId="{!v.recordTypeId}"
+            recordTypeName="{!v.recordTypeName}"
+            oncancel="{!c.handleCancel}" 
+            onsave="{!c.handleSave}"/>
+    </aura:if>
+</aura:component>

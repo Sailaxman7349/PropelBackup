@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Status__c</fullName>
+    <label>Quote Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Needs Review</fullName>
+                <default>false</default>
+                <label>In Progress</label>
+            </value>
+            <value>
+                <fullName>Accepted</fullName>
+                <default>false</default>
+                <label>Accepted</label>
+            </value>
+            <value>
+                <fullName>Denied</fullName>
+                <default>false</default>
+                <label>Denied</label>
+            </value>
+            <value>
+                <fullName>Accepted by SM</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Accepted by SM</label>
+            </value>
+            <value>
+                <fullName>PDF Sent</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PDF Sent</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

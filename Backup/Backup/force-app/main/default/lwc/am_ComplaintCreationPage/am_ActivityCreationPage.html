@@ -1,0 +1,81 @@
+<template>
+    <lightning-card class="card-container">
+    <!-- <lightning-card style="height: 100vh; display: flex; flex-direction: column; justify-content: space-between; max-width: 70%; margin: 0 auto; padding-left: 1rem; padding-right: 1rem;" data-device-type={deviceType}> -->
+        <!-- <div style="padding: 1rem; border-bottom: 2px solid #d8dde6; margin-bottom: 1rem; font-size: large; text-align: center;" data-device-type={deviceType}> -->
+            <div class="card-header">   
+            <h1>New Case : Activity</h1>
+        </div>
+        <lightning-record-edit-form object-api-name={objectApiName}>
+            <div class="section">
+            <!-- <div style="background: #eee; border: 1px #ddd solid; font-size: 15px; padding: 10px 20px; margin: 10px; border-radius: 0.25rem;" data-device-type={deviceType}> -->
+                Case Information
+            </div>
+            <div class="slds-grid slds-wrap slds-p-around_medium">
+                <template if:true={isActivity}>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Description__c" required="true" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <!--div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Activity_Code__c" onchange={handleInputChange}></lightning-input-field>
+                    </div-->
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Breakdown_Complaint__c"  onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Event_of_Identification__c" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="AccountId" required="true" onchange={handleAccountChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Case__c" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                        <lightning-input-field field-name="Voice_of_Customer__c" onchange={handleInputChange}></lightning-input-field>
+                    </div>
+                    <template if:true={isCampaign}>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="Campaign_Start_Date__c"  required="true" onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input-field field-name="Campaign_End_Date__c"  required="true" onchange={handleInputChange}></lightning-input-field>
+                        </div>
+                    </template>
+                
+                <div>
+                    <div style="background: #eee; border: 1px #ddd solid; font-size: 15px; padding: 10px 20px; margin: 10px; border-radius: 0.25rem;">
+                        Plant Details
+                    </div>
+                    <div class="slds-grid slds-wrap slds-p-around_medium">
+                        <div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-combobox name="Plant__c" label="Plant Name" 
+                            required="true" 
+                            value={selectedAsset} 
+                            options={assetOptions} 
+                            field-name="Plant__c" 
+                            onchange={handleAssetChange}
+                            ></lightning-combobox>
+                        </div>
+                        <div class="slds-col slds-wrap slds-size_12-of-12 slds-large-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-dual-listbox name="Machine_Type_Name__c" label="Machine Type" field-name="Machine_Type_Name__c" value={selectedMachineTypes} options={machineTypeOptions} onchange={handleMachineTypeChange}></lightning-dual-listbox>
+                        </div>
+                        <div class="slds-col slds-wrap slds-size_12-of-12 slds-large-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-dual-listbox name="Machine_Model_Name__c" label="Machine Model" field-name="Machine_Model_Name__c" value={selectedMachineModels} options={machineModelOptions} onchange={handleMachineModelChange}></lightning-dual-listbox>
+                        </div>
+                        <div class="slds-col slds-wrap slds-size_12-of-12 slds-large-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-dual-listbox name="Machine_Serial_Number__c" field-name="Machine_Serial_Number__c" label="Machine Serial" value={selectedMachineSerials} options={machineSerialOptions} onchange={handleMachineSerialChange}></lightning-dual-listbox>
+                        </div>
+                        <!--div class="slds-col slds-size_6-of-12 slds-p-horizontal_medium">
+                            <lightning-input name="Running_hours__c" label="Running Hours" field-name="Running_hours__c" type="number" value={runningHours} step="0.01" onchange={handleRunningHoursChange}></lightning-input>
+                        </div-->
+                    </div>
+                    </div>
+                </template>
+            </div>
+            <div style="display: flex; justify-content: flex-end; padding: 1rem; gap: 1rem;">
+                <lightning-button variant="neutral" onclick={handleCancelClick} label="Cancel"></lightning-button>
+                <lightning-button variant="brand" onclick={handleSave} label="Save"></lightning-button>
+            </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>

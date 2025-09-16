@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Layout</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Layouts</value>
+    </caseValues>
+    <layouts>
+        <layout>Layout Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Rework Layout --></label>
+        <name>Rework_Layout</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Upload Attachments --></label>
+        <name>Upload_Attachments</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Assign_to_me --></label>
+        <name>Assign_to_me</name>
+    </webLinks>
+</CustomObjectTranslation>

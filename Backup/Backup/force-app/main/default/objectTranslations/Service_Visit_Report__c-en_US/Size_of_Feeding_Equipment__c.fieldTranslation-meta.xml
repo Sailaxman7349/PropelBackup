@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Size of Feeding Equipment --></label>
+    <name>Size_of_Feeding_Equipment__c</name>
+    <picklistValues>
+        <masterLabel>10T</masterLabel>
+        <translation><!-- 10T --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>20T</masterLabel>
+        <translation><!-- 20T --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>25T</masterLabel>
+        <translation><!-- 25T --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>30T</masterLabel>
+        <translation><!-- 30T --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>40T</masterLabel>
+        <translation><!-- 40T --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

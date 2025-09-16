@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type of Request --></label>
+    <name>Type_of_Request__c</name>
+    <picklistValues>
+        <masterLabel>ELECTRICAL</masterLabel>
+        <translation><!-- ELECTRICAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QUALITY</masterLabel>
+        <translation><!-- QUALITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>R&amp;D</masterLabel>
+        <translation><!-- R&amp;D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STRUCTURAL</masterLabel>
+        <translation><!-- STRUCTURAL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

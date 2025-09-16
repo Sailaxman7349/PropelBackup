@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plant Size --></label>
+    <name>Plant_Size__c</name>
+    <picklistValues>
+        <masterLabel>100 TPH 2 Stage Plan</masterLabel>
+        <translation><!-- 100 TPH 2 Stage Plan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH 3 Stage Plan</masterLabel>
+        <translation><!-- 100 TPH 3 Stage Plan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH 3 Stage Plan.</masterLabel>
+        <translation><!-- 100 TPH 3 Stage Plan. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH Primary Stat</masterLabel>
+        <translation><!-- 100 TPH Primary Stat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH Sand Plant</masterLabel>
+        <translation><!-- 100 TPH Sand Plant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH Secondary St</masterLabel>
+        <translation><!-- 100 TPH Secondary St --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>100 TPH Tertiary Sta</masterLabel>
+        <translation><!-- 100 TPH Tertiary Sta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH 2 Stage Prof</masterLabel>
+        <translation><!-- 150 TPH 2 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH 2 Stage Skid</masterLabel>
+        <translation><!-- 150 TPH 2 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH 3 Stage Prof</masterLabel>
+        <translation><!-- 150 TPH 3 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH 3 Stage Skid</masterLabel>
+        <translation><!-- 150 TPH 3 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH 3 Stage Skid.</masterLabel>
+        <translation><!-- 150 TPH 3 Stage Skid. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH Primary Stat</masterLabel>
+        <translation><!-- 150 TPH Primary Stat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH Secondary St</masterLabel>
+        <translation><!-- 150 TPH Secondary St --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>150 TPH Tertiary Sta</masterLabel>
+        <translation><!-- 150 TPH Tertiary Sta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH 2 Stage Prof</masterLabel>
+        <translation><!-- 200 TPH 2 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH 2 Stage Skid</masterLabel>
+        <translation><!-- 200 TPH 2 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH 3 Stage Prof</masterLabel>
+        <translation><!-- 200 TPH 3 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH 3 Stage Skid</masterLabel>
+        <translation><!-- 200 TPH 3 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH 3 Stage Skid.</masterLabel>
+        <translation><!-- 200 TPH 3 Stage Skid. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH Primary Stat</masterLabel>
+        <translation><!-- 200 TPH Primary Stat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH Secondary St</masterLabel>
+        <translation><!-- 200 TPH Secondary St --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>200 TPH Tertiary Sta</masterLabel>
+        <translation><!-- 200 TPH Tertiary Sta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 2 Stage Prof</masterLabel>
+        <translation><!-- 250 TPH 2 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 2 Stage Skid</masterLabel>
+        <translation><!-- 250 TPH 2 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 2 Stage Trac</masterLabel>
+        <translation><!-- 250 TPH 2 Stage Trac --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 2 Stage With</masterLabel>
+        <translation><!-- 250 TPH 2 Stage With --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 2 Stage With.</masterLabel>
+        <translation><!-- 250 TPH 2 Stage With. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 3 Stage Prof</masterLabel>
+        <translation><!-- 250 TPH 3 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 3 Stage Skid</masterLabel>
+        <translation><!-- 250 TPH 3 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 3 Stage Skid.</masterLabel>
+        <translation><!-- 250 TPH 3 Stage Skid. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH 3 Stage Trac</masterLabel>
+        <translation><!-- 250 TPH 3 Stage Trac --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH Primary Stat</masterLabel>
+        <translation><!-- 250 TPH Primary Stat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH Secondary St</masterLabel>
+        <translation><!-- 250 TPH Secondary St --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>250 TPH Tertiary Sta</masterLabel>
+        <translation><!-- 250 TPH Tertiary Sta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>300 TPH 2 Stage Prof</masterLabel>
+        <translation><!-- 300 TPH 2 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>300 TPH 2 Stage Skid</masterLabel>
+        <translation><!-- 300 TPH 2 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>300 TPH 3 Stage Prof</masterLabel>
+        <translation><!-- 300 TPH 3 Stage Prof --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>300 TPH 3 Stage Skid</masterLabel>
+        <translation><!-- 300 TPH 3 Stage Skid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>300 TPH 3 Stage Skid.</masterLabel>
+        <translation><!-- 300 TPH 3 Stage Skid. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>350 TPH 2 Stage Trac</masterLabel>
+        <translation><!-- 350 TPH 2 Stage Trac --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>350 TPH 3 Stage Trac</masterLabel>
+        <translation><!-- 350 TPH 3 Stage Trac --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>350 TPH Primary Stat</masterLabel>
+        <translation><!-- 350 TPH Primary Stat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>350 TPH Secondary St</masterLabel>
+        <translation><!-- 350 TPH Secondary St --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>350 TPH Tertiary Sta</masterLabel>
+        <translation><!-- 350 TPH Tertiary Sta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electric Vechicle</masterLabel>
+        <translation><!-- Electric Vechicle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Road Paver</masterLabel>
+        <translation><!-- Road Paver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unit Equipment</masterLabel>
+        <translation><!-- Unit Equipment --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

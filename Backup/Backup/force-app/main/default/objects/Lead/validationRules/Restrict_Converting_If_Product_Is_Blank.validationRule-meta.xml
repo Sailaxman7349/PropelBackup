@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Converting_If_Product_Is_Blank</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    IsConverted,
+    ISBLANK(Product__c)
+)</errorConditionFormula>
+    <errorMessage>Product needs to be filled upon convertion</errorMessage>
+</ValidationRule>

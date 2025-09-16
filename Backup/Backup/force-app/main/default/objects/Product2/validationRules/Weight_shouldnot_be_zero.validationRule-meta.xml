@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Weight_shouldnot_be_zero</fullName>
+    <active>false</active>
+    <errorConditionFormula>ISPICKVAL(Family, &apos;WEIGHT&apos;) &amp;&amp; (Weight__c == 0 || ISNULL(Weight__c))</errorConditionFormula>
+    <errorDisplayField>Weight__c</errorDisplayField>
+    <errorMessage>Please enter the weight</errorMessage>
+</ValidationRule>

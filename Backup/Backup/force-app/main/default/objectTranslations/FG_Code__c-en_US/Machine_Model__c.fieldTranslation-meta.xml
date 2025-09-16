@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Machine Model --></label>
+    <name>Machine_Model__c</name>
+    <picklistValues>
+        <masterLabel>AF PSS1550</masterLabel>
+        <translation><!-- AF PSS1550 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVAC100</masterLabel>
+        <translation><!-- AVAC100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVAC150</masterLabel>
+        <translation><!-- AVAC150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVAC200</masterLabel>
+        <translation><!-- AVAC200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVAC200 DUAL</masterLabel>
+        <translation><!-- AVAC200 DUAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVC125</masterLabel>
+        <translation><!-- AVC125 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVC160</masterLabel>
+        <translation><!-- AVC160 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVC220</masterLabel>
+        <translation><!-- AVC220 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVC250</masterLabel>
+        <translation><!-- AVC250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVC350</masterLabel>
+        <translation><!-- AVC350 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVCG350</masterLabel>
+        <translation><!-- AVCG350 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVCG600</masterLabel>
+        <translation><!-- AVCG600 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVF1650</masterLabel>
+        <translation><!-- AVF1650 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1136</masterLabel>
+        <translation><!-- AVGF1136 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1142 5D</masterLabel>
+        <translation><!-- AVGF1142 5D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1142 HL</masterLabel>
+        <translation><!-- AVGF1142 HL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1340</masterLabel>
+        <translation><!-- AVGF1340 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1344</masterLabel>
+        <translation><!-- AVGF1344 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1344 5D</masterLabel>
+        <translation><!-- AVGF1344 5D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1348</masterLabel>
+        <translation><!-- AVGF1348 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1353</masterLabel>
+        <translation><!-- AVGF1353 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1353 5D</masterLabel>
+        <translation><!-- AVGF1353 5D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1661</masterLabel>
+        <translation><!-- AVGF1661 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF1661 5D</masterLabel>
+        <translation><!-- AVGF1661 5D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF930</masterLabel>
+        <translation><!-- AVGF930 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGF940</masterLabel>
+        <translation><!-- AVGF940 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGS1125</masterLabel>
+        <translation><!-- AVGS1125 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGS1325</masterLabel>
+        <translation><!-- AVGS1325 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGS1630</masterLabel>
+        <translation><!-- AVGS1630 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVGS925</masterLabel>
+        <translation><!-- AVGS925 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ1214</masterLabel>
+        <translation><!-- AVJ1214 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ508</masterLabel>
+        <translation><!-- AVJ508 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ709</masterLabel>
+        <translation><!-- AVJ709 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ811</masterLabel>
+        <translation><!-- AVJ811 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ811 SPL</masterLabel>
+        <translation><!-- AVJ811 SPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ811 SPL HYD</masterLabel>
+        <translation><!-- AVJ811 SPL HYD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ811 V2 HYD</masterLabel>
+        <translation><!-- AVJ811 V2 HYD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ811 V2.0</masterLabel>
+        <translation><!-- AVJ811 V2.0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ912</masterLabel>
+        <translation><!-- AVJ912 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVJ912 HYD</masterLabel>
+        <translation><!-- AVJ912 HYD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVPF158</masterLabel>
+        <translation><!-- AVPF158 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVPF208</masterLabel>
+        <translation><!-- AVPF208 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVPF210</masterLabel>
+        <translation><!-- AVPF210 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVRC1300</masterLabel>
+        <translation><!-- AVRC1300 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVTH10M</masterLabel>
+        <translation><!-- AVTH10M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVTH12M</masterLabel>
+        <translation><!-- AVTH12M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVTH16M</masterLabel>
+        <translation><!-- AVTH16M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVTH6M</masterLabel>
+        <translation><!-- AVTH6M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVTH8M</masterLabel>
+        <translation><!-- AVTH8M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI100</masterLabel>
+        <translation><!-- AVVI100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI100 4P</masterLabel>
+        <translation><!-- AVVI100 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI100 WA 3P</masterLabel>
+        <translation><!-- AVVI100 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI100 WA 4P</masterLabel>
+        <translation><!-- AVVI100 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI150</masterLabel>
+        <translation><!-- AVVI150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI150 4P</masterLabel>
+        <translation><!-- AVVI150 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI150 WA 3P</masterLabel>
+        <translation><!-- AVVI150 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI150 WA 4P</masterLabel>
+        <translation><!-- AVVI150 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200</masterLabel>
+        <translation><!-- AVVI200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 4P</masterLabel>
+        <translation><!-- AVVI200 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 5P</masterLabel>
+        <translation><!-- AVVI200 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 RL 3P</masterLabel>
+        <translation><!-- AVVI200 RL 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 RL 4P</masterLabel>
+        <translation><!-- AVVI200 RL 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 RL 5P</masterLabel>
+        <translation><!-- AVVI200 RL 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 WA 3P</masterLabel>
+        <translation><!-- AVVI200 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 WA 4P</masterLabel>
+        <translation><!-- AVVI200 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI200 WA 5P</masterLabel>
+        <translation><!-- AVVI200 WA 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 3P</masterLabel>
+        <translation><!-- AVVI250 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 3P AS</masterLabel>
+        <translation><!-- AVVI250 3P AS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 4P</masterLabel>
+        <translation><!-- AVVI250 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 5P</masterLabel>
+        <translation><!-- AVVI250 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 5P AS</masterLabel>
+        <translation><!-- AVVI250 5P AS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 RL 5P</masterLabel>
+        <translation><!-- AVVI250 RL 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 WA 3P</masterLabel>
+        <translation><!-- AVVI250 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 WA 4P</masterLabel>
+        <translation><!-- AVVI250 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI250 WA 5P</masterLabel>
+        <translation><!-- AVVI250 WA 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300</masterLabel>
+        <translation><!-- AVVI300 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300 4P</masterLabel>
+        <translation><!-- AVVI300 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300 4P RL</masterLabel>
+        <translation><!-- AVVI300 4P RL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300 5P</masterLabel>
+        <translation><!-- AVVI300 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300 RL</masterLabel>
+        <translation><!-- AVVI300 RL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300 WA 5P</masterLabel>
+        <translation><!-- AVVI300 WA 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI300WA 4P</masterLabel>
+        <translation><!-- AVVI300WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI500 3P</masterLabel>
+        <translation><!-- AVVI500 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI500 4P</masterLabel>
+        <translation><!-- AVVI500 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI500 WA 3P</masterLabel>
+        <translation><!-- AVVI500 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI500 WA 4P</masterLabel>
+        <translation><!-- AVVI500 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI500 WA 5P</masterLabel>
+        <translation><!-- AVVI500 WA 5P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI55</masterLabel>
+        <translation><!-- AVVI55 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI55 WA 3P</masterLabel>
+        <translation><!-- AVVI55 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI55 WA 4P</masterLabel>
+        <translation><!-- AVVI55 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI75</masterLabel>
+        <translation><!-- AVVI75 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI75 4P</masterLabel>
+        <translation><!-- AVVI75 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI75 WA 3P</masterLabel>
+        <translation><!-- AVVI75 WA 3P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AVVI75 WA 4P</masterLabel>
+        <translation><!-- AVVI75 WA 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AW250</masterLabel>
+        <translation><!-- AW250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CDW100</masterLabel>
+        <translation><!-- CDW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CDW200</masterLabel>
+        <translation><!-- CDW200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CDW200 V2</masterLabel>
+        <translation><!-- CDW200 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CDW250</masterLabel>
+        <translation><!-- CDW250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DCPW100</masterLabel>
+        <translation><!-- DCPW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DPW250</masterLabel>
+        <translation><!-- DPW250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DPW250 SPL</masterLabel>
+        <translation><!-- DPW250 SPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DSW100</masterLabel>
+        <translation><!-- DSW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW100</masterLabel>
+        <translation><!-- DW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW100 DUAL</masterLabel>
+        <translation><!-- DW100 DUAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW150</masterLabel>
+        <translation><!-- DW150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW200</masterLabel>
+        <translation><!-- DW200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW300</masterLabel>
+        <translation><!-- DW300 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DW75</masterLabel>
+        <translation><!-- DW75 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EW100</masterLabel>
+        <translation><!-- EW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EW150</masterLabel>
+        <translation><!-- EW150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EW200</masterLabel>
+        <translation><!-- EW200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HC100</masterLabel>
+        <translation><!-- HC100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HSI250</masterLabel>
+        <translation><!-- HSI250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IW100</masterLabel>
+        <translation><!-- IW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IWP150 V2.0</masterLabel>
+        <translation><!-- IWP150 V2.0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IWTH10M</masterLabel>
+        <translation><!-- IWTH10M --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540</masterLabel>
+        <translation><!-- MVS1540 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 2D</masterLabel>
+        <translation><!-- MVS1540 2D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 2D WS</masterLabel>
+        <translation><!-- MVS1540 2D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 3D</masterLabel>
+        <translation><!-- MVS1540 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 3D V2.0 WS</masterLabel>
+        <translation><!-- MVS1540 3D V2.0 WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 3D WS</masterLabel>
+        <translation><!-- MVS1540 3D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1540 4D</masterLabel>
+        <translation><!-- MVS1540 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1545 2D WS</masterLabel>
+        <translation><!-- MVS1545 2D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1561 3D</masterLabel>
+        <translation><!-- MVS1561 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1837 2D</masterLabel>
+        <translation><!-- MVS1837 2D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1845</masterLabel>
+        <translation><!-- MVS1845 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1845 2D</masterLabel>
+        <translation><!-- MVS1845 2D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1845 3D</masterLabel>
+        <translation><!-- MVS1845 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1845 4D</masterLabel>
+        <translation><!-- MVS1845 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1845 4D WS</masterLabel>
+        <translation><!-- MVS1845 4D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1850 1D</masterLabel>
+        <translation><!-- MVS1850 1D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1860</masterLabel>
+        <translation><!-- MVS1860 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1860 4D</masterLabel>
+        <translation><!-- MVS1860 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS1861 4D</masterLabel>
+        <translation><!-- MVS1861 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060</masterLabel>
+        <translation><!-- MVS2060 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 2D</masterLabel>
+        <translation><!-- MVS2060 2D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 3D</masterLabel>
+        <translation><!-- MVS2060 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 3D HF</masterLabel>
+        <translation><!-- MVS2060 3D HF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 3D HFS</masterLabel>
+        <translation><!-- MVS2060 3D HFS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 3D PS</masterLabel>
+        <translation><!-- MVS2060 3D PS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 3D WS</masterLabel>
+        <translation><!-- MVS2060 3D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 4D</masterLabel>
+        <translation><!-- MVS2060 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 4D V2 WS</masterLabel>
+        <translation><!-- MVS2060 4D V2 WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2060 4D WS</masterLabel>
+        <translation><!-- MVS2060 4D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2561 3D</masterLabel>
+        <translation><!-- MVS2561 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2561 4D</masterLabel>
+        <translation><!-- MVS2561 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVS2561 4D WS</masterLabel>
+        <translation><!-- MVS2561 4D WS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMC220</masterLabel>
+        <translation><!-- PRFMC220 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMC250</masterLabel>
+        <translation><!-- PRFMC250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMJ811</masterLabel>
+        <translation><!-- PRFMJ811 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMJ811 V2</masterLabel>
+        <translation><!-- PRFMJ811 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMJ811 V2 HYD</masterLabel>
+        <translation><!-- PRFMJ811 V2 HYD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMJ811S HYD</masterLabel>
+        <translation><!-- PRFMJ811S HYD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMJ912</masterLabel>
+        <translation><!-- PRFMJ912 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMQ250</masterLabel>
+        <translation><!-- PRFMQ250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMQ350</masterLabel>
+        <translation><!-- PRFMQ350 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMSQ230</masterLabel>
+        <translation><!-- PRFMSQ230 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMV200</masterLabel>
+        <translation><!-- PRFMV200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMV200 4P</masterLabel>
+        <translation><!-- PRFMV200 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRFMV250 4P</masterLabel>
+        <translation><!-- PRFMV250 4P --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSS1550</masterLabel>
+        <translation><!-- PSS1550 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSS1550 AF</masterLabel>
+        <translation><!-- PSS1550 AF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSS1550 AF CAT</masterLabel>
+        <translation><!-- PSS1550 AF CAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSS1550 AF EICH</masterLabel>
+        <translation><!-- PSS1550 AF EICH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSS1550 BF</masterLabel>
+        <translation><!-- PSS1550 BF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW100</masterLabel>
+        <translation><!-- PW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW100 RV V2</masterLabel>
+        <translation><!-- PW100 RV V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW100 V2</masterLabel>
+        <translation><!-- PW100 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW150</masterLabel>
+        <translation><!-- PW150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW150 RV V2</masterLabel>
+        <translation><!-- PW150 RV V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW150 V2</masterLabel>
+        <translation><!-- PW150 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW200</masterLabel>
+        <translation><!-- PW200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW200 RV V2</masterLabel>
+        <translation><!-- PW200 RV V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW200 V2</masterLabel>
+        <translation><!-- PW200 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW250</masterLabel>
+        <translation><!-- PW250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW250 RV V2</masterLabel>
+        <translation><!-- PW250 RV V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW250 SPL</masterLabel>
+        <translation><!-- PW250 SPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PW250 V2</masterLabel>
+        <translation><!-- PW250 V2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QM 250 ST40</masterLabel>
+        <translation><!-- QM 250 ST40 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QM250</masterLabel>
+        <translation><!-- QM250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QM350</masterLabel>
+        <translation><!-- QM350 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QM350 ST40</masterLabel>
+        <translation><!-- QM350 ST40 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM100</masterLabel>
+        <translation><!-- SM100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM150</masterLabel>
+        <translation><!-- SM150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM200</masterLabel>
+        <translation><!-- SM200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM200 EU</masterLabel>
+        <translation><!-- SM200 EU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM250</masterLabel>
+        <translation><!-- SM250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SM320</masterLabel>
+        <translation><!-- SM320 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SQM230</masterLabel>
+        <translation><!-- SQM230 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SQM320</masterLabel>
+        <translation><!-- SQM320 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SW100</masterLabel>
+        <translation><!-- SW100 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SW150</masterLabel>
+        <translation><!-- SW150 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SW200</masterLabel>
+        <translation><!-- SW200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SW75</masterLabel>
+        <translation><!-- SW75 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCAVC250 CUMMINS</masterLabel>
+        <translation><!-- TMCAVC250 CUMMINS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCC250</masterLabel>
+        <translation><!-- TMCC250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250</masterLabel>
+        <translation><!-- TMCQ250 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250 CAT</masterLabel>
+        <translation><!-- TMCQ250 CAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250 CUMMINS</masterLabel>
+        <translation><!-- TMCQ250 CUMMINS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250 SCANIA AUS</masterLabel>
+        <translation><!-- TMCQ250 SCANIA AUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250 SCANIA EU</masterLabel>
+        <translation><!-- TMCQ250 SCANIA EU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ250S</masterLabel>
+        <translation><!-- TMCQ250S --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ350</masterLabel>
+        <translation><!-- TMCQ350 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQ350 SCANIA AUS</masterLabel>
+        <translation><!-- TMCQ350 SCANIA AUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQM250 S CAT</masterLabel>
+        <translation><!-- TMCQM250 S CAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCQM250 S TAD</masterLabel>
+        <translation><!-- TMCQM250 S TAD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCSQ230</masterLabel>
+        <translation><!-- TMCSQ230 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMCSQM 230 S</masterLabel>
+        <translation><!-- TMCSQM 230 S --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811 CAT EU</masterLabel>
+        <translation><!-- TMJ811 CAT EU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811 SCANIA AUS</masterLabel>
+        <translation><!-- TMJ811 SCANIA AUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811 SCANIA EU</masterLabel>
+        <translation><!-- TMJ811 SCANIA EU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811S</masterLabel>
+        <translation><!-- TMJ811S --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811S CAT</masterLabel>
+        <translation><!-- TMJ811S CAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMJ811S CUMMINS</masterLabel>
+        <translation><!-- TMJ811S CUMMINS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1561 3D</masterLabel>
+        <translation><!-- TMS1561 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1561 T.GRID EICHER</masterLabel>
+        <translation><!-- TMS1561 T.GRID EICHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1561 TIPPING 3D</masterLabel>
+        <translation><!-- TMS1561 TIPPING 3D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1561 TIPPING AUS</masterLabel>
+        <translation><!-- TMS1561 TIPPING AUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1561 V.GRID EICH</masterLabel>
+        <translation><!-- TMS1561 V.GRID EICH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMS1861 4D</masterLabel>
+        <translation><!-- TMS1861 4D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMV200</masterLabel>
+        <translation><!-- TMV200 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMV300</masterLabel>
+        <translation><!-- TMV300 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TMV300 SCANIA AUS</masterLabel>
+        <translation><!-- TMV300 SCANIA AUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRACK STACKER LF 565</masterLabel>
+        <translation><!-- TRACK STACKER LF 565 --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

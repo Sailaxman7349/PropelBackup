@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Type --></label>
+    <name>Customer_Type__c</name>
+    <picklistValues>
+        <masterLabel>Existing Customer</masterLabel>
+        <translation><!-- Existing Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing DAR</masterLabel>
+        <translation><!-- Existing DAR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New to Industry</masterLabel>
+        <translation><!-- New to Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New to Propel</masterLabel>
+        <translation><!-- New to Propel --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

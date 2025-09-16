@@ -1,0 +1,275 @@
+<template>
+    <lightning-card title="CHECKLIST" icon-name="utility:check" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+        <!-- <lightning-datatable
+            wrap-table-header="true"
+            key-field="id"
+            data={data}
+            columns={columns}
+            draft-values={draftValues}
+            onsave={handleSave}
+            hide-checkbox-column
+            inline-edit
+            wrap-text-max-lines="3"
+        >
+        </lightning-datatable> -->
+        <lightning-layout>
+            <lightning-layout-item size="12">
+                <div class="table-container" tabindex="0">
+                    <table
+                        class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                        <!-- #################### Table Header Start #################### -->
+                        <thead>
+                            <tr class="slds-line-height_reset slds-gutters" style="height:45px">
+                                <th class="slds-col" scope="col" rowspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" title="SL. No.">SL. No.
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="4">
+                                    <div class="slds-truncate slds-cell-wrap" title="CONVEYOR">CONVEYOR
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="4">
+                                    <div class="slds-truncate slds-cell-wrap" title="MATERIAL WEIGHT">MATERIAL WEIGHT(kg/m)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="3">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 200px;" title="CAPACITY AS PER FLOWSHEET">CAPACITY AS PER FLOWSHEET
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 300px;" title="SAMPLE-2, CAPACITY AS PER BELT CUT METHOD">SAMPLE-2, CAPACITY AS PER BELT CUT METHOD
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col" colspan="2">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 300px;" title="SAMPLE-1, CAPACITY AS PER BELT CUT METHOD">SAMPLE-1, CAPACITY AS PER BELT CUT METHOD
+                                    </div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 100px;" title="BC NUMBER">BC NUMBER
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 180px;" title="CONVEYOR IDENTIFICATION">CONVEYOR IDENTIFICATION
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 200px;" title="SAMPLE PRODUCT NAME">SAMPLE PRODUCT NAME
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="SPEED(m/sec)">SPEED(m/sec)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 60px;" title="Sample 1">Sample 1
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 60px;" title="Sample 2">Sample 2
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 60px;" title="Sample 3">Sample 3
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" style="width: 60px;" title="Sample 4">Sample 4
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="Gradation">Gradation
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(tph)">(tph)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(%)">(%)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(tph)">(tph)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(%)">(%)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(tph)">(tph)
+                                    </div>
+                                </th>
+                                <th class="slds-col" scope="col">
+                                    <div class="slds-truncate slds-cell-wrap" title="(%)">(%)
+                                    </div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <!-- #################### Table Header End #################### -->
+                        <!-- #################### Table Body Start #################### -->
+                        <tbody>
+                            <template for:each={checklistRecords} for:item="item" for:index="indx">
+                                <tr class="slds-hint-parent slds-wrap" key={item.Id}>
+                                    <td role="gridcell">
+                                        <div class="slds-truncate slds-cell-wrap">{item.slNo}</div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="bcNumber" data-recid={item.Id}
+                                                data-slno={item.slNo} name="BC NUMBER" label="BC NUMBER"
+                                                variant="label-hidden" value={item.BC_Number__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="conveyorIdentification" data-recid={item.Id}
+                                                data-slno={item.slNo} name="CONVEYOR IDENTIFICATION" label="CONVEYOR IDENTIFICATION"
+                                                variant="label-hidden" value={item.Conveyor_Identification__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="sampleProductName" data-recid={item.Id}
+                                                data-slno={item.slNo} name="SAMPLE PRODUCT NAME" label="SAMPLE PRODUCT NAME"
+                                                variant="label-hidden" value={item.Sample_Product_Name__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="speed" data-recid={item.Id}
+                                                data-slno={item.slNo} name="SPEED" label="SPEED"
+                                                variant="label-hidden" value={item.Speed__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample1" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 1" label="Sample 1"
+                                                variant="label-hidden" value={item.Material_Weight_Sample_1__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample2" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 2" label="Sample 2"
+                                                variant="label-hidden" value={item.Material_Weight_Sample_2__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample3" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 3" label="Sample 3"
+                                                variant="label-hidden" value={item.Material_Weight_Sample_3__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample4" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 4" label="Sample 4"
+                                                variant="label-hidden" value={item.Material_Weight_Sample_4__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="text" data-colname="gradation" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Gradation" label="Gradation"
+                                                variant="label-hidden" value={item.Capacity_Gradation__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="capacityTPH" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Capacity TPH" label="Capacity TPH"
+                                                variant="label-hidden" value={item.Capacity_TPH__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="capacityPercentage" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Capacity Percentage" label="Capacity Percentage"
+                                                variant="label-hidden" value={item.Capacity_Percentage__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample2tph" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 2 tph" label="Sample 2 tph"
+                                                variant="label-hidden" value={item.Sample_2_tph__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample2Percentage" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 2 Percentage" label="Sample 2 Percentage"
+                                                variant="label-hidden" value={item.Sample_2_Percentage__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample1tph" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 1 tph" label="Sample 1 tph"
+                                                variant="label-hidden" value={item.Sample_1_tph__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                    <td data-recid={item.Id} data-rowindx={indx}>
+                                        <div align="center">
+                                            <lightning-input type="number" step="0.01" data-colname="sample1Percentage" data-recid={item.Id}
+                                                data-slno={item.slNo} name="Sample 1 Percentage" label="Sample 1 Percentage"
+                                                variant="label-hidden" value={item.Sample_1_Percentage__c}
+                                                onchange={handleInputChange}>
+                                            </lightning-input>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+                <div if:true={displayFooter} class="c_footer">
+                    <div class="slds-modal__footer">
+                        <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                            onclick={handleCancel}>Cancel
+                        </button>
+                        <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                            onclick={handleSave}>Save
+                        </button>
+                    </div>
+                </div>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Back Office Coordinator --></label>
+    <name>Back_Office_Coordinator__c</name>
+    <relationshipLabel><!-- Service Territory User Mappings (Back Office Coordinator) --></relationshipLabel>
+</CustomFieldTranslation>

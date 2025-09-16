@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cader__c</fullName>
+    <label>Cader</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Assistant General Manager</fullName>
+                <default>false</default>
+                <label>Assistant General Manager</label>
+            </value>
+            <value>
+                <fullName>Assistant Manager</fullName>
+                <default>false</default>
+                <label>Assistant Manager</label>
+            </value>
+            <value>
+                <fullName>Coordinator</fullName>
+                <default>false</default>
+                <label>Coordinator</label>
+            </value>
+            <value>
+                <fullName>Deputy General Manager</fullName>
+                <default>false</default>
+                <label>Deputy General Manager</label>
+            </value>
+            <value>
+                <fullName>Deputy Manager</fullName>
+                <default>false</default>
+                <label>Deputy Manager</label>
+            </value>
+            <value>
+                <fullName>Engineer</fullName>
+                <default>false</default>
+                <label>Engineer</label>
+            </value>
+            <value>
+                <fullName>Executive</fullName>
+                <default>false</default>
+                <label>Executive</label>
+            </value>
+            <value>
+                <fullName>General Manager</fullName>
+                <default>false</default>
+                <label>General Manager</label>
+            </value>
+            <value>
+                <fullName>Joint Managing Director</fullName>
+                <default>false</default>
+                <label>Joint Managing Director</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>Managing Director</fullName>
+                <default>false</default>
+                <label>Managing Director</label>
+            </value>
+            <value>
+                <fullName>Officer</fullName>
+                <default>false</default>
+                <label>Officer</label>
+            </value>
+            <value>
+                <fullName>President</fullName>
+                <default>false</default>
+                <label>President</label>
+            </value>
+            <value>
+                <fullName>Regional Manager</fullName>
+                <default>false</default>
+                <label>Regional Manager</label>
+            </value>
+            <value>
+                <fullName>Senior Engineer</fullName>
+                <default>false</default>
+                <label>Senior Engineer</label>
+            </value>
+            <value>
+                <fullName>Senior Executive</fullName>
+                <default>false</default>
+                <label>Senior Executive</label>
+            </value>
+            <value>
+                <fullName>Senior General Manager</fullName>
+                <default>false</default>
+                <label>Senior General Manager</label>
+            </value>
+            <value>
+                <fullName>Senior Manager</fullName>
+                <default>false</default>
+                <label>Senior Manager</label>
+            </value>
+            <value>
+                <fullName>Senior Officer</fullName>
+                <default>false</default>
+                <label>Senior Officer</label>
+            </value>
+            <value>
+                <fullName>Senior Vice President</fullName>
+                <default>false</default>
+                <label>Senior Vice President</label>
+            </value>
+            <value>
+                <fullName>Trainee</fullName>
+                <default>false</default>
+                <label>Trainee</label>
+            </value>
+            <value>
+                <fullName>Vice President</fullName>
+                <default>false</default>
+                <label>Vice President</label>
+            </value>
+            <value>
+                <fullName>President Business Development</fullName>
+                <default>false</default>
+                <label>President Business Development</label>
+            </value>
+            <value>
+                <fullName>Chief Human Resource Officer</fullName>
+                <default>false</default>
+                <label>Chief Human Resource Officer</label>
+            </value>
+            <value>
+                <fullName>Junior Engineer</fullName>
+                <default>false</default>
+                <label>Junior Engineer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

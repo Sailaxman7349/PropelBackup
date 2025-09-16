@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MTTR_Hour__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    ISPICKVAL(Status, &apos;Closed&apos;),
+    IF(
+        ISBLANK(Short_Closed_Date__c),
+        (ClosedDate - Complaint_Date_Time__c) * 24, 
+        ((Short_Closed_Date__c - Complaint_Date_Time__c) + (ClosedDate -  Complaint_Reopened_Date__c )) * 24
+    ),
+    IF(
+        OR(ISPICKVAL(Status, &apos;New&apos;), ISPICKVAL(Status, &apos;Open&apos;)),
+        IF(
+            ISBLANK(Short_Closed_Date__c),
+            (NOW() - Complaint_Date_Time__c) * 24, 
+            (NOW() - Complaint_Date_Time__c) * 24
+        ),
+        IF(
+            ISPICKVAL(Status, &apos;Reopen&apos;),
+            IF(
+                NOT(ISBLANK(Short_Closed_Date__c)),
+                ((Short_Closed_Date__c - Complaint_Date_Time__c) + (NOW() - Complaint_Reopened_Date__c)) * 24,
+                (NOW() - Complaint_Date_Time__c) * 24
+            ),
+            IF(
+                ISPICKVAL(Status, &apos;Short Closed&apos;),
+                (Short_Closed_Date__c - Complaint_Date_Time__c) * 24,
+                NULL
+            )
+        )
+    )
+)</formula>
+    <label>MTTR Hour Service</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

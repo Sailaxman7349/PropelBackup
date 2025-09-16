@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <assignments>
+        <name>Assign_event_field_values</name>
+        <label>Assign event field values</label>
+        <locationX>176</locationX>
+        <locationY>863</locationY>
+        <assignmentItems>
+            <assignToReference>eventVarialble.StartDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.From_Date__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.EndDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.To_Date__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Subject</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>eventSubject</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Type</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Activity_Type__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.IsReminderSet</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.ReminderDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>eventReminderDateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Id</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_related_event.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Description</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Description</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_event</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_service_event_field_values</name>
+        <label>Assign service event field values</label>
+        <locationX>440</locationX>
+        <locationY>863</locationY>
+        <assignmentItems>
+            <assignToReference>eventVarialble.StartDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.From_Date__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.EndDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.To_Date__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Subject</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>serviceEventSubject</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Type</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Call_Type__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.IsReminderSet</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.ReminderDateTime</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>eventReminderDateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Id</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_related_event.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>eventVarialble.Description</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>serviceDescription</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_service_event</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Created_or_Updated</name>
+        <label>Check Created or Updated</label>
+        <locationX>176</locationX>
+        <locationY>539</locationY>
+        <defaultConnector>
+            <targetReference>Get_related_event</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Created</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>IsNew</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <label>Created</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_event_have_records_or_not</name>
+        <label>Check event have records or not</label>
+        <locationX>440</locationX>
+        <locationY>755</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Event_is_available</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_related_event</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Sales</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_event_field_values</targetReference>
+            </connector>
+            <label>Event is available</label>
+        </rules>
+        <rules>
+            <name>Service_Event_is_available</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_related_event</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Service</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_service_event_field_values</targetReference>
+            </connector>
+            <label>Service Event is available</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>eventDescription</name>
+        <dataType>String</dataType>
+        <expression>&apos;Company Name : &apos; + {!$Record.Company_Name_Formula__c} + 
+&apos;Contact Name : &apos; + {!$Record.Contact_Name_Formula__c} + 
+&apos;Contact Number : &apos; + {!$Record.Contact_Number__c} + 
+&apos;Contact Email : &apos; + {!$Record.Contact_Email__c} + 
+&apos;Opportunity : &apos; + {!$Record.Opportunity_Name__c} + 
+&apos;Lead : &apos; + {!$Record.Lead_Name__c} + 
+&apos;Main Category : &apos; + TEXT({!$Record.Main_Category__c}) + 
+&apos;Activity Category : &apos; + TEXT({!$Record.Activity_Category__c}) + 
+&apos;Activity Purpose : &apos; + TEXT({!$Record.Activity_Purpose__c}) + 
+&apos;Activity Type : &apos; + TEXT({!$Record.Activity_Type__c})</expression>
+    </formulas>
+    <formulas>
+        <name>eventReminderDateTime</name>
+        <dataType>DateTime</dataType>
+        <expression>{!$Record.From_Date__c} - 1</expression>
+    </formulas>
+    <formulas>
+        <name>eventSubject</name>
+        <dataType>String</dataType>
+        <expression>TEXT({!$Record.Activity_Category__c}) + &apos; ( &apos; + TEXT({!$Record.Activity_Type__c}) + &apos; ) &apos;</expression>
+    </formulas>
+    <formulas>
+        <name>IsNew</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>serviceEventDescription</name>
+        <dataType>String</dataType>
+        <expression>&apos;Company Name : &apos; + {!$Record.Company_Name_Formula__c} + 
+&apos;Contact Name : &apos; + {!$Record.Contact_Name_Formula__c} + 
+&apos;Contact Number : &apos; + {!$Record.Contact_Number__c} + 
+&apos;Contact Email : &apos; + {!$Record.Contact_Email__c} +  
+&apos;Main Category : &apos; + {!$Record.Case__r.CaseNumber} + 
+&apos;Call Type : &apos; + TEXT({!$Record.Call_Type__c}) + 
+&apos;Call Name / Purpose of Visit : &apos; + TEXT({!$Record.Call_Name_Purpose_of_Visit__c}) + 
+&apos;Call Code : &apos; + {!$Record.Call_Code__c}</expression>
+    </formulas>
+    <formulas>
+        <name>serviceEventSubject</name>
+        <dataType>String</dataType>
+        <expression>TEXT({!$Record.Call_Type__c}) + &apos; ( &apos; + TEXT({!$Record.Call_Name_Purpose_of_Visit__c}) + &apos; ) &apos;</expression>
+    </formulas>
+    <interviewLabel>DAR - C/U - Update Expense Fields {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>DAR - C/U - Update Expense Fields</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_DAR_records</name>
+        <label>Get DAR records</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Update_Expense_record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Expense__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Expense__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AM_Travel__c</object>
+        <sortField>District_Class__c</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_related_event</name>
+        <label>Get related event</label>
+        <locationX>440</locationX>
+        <locationY>647</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_event_have_records_or_not</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>WhatId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Event</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_event</name>
+        <label>Update event</label>
+        <locationX>176</locationX>
+        <locationY>971</locationY>
+        <inputReference>eventVarialble</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Expense_record</name>
+        <label>Update Expense record</label>
+        <locationX>176</locationX>
+        <locationY>431</locationY>
+        <connector>
+            <targetReference>Check_Created_or_Updated</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Expense__c</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AM_District_Class__c</field>
+            <value>
+                <elementReference>Get_DAR_records.District_Class__c</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AM_Expense__c</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_service_event</name>
+        <label>Update service event</label>
+        <locationX>440</locationX>
+        <locationY>971</locationY>
+        <inputReference>eventVarialble</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_DAR_records</targetReference>
+        </connector>
+        <object>AM_Travel__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>Description</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Company Name : {!$Record.Company_Name_Formula__c}
+Contact Name : {!$Record.Contact_Name_Formula__c}
+Contact Number : {!$Record.Contact_Number__c}
+Contact Email : {!$Record.Contact_Email__c}
+Opportunity : {!$Record.Opportunity_Name__c}
+Lead : {!$Record.Lead_Name__c}
+Main Category : {!$Record.Main_Category__c}
+Activity Category : {!$Record.Activity_Category__c}
+Activity Purpose :  {!$Record.Activity_Purpose__c}
+Activity Type : {!$Record.Activity_Type__c}</text>
+    </textTemplates>
+    <textTemplates>
+        <name>serviceDescription</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Company Name : {!$Record.Company_Name_Formula__c}
+Contact Name : {!$Record.Contact_Name_Formula__c}
+Contact Number : {!$Record.Contact_Number__c}
+Contact Email : {!$Record.Contact_Email__c}
+Case Number : {!$Record.Case__r.CaseNumber}
+Call Type : {!$Record.Call_Type__c}
+Call Name/Purpose of Visit : {!$Record.Call_Name_Purpose_of_Visit__c}
+Call Code : {!$Record.Call_Code__c}</text>
+    </textTemplates>
+    <variables>
+        <name>eventVarialble</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Event</objectType>
+    </variables>
+</Flow>

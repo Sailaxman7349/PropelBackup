@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Update Your Current Location">
+        <div class="slds-p-around_small">
+            <lightning-map map-markers={markerVar} zoom-level="10" style="height:350px;"></lightning-map>
+            
+            <div class="button-container">
+                <lightning-button class="center-button" label="Update Your Location" onclick={handleUpdateLocation}></lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

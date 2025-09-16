@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Service Type --></label>
+    <name>Service_Type__c</name>
+    <picklistValues>
+        <masterLabel>AMC</masterLabel>
+        <translation><!-- AMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OMC</masterLabel>
+        <translation><!-- OMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERVICE</masterLabel>
+        <translation><!-- SERVICE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

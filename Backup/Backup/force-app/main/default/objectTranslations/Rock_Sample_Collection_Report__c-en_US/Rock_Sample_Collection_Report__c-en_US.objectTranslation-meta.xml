@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Rock Sample Collection Report</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Rock Sample Collection Reports</value>
+    </caseValues>
+    <layouts>
+        <layout>Rock Sample Collection Report Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

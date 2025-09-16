@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Short_Closed_Refurbishment_Flow</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( 
+ ISPICKVAL(Activity_Description__c,&apos;Refurbishment Flow&apos;),
+ ISPICKVAL(Case_Stage__c, &apos;Short Closed&apos;),
+OR(
+        ISBLANK(Stand_by_Machine_dispatch_date__c),
+        ISBLANK(Stand_by_Machine_site_reached_date__c),
+        ISPICKVAL(Stand_by_Machine_Status__c, &quot;&quot;),
+        ISBLANK(Stand_by_Machine_HO_returned_date__c),
+        ISBLANK(Refurbishment_Machine_dispatched_date__c),
+        ISBLANK(Refurbishment_Machine_HO_reached_date__c),
+        ISBLANK(Refurbishment_Machine_site_reached_date__c),
+        ISPICKVAL(Refurbishment_Machine_status__c, &quot;&quot;)
+    )
+)</errorConditionFormula>
+    <errorMessage>Please ensure all Stand by Machine and Refurbishment Machine fields are filled out before marking the activity as Short Closed.</errorMessage>
+</ValidationRule>

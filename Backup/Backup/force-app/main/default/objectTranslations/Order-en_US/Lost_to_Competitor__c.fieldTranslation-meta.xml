@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Lost to Competitor --></label>
+    <name>Lost_to_Competitor__c</name>
+    <picklistValues>
+        <masterLabel>Hailstone</masterLabel>
+        <translation><!-- Hailstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metso</masterLabel>
+        <translation><!-- Metso --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nesans</masterLabel>
+        <translation><!-- Nesans --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proman</masterLabel>
+        <translation><!-- Proman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Puzzolana</masterLabel>
+        <translation><!-- Puzzolana --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rockcut</masterLabel>
+        <translation><!-- Rockcut --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Roljack</masterLabel>
+        <translation><!-- Roljack --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sandvik</masterLabel>
+        <translation><!-- Sandvik --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terex</masterLabel>
+        <translation><!-- Terex --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

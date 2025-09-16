@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Approval_Status_Update_to_Approved</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved by Manager Finance</literalValue>
+        <name>Approval Status Update to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approval_Status_Update_to_Rejected</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Rejected</literalValue>
+        <name>Approval Status Update to Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approval_Status_Update_to_Submitted</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Submitted</literalValue>
+        <name>Approval Status Update to Submitted</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approved_by_Finance</fullName>
+        <field>Approved_From_Account__c</field>
+        <formula>TODAY()</formula>
+        <name>Approved by Finance</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approved_by_HR</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>HR Approval</literalValue>
+        <name>Approved by HR</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Assigned_to_Expenses_Verification_Gate_1</fullName>
+        <field>OwnerId</field>
+        <lookupValue>Expenses_Verification_Gate_1</lookupValue>
+        <lookupValueType>Queue</lookupValueType>
+        <name>Assigned to Expenses Verification-Gate-1</name>
+        <notifyAssignee>true</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Assigned_to_Expenses_Verification_Gate_2</fullName>
+        <field>OwnerId</field>
+        <lookupValue>Expenses_Verification_Gate_2</lookupValue>
+        <lookupValueType>Queue</lookupValueType>
+        <name>Assigned to Expenses Verification-Gate-2</name>
+        <notifyAssignee>true</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Assigned_to_Expenses_Verification_Gate_3</fullName>
+        <field>OwnerId</field>
+        <lookupValue>Expenses_Verification_Gate_3</lookupValue>
+        <lookupValueType>Queue</lookupValueType>
+        <name>Assigned to Expenses Verification-Gate-3</name>
+        <notifyAssignee>true</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Back_Office_Rejected</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Rejected by Backoffice</literalValue>
+        <name>Back Office Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Date_Updation</fullName>
+        <field>Approved_From_RM__c</field>
+        <formula>TODAY()</formula>
+        <name>Date Updation</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Date_Updation_HO</fullName>
+        <field>Approved_from_HO_Coordinators__c</field>
+        <formula>TODAY()</formula>
+        <name>Date Updation HO</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Date_Updation_HOD</fullName>
+        <field>Approved_From_HOD__c</field>
+        <formula>TODAY()</formula>
+        <name>Date Updation HOD</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Date_Updation_HR</fullName>
+        <field>Approved_from_HR__c</field>
+        <formula>TODAY()</formula>
+        <name>Date Updation HR</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Expenses_Verification_Gate1_to_Unchecked</fullName>
+        <field>Expenses_Verification_Gate_1__c</field>
+        <literalValue>0</literalValue>
+        <name>Expenses Verification-Gate1 to Unchecked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Expenses_Verification_Gate2_to_Unchecked</fullName>
+        <field>Expenses_Verification_Gate_2__c</field>
+        <literalValue>0</literalValue>
+        <name>Expenses Verification-Gate2 to Unchecked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Expenses_Verification_Gate_1_to_Checked</fullName>
+        <field>Expenses_Verification_Gate_1__c</field>
+        <literalValue>1</literalValue>
+        <name>Expenses Verification-Gate-1 to Checked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Expenses_Verification_Gate_2_to_Checked</fullName>
+        <field>Expenses_Verification_Gate_2__c</field>
+        <literalValue>1</literalValue>
+        <name>Expenses Verification-Gate-2 to Checked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Expenses_Verification_Gate_3_to_Checked</fullName>
+        <field>Expenses_Verification_Gate_3__c</field>
+        <literalValue>1</literalValue>
+        <name>Expenses Verification-Gate-3 to Checked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Finance_Approved</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Finance Approval</literalValue>
+        <name>Finance Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>HOD_Rejected</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Rejected by HOD</literalValue>
+        <name>HOD Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>HR_Rejected</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Rejected by HR</literalValue>
+        <name>HR Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Last_Submitted_date</fullName>
+        <field>Initial_Submitted_Date__c</field>
+        <formula>TODAY()</formula>
+        <name>Last Submitted date</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Last_Submitted_to_RM_date</fullName>
+        <field>Last_Submitted_to_RM_Date__c</field>
+        <formula>TODAY()</formula>
+        <name>Last Submitted to RM date</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Manager_Approval_Update_to_Checked</fullName>
+        <field>Manager_Approved__c</field>
+        <literalValue>1</literalValue>
+        <name>Manager Approval Update to Checked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Manager_Approval_Update_to_Unchecked</fullName>
+        <field>Manager_Approved__c</field>
+        <literalValue>0</literalValue>
+        <name>Manager Approval Update to Unchecked</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Recall</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Open</literalValue>
+        <name>Recall</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Rejected_by_FINANCE</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Rejected by Finance</literalValue>
+        <name>Rejected by FINANCE</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Service_Approval_Status_Updated</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Submitted</literalValue>
+        <name>Service Approval Status Updated</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Service_Approval_Status_as_Approved</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Finance Approval</literalValue>
+        <name>Service Approval Status as Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Service_Approval_Status_as_Rejected</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Rejected by Manager</literalValue>
+        <name>Service Approval Status as Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved_by_Manager</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved by Manager</literalValue>
+        <name>Status Update to Approved by Manager</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved_by_Manager_Fin</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved by Manager Finance</literalValue>
+        <name>Status Update to Approved by Manager Fin</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved_by_Manager_HRD</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved by Manager HRD</literalValue>
+        <name>Status Update to Approved by Manager HRD</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved_by_OSO</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved by Officer Sales Operation</literalValue>
+        <name>Status Update to Approved by OSO</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Submitted_to_Finance</fullName>
+        <field>Submitted_to_Account__c</field>
+        <formula>TODAY()</formula>
+        <name>Submitted to Finance</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Submitted_to_HO</fullName>
+        <field>Submitted_to_HO_Coordinators__c</field>
+        <formula>TODAY()</formula>
+        <name>Submitted to HO</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Submitted_to_HOD</fullName>
+        <field>Submitted_to_HOD__c</field>
+        <formula>TODAY()</formula>
+        <name>Submitted to HOD</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Submitted_to_HR</fullName>
+        <field>Submitted_to_HR__c</field>
+        <formula>TODAY()</formula>
+        <name>Submitted to HR</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Service_Claim_Submitted_Date</fullName>
+        <field>AM_Claim_Submitted_Date__c</field>
+        <formula>TODAY()</formula>
+        <name>Update Service Claim Submitted Date</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_Approved_By_Backoffice</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Back Office Approval</literalValue>
+        <name>Update Status Approved By Backoffice</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_to_Approved_By_Manager</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>Manager Approval</literalValue>
+        <name>Update Status to Approved By Manager</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Status_to_HOD_Approval</fullName>
+        <field>Service_Approval_Status__c</field>
+        <literalValue>HOD Approval</literalValue>
+        <name>Update Status to HOD Approval</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Submitted_date</fullName>
+        <field>AM_Claim_Submitted_Date__c</field>
+        <formula>TODAY()</formula>
+        <name>Update Submitted date</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

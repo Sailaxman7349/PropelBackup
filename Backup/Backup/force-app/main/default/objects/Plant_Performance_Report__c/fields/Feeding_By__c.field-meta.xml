@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Feeding_By__c</fullName>
+    <label>Feeding By</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tunnel Feeder</fullName>
+                <default>false</default>
+                <label>Tunnel Feeder</label>
+            </value>
+            <value>
+                <fullName>Surge Bin Feeder</fullName>
+                <default>false</default>
+                <label>Surge Bin Feeder</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

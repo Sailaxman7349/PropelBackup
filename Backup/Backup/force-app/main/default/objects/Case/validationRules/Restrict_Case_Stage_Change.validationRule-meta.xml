@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Case_Stage_Change</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISCHANGED(Case_Stage__c),
+    OR(
+        ISPICKVAL(Case_Stage__c, &quot;Closed&quot;),
+        ISPICKVAL(Case_Stage__c, &quot;Re Open&quot;),
+        ISPICKVAL(Case_Stage__c, &quot;Short Closed&quot;)
+    ),
+    $User.Id &lt;&gt; OwnerId,
+    NOT(
+        OR(
+            $Profile.Name = &quot;System Administrator&quot;,
+            $Profile.Name = &quot;WhatsApp Profile&quot;,
+            $Profile.Name = &quot;BackOffice Coordinator&quot;
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Only the owner of this case can change the Case Stage to &apos;Closed&apos; or &apos;Re Open&apos;. Please contact the case owner for assistance.</errorMessage>
+</ValidationRule>

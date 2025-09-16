@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Incoterms --></label>
+    <name>SAP_Order_Callout_Incoterms__c</name>
+    <picklistValues>
+        <masterLabel>Carriage and insurance paid to</masterLabel>
+        <translation><!-- Carriage and insurance paid to --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carriage paid to</masterLabel>
+        <translation><!-- Carriage paid to --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Costs and freight</masterLabel>
+        <translation><!-- Costs and freight --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Costs, insurance &amp; freight</masterLabel>
+        <translation><!-- Costs, insurance &amp; freight --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivered Duty Paid</masterLabel>
+        <translation><!-- Delivered Duty Paid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivered Duty Unpaid</masterLabel>
+        <translation><!-- Delivered Duty Unpaid --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivered at frontier</masterLabel>
+        <translation><!-- Delivered at frontier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivered ex quay (duty paid)</masterLabel>
+        <translation><!-- Delivered ex quay (duty paid) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivered ex ship</masterLabel>
+        <translation><!-- Delivered ex ship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivery to OPEL</masterLabel>
+        <translation><!-- Delivery to OPEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delivery to PROPEL</masterLabel>
+        <translation><!-- Delivery to PROPEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ex Works</masterLabel>
+        <translation><!-- Ex Works --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Free Alongside Ship</masterLabel>
+        <translation><!-- Free Alongside Ship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Free Carrier</masterLabel>
+        <translation><!-- Free Carrier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Free house</masterLabel>
+        <translation><!-- Free house --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Free on board</masterLabel>
+        <translation><!-- Free on board --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Free</masterLabel>
+        <translation><!-- Not Free --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

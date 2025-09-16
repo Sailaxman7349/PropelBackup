@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Sharing_Opp_record</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Sharing Opp record</label>
+        <sharedTo>
+            <group>Advance_Payment_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>For_advance_updation__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingOwnerRules>
+        <fullName>Opportunity_Share_With_PI_Team</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Opportunity Share With PI Team</label>
+        <sharedTo>
+            <group>PI_Approval_Team</group>
+        </sharedTo>
+        <sharedFrom>
+            <allInternalUsers></allInternalUsers>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

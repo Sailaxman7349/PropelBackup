@@ -1,0 +1,65 @@
+<!-- <template>
+    <lightning-card title="Expense Summary Totals 💰">
+        <div class="summary-table-container slds-p-around_medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-scrollable_x">
+                <thead>
+                    <tr>
+                        <template for:each={totalList} for:item="item">
+                            <th key={item.key}>
+                                <div class="slds-truncate bold-header" title={item.label}>{item.label}</div>
+                            </th>
+                        </template>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <template for:each={totalList} for:item="item">
+                            <td key={item.key}>
+                                <div class="slds-truncate amount-value">{item.value}</div>
+                            </td>
+                        </template>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template> -->
+
+<template>
+    <lightning-card>
+        <div class="outer-summary-container">
+        <div class="slds-p-around_medium">
+            <!-- Summary Block (Center Aligned) -->
+            <div class="summary-header-container">
+                <div class="summary-block">
+                    <div class="summary-heading">
+                        <template if:true={startDate}>
+                            💡 <strong>Total Expenses Summary for {startDate} to {endDate}.</strong>
+                        </template>
+                    </div>
+                    <div class="summary-top-totals">
+                        <template for:each={topList} for:item="item">
+                            <div key={item.key} class="highlight-box total-highlight summary-top-box">
+                                <div class="label">{item.label}</div>
+                                <div class="value">₹ {item.value}</div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Highlight Grid -->
+            <div class="highlight-container">
+                <div class="highlight-grid">
+                    <template for:each={highlightList} for:item="item">
+                        <div key={item.key} class="highlight-box">
+                            <div class="label">{item.label}</div>
+                            <div class="value">₹ {item.value}</div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </div>
+        </div>
+    </lightning-card>
+</template>

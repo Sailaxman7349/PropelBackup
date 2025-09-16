@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RM_Reassigned_Reason__c</fullName>
+    <label>Reassigned To RM Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Closure Case</fullName>
+                <default>false</default>
+                <label>Closure Case/ShortClose</label>
+            </value>
+            <value>
+                <fullName>Need Support</fullName>
+                <default>false</default>
+                <label>Need Support</label>
+            </value>
+            <value>
+                <fullName>Need Direct Visit Approval</fullName>
+                <default>false</default>
+                <label>Need Direct Visit Approval</label>
+            </value>
+            <value>
+                <fullName>Reviewed by Project BO Coordinator</fullName>
+                <default>false</default>
+                <label>Reviewed by Project BO Coordinator</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

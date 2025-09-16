@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RequireSyncedQuoteIdBeforeClosedWon</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+   AND(
+      ISCHANGED(StageName),
+      ISBLANK(SyncedQuoteId),
+      Grand_Total__c = 0 ,
+      OR(
+        ISBLANK(Amount) , 
+        Amount = 0 
+        ),
+      OR( 
+         ISPICKVAL(StageName, &quot;Closed Won&quot;),
+         ISPICKVAL(StageName, &quot;Negotiation&quot;),
+         ISPICKVAL(StageName, &quot;Advance Collection&quot;),
+         ISPICKVAL(StageName, &quot;Closed Lost&quot;) ,
+         ISPICKVAL(StageName, &quot;Closed Future&quot;), 
+         ISPICKVAL(StageName, &quot;Closed Suspended&quot;),
+         ISPICKVAL(StageName, &quot;Closed Hold&quot;),
+         ISPICKVAL(StageName, &quot;Closed Obsolete&quot;), 
+         ISPICKVAL(StageName, &quot;Closed Dropped&quot;), 
+         ISPICKVAL(StageName, &quot;Opportunity Lost Request Approval&quot;)
+        )
+     ),
+   AND(
+     ISCHANGED(StageName),
+     Grand_Total__c = 0 , 
+     OR(
+        ISBLANK(Amount) , 
+        Amount = 0 
+        ),
+     OR( 
+        ISPICKVAL(StageName, &quot;Closed Won&quot;), 
+        ISPICKVAL(StageName, &quot;Negotiation&quot;),
+        ISPICKVAL(StageName, &quot;Closed Lost&quot;) , 
+        ISPICKVAL(StageName, &quot;Closed Future&quot;),
+        ISPICKVAL(StageName, &quot;Closed Suspended&quot;), 
+        ISPICKVAL(StageName, &quot;Closed Hold&quot;),
+        ISPICKVAL(StageName, &quot;Closed Obsolete&quot;), 
+        ISPICKVAL(StageName, &quot;Advance Collection&quot;), 
+        ISPICKVAL(StageName, &quot;Closed Dropped&quot;), 
+        ISPICKVAL(StageName, &quot;Opportunity Lost Request Approval&quot;)
+       )
+    )
+ )</errorConditionFormula>
+    <errorMessage>Grand total must be greater than zero or No quote is synched with this opportunity</errorMessage>
+</ValidationRule>

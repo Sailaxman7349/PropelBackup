@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Tax Type --></label>
+    <name>Tax_Type__c</name>
+    <picklistValues>
+        <masterLabel>B2B - Registered</masterLabel>
+        <translation><!-- B2B - Registered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>B2C - UN Registered</masterLabel>
+        <translation><!-- B2C - UN Registered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>B2G – Government Supply</masterLabel>
+        <translation><!-- B2G – Government Supply --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deemed Export (Sales)</masterLabel>
+        <translation><!-- Deemed Export (Sales) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Export Customer (Sales)</masterLabel>
+        <translation><!-- Export Customer (Sales) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No person responsible for sales/purch.tax</masterLabel>
+        <translation><!-- No person responsible for sales/purch.tax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registered (E –Commerce)</masterLabel>
+        <translation><!-- Registered (E –Commerce) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SEZ (Customer Sales)</masterLabel>
+        <translation><!-- SEZ (Customer Sales) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales/purch.tax consumer</masterLabel>
+        <translation><!-- Sales/purch.tax consumer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec. person responsible for sales/purch.tax</masterLabel>
+        <translation><!-- Spec. person responsible for sales/purch.tax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subject to exemption from sales/purch.tax</masterLabel>
+        <translation><!-- Subject to exemption from sales/purch.tax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taxpayer (monotributario)</masterLabel>
+        <translation><!-- Taxpayer (monotributario) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UN Registered (E –Commerce)</masterLabel>
+        <translation><!-- UN Registered (E –Commerce) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unclassified taxpayer</masterLabel>
+        <translation><!-- Unclassified taxpayer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unspec. person responsible for sales/purch.tax</masterLabel>
+        <translation><!-- Unspec. person responsible for sales/purch.tax --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

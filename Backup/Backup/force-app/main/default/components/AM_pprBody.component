@@ -1,0 +1,1070 @@
+<apex:component >
+    <apex:attribute name="ppr" type="Plant_Performance_Report__c" description="PPR Record" required="true"/>
+    <apex:attribute name="checklistRecords" type="Plant_Performance_Report_LineItem__c[]" description="PPR LineItem Records" required="true"/>
+    <apex:attribute name="imageURL" type="String" description="URL of the signature image" required="false"/>
+    <apex:variable var="rowNum" value="{!0}"/>
+    <apex:attribute name="caseCreatedDate" type="DateTime" description="Case CreatedDate" required="true"/>
+    <html>
+        <head>
+            <style type="text/css" media="print">
+                @page {
+                    size: A4;
+                    @top-center {
+                        content: element(header);
+                    }
+                    @bottom-center {
+                        content: element(footer);
+                    }
+                    @bottom-right {
+                        font-family: Arial Unicode MS;
+                        font-size: 6pt;
+                        content: " ";
+                    }
+                }
+                div.header {
+                    padding: 2px;
+                    position: running(header);
+                }
+                div.body {
+                    padding: 4px;
+                }
+                div.footer {
+                    display: block;
+                    padding: 5px;
+                    position: running(footer);
+                }     
+                .pagenumber:before {
+                    content: counter(page);
+                }
+                .pagecount:before {
+                    content: counter(pages);
+                }
+                .table-container {
+                    font-weight: lighter;
+                    font-family: verdana;
+                    font-size: 9px;
+                    border: 1px solid black;
+                    width: 100%;        
+                }
+                .page-break {
+                    page-break-before: always;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="footer">
+                <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+            </div>
+            <table class="table-container" style="margin-top:0px; page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Complaint/Activity Id</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Self Ref No.</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Complaint</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Reporting</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Completion</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Case__r.Complaint_Activity_Id__c}" /> , &nbsp; <apex:outputText value="{!ppr.Case__r.CaseNumber}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Name}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!caseCreatedDate}" />
+                            </apex:outputText>
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!ppr.Case__r.Engineer_Reached_Date__c}" />
+                            </apex:outputText>
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!ppr.Date_Time_of_Completion__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: top;">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            CUSTOMER NAME &amp; Site Location 
+                        </div>
+                        <div style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding-right: 5px;">
+                            <apex:outputText value="{!ppr.Case__r.Account.Name}" /><br/>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Name))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Name}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Service_Region__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Service_Region__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_Address1__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_Address1__c}" />, &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_Address_2__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_Address_2__c}" />, &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_Address_3__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_Address_3__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_City__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_City__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_State__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_State__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_Country__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_Country__c}" /> &nbsp; - &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(ppr.Case__r.Plant__r.Plant_Pincode__c))}">
+                                <apex:outputText value="{!ppr.Case__r.Plant__r.Plant_Pincode__c}" /><br/>
+                            </apex:outputPanel>
+                        </div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Contact Person Name 
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!ppr.Case__r.Contact.Name}" />
+                            </span>
+                        </div>
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Mobile No.  
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!ppr.Case__r.ContactPhone}" />
+                            </span>
+                        </p>
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                E Mail ID  
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!ppr.Case__r.ContactEmail}" />
+                            </span>
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Plant Total Running Hours</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Plant Total Production Till Date (Tons)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Commissioning Date / Month</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Plant_Total_Running_Hours__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Plant_Total_Production_Till_Date_Tons__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                <apex:param value="{!ppr.Commissioning_Date_Month__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>PLANT (TPH)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>STAGE</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>MODEL</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>FEEDING BY</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>SCOPE</div>
+                        </th> 
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Case__r.Plant__r.TPH_Plant_Capacity__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Case__r.Plant__r.Stage__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Model__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Feeding_By__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!ppr.Case__r.Scope_of_the_Plant__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table>
+                <tr>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div style="width: 150px;">Rock Specific Gravity / BULK DENSITY ( t / cu. m)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Rock_Specific_Gravity_Bulk_Density__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Application</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Application__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold" rowspan="2">
+                                    <div>Feed Gradation  % =&gt; (Jaw Input)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>As Per Flowsheet</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <div>&lt;850=100%, &lt;609.6=90%, &lt;304.8=85%, &lt;203.3=78%, &lt;152.4=71%, &lt;101.6=66%, &lt;50.8=60%, &lt;40=51%, &lt;18=40%, &lt;9.53=31%, &lt;5=20%, &lt;2=9%, 0=0%</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Actuals</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Feed_Gradation_Actual__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" rowspan="2">
+                            <div>SL. No.</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" colspan="4">
+                            <div>CONVEYOR</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" colspan="4">
+                            <div>MATERIAL WEIGHT(kg/m)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" colspan="3">
+                            <div>CAPACITY AS PER FLOWSHEET</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" colspan="2">
+                            <div>SAMPLE-2, CAPACITY AS PER BELT CUT METHOD</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold" colspan="2">
+                            <div>SAMPLE-1, CAPACITY AS PER BELT CUT METHOD</div>
+                        </th>
+                    </tr>
+                    <tr>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>BC NUMBER</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>CONVEYOR IDENTIFICATION</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>SAMPLE PRODUCT NAME</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>SPEED(m/sec)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Sample 1</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Sample 2</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Sample 3</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Sample 4</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Gradation</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(tph)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(%)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(tph)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(%)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(tph)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>(%)</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <apex:repeat value="{!checklistRecords}" var="record">
+                        <tr>
+                            <td><apex:variable var="rowNum" value="{!rowNum + 1}"/>{!rowNum}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.BC_Number__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Conveyor_Identification__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Sample_Product_Name__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Speed__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Material_Weight_Sample_1__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Material_Weight_Sample_2__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Material_Weight_Sample_3__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Material_Weight_Sample_4__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Capacity_Gradation__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Capacity_TPH__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Capacity_Percentage__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Sample_2_tph__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Sample_2_Percentage__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Sample_2_tph__c}</td>
+                            <td style="text-align: left; vertical-align: middle;">{!record.Sample_1_Percentage__c}</td>
+                        </tr>
+                    </apex:repeat>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: top; font-weight:bold">
+                        <div>PRODUCT OUTPUT (TPH)</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Product_Output_1__c}" />
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Product_Output_2__c}" />
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Product_Output_3__c}" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: left; vertical-align: top; font-weight:bold">
+                        <div>DESIGNED =&gt; (0-6mm) &amp; (5-20mm)</div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Designed_1__c}" />
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Designed_2__c}" />
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <apex:outputText value="{!ppr.Designed_3__c}" />
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table style="width:100%; page-break-inside: avoid;">
+                <tr>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold;" colspan="2">
+                                    <div>JAW CRUSHER</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.JawCrusher_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>OSS(mm)Fix Teeth to Mov Groove</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.JawCursher_OSS_Fix_Teeth_to_Mov_Groove__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Fix &amp; Mov Jaw Teeth Height (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.JawCrusher_Fix_Mov_Jaw_Teeth_Height__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>LOAD Current (Amps)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.JawCrusher_Load_Current_Amps__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>CONE CRUSHER </div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher1_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>CSS (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher1_CSS_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>A - Dimension (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher1_A_Dimension_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>LOAD Current (Amps)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher1_Load_Current_Amps__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>CONE CRUSHER</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher2_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>CSS (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrushr2_CSS_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>A - Dimension (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher2_A_Dimension_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>LOAD Current (Amps)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.ConeCrusher2_Load_Current_Amps__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>VSI</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.VSI_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Parallel Flow (Yes / No)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.VSI_Parallel_Flow_Yes_No__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Rotor Tip Speed (m/s)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.VSI_Rotor_Tip_Speed_m_s__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>LOAD Current (Amps)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.VSI_Load_Current_Amps__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table style="width:100%; page-break-inside: avoid;">
+                <tr>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>GRIZZLY FEEDER</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyFeeder_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>GRIZZLY Opening Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyFeeder_Opening_Size_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Scalp BC Running (Yes / No)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyFeeder_Scalp_BC_Running__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyFeeder_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyFeeder_2nd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>GRIZZLY SCREEN</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyScreen_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>GRIZZLY Opening Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyScreen_Opening_Size_mm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Scalp BC Running (Yes / No)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyScreen_Scalp_BC_Running__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyScreen_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.GrizzlyScreen_2nd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>SCREEN - 1 (SCALPING)</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen1_Model__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen1_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen1_2nd_Deck_Mesh_Size__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>3rd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen1_3rd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>4th Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen1_4th_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>SCREEN - 2 (SCALPING)</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen2_Model__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen2_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen2_2nd_Deck_Mesh_Size__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>3rd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen2_3rd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>4th Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen2_4th_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table style="width:100%; page-break-inside: avoid;">
+                <tr>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>SCREEN - 3 (QM 350)</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen3_Model__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen3_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen3_2nd_Deck_Mesh_Size__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>3rd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen3_3rd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>4th Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen3_4th_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>SCREEN - 4 (SQM 320)</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen4_Model__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen4_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen4_2nd_Deck_Mesh_Size__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>3rd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen4_3rd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>4th Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen4_4th_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>SCREEN - 5 (END PRODUCT)</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen5_Model__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>1st Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen5_1st_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>2nd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen5_2nd_Deck_Mesh_Size__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>3rd Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen5_3rd_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>4th Deck Mesh Size (mm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Screen5_4th_Deck_Mesh_Size__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>
+                        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                            <tr>
+                                <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                                    <div>WASHER</div>
+                                </th>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Model</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Washer_Model__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Bucket Speed (rpm)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Washer_Bucket_Speed_rpm__c}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>No. of Pump &amp; Type</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Washer_No_of_Pump_Type__c	}" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: left; vertical-align: top; font-weight:bold">
+                                    <div>Pump Flow (Lt / Sec)</div>
+                                </td>
+                                <td style="text-align: left; vertical-align: top;">
+                                    <apex:outputText value="{!ppr.Washer_Pump_Flow__c}" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tbody>
+                    <tr>
+                        <th style="width: 20%; text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Remarks</div>
+                        </th>
+                        <td style="width: 80%; text-align: left; vertical-align: middle;">
+                            <apex:outputText value="{!ppr.Remarks__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tbody>
+                    <tr>
+                        <th style="width: 20%; text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Name &amp; Mob. No. of Operational Team who Collected Stone Sample</div>
+                        </th>
+                        <td style="width: 80%; text-align: left; vertical-align: middle;">
+                            <apex:outputText value="{!ppr.Operational_Team_Details__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: middle;">
+                        <div style="font-weight:bold;">
+                            Capacity &amp; Gradation Determination
+                        </div>
+                        <div>
+                            When the plant is operated in its full rated design capacity and  reached a situation of steady flow, the capacity is measured by simultaneously stopping the discharge conveyor for the final product by taking the sample from 1 m length on same conveyor. Optimum capacity is determined on the basis of Belt speed &amp; Weight of material on the conveyor area. This weight is multiplied by the belt speed, and thus it yields the actual capacity. Consistent production of plant / equipment could be achieved at an average of RATED TPH +/- 10 %, with a correct feed gradation &amp; choke feeding. 
+                        </div>
+                        <br/>
+                        <div>
+                            Use this formula: C = M x S x (3600 / 1000)
+                        </div>
+                        <div>M =&gt; Crushed Material Weight in KG in 1 m span length of conveyor belt.</div>
+                        <div>S =&gt; Conveyor Belt Speed in m/sec</div>
+                        <div>C =&gt; Product Capacity in TPH.</div>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" style="border:none; page-break-inside: avoid;" cellspacing="0" cellpadding="4">
+                <tr>
+                    <td style="text-align: left; vertical-align: top;">
+                        <div>
+                            Propel Performance Verification Test shall be conducted within a period of 3-months of their Equipment with effect from the date of commissioning of plant or 6-months from the date of invoice which ever is earlier. The Performance Verification Test shall be completed in 2-3 days only, but not more than 5 days. During the Testing, the Buyer shall provide operating personnel, feed material (as recommended), fuel, utilities, consumable and all other materials and services required. In case for reason beyond the control of Propel, the test is not taken within the test period, the plant shall be considered to be accepted by the buyer. The service engineer has been relieved after successful resolution of the assessment report.  In the event the analysis is not resolved to the entire satisfaction, the reasons for the same may be recorded under the "customer remarks" field. By acknowledging this Inspection report the customer accepts the observations and is completely aware of the consequences and agrees to implement the corrective action immediately.
+                        </div>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tbody>
+                    <tr>
+                        <th style="width: 20%; text-align: center; vertical-align: middle; font-weight:bold">
+                            <div>Customer Remarks if any:</div>
+                        </th>
+                        <td style="width: 80%; text-align: left; vertical-align: middle;">
+                            <apex:outputText value="{!ppr.Customer_Remarks_if_any__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div style="padding:6px">
+                <table style="page-break-inside: avoid;">
+                    <td style="text-align: left; vertical-align: top;">
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            {!$label.SIGNATURE_OF_CUSTOMER}
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.NAME_Contact_Number}: 
+                            </span>
+                            <span style="font-weight: lighter; margin-right: 5px;">
+                                {!ppr.Case__r.Contact.Name} &nbsp; &amp; &nbsp; {!ppr.Case__r.Contact.Designation__c} &nbsp; &amp; &nbsp; {!ppr.Case__r.ContactMobile}<br/>
+                            </span>
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.Signature}:
+                            </span>
+                            <apex:image url="{!imageURL}" width="80px" height="50px"/>
+                        </p>
+                    </td>
+                </table>    
+            </div>
+        </body>
+    </html>
+</apex:component>

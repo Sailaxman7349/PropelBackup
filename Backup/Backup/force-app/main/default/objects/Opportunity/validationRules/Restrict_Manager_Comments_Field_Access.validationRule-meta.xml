@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Manager_Comments_Field_Access</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISCHANGED( Manager_s_Comments__c ),
+    $User.Id &lt;&gt; Owner.ManagerId
+)</errorConditionFormula>
+    <errorMessage>Only the Opportunity Owner&apos;s Manager can edit the Manager Comments field.</errorMessage>
+</ValidationRule>

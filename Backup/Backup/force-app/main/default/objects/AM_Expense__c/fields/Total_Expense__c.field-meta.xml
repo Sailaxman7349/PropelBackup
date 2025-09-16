@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Expense__c</fullName>
+    <formula>Lodging__c  +  Food__c  +  Travelling_Bus_Train__c  +  Local_Conveyance__c  +  Material_Purchase__c  +  Hardship_Allowance__c  +  Other_Expenses__c  +  Fuel_Fare__c  +  Private_Bus__c +  Taxi_Hire_Toll_Fee__c +  Auto__c +  Courier__c +  Scan_Xerox__c +  Return_Cost_for_FOC_RDC__c + Site_Purchase__c +  GST__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Expense (Domestic)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

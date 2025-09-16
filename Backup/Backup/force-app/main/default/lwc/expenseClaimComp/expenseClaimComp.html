@@ -1,0 +1,1708 @@
+<template>
+  <lightning-card variant="Narrow" title="Expense" icon-name="standard:expense_report">
+    <!-- #################### Description ################## -->
+    <!-- <div class="slds-p-bottom_small">
+      <h1 style="text-align:center;font-weight:bold;font-size:18px;">Expense Claim</h1>
+    </div> -->
+    <!-- <div dir="rtl" class="slds-p-bottom_small slds-grid slds-gutters slds-p-right_small">
+      <div class="slds-float_right slds-p-right_small">
+        <lightning-button variant="neutral" label="Reject" title="Reject" onclick={handleReject}
+          class="slds-m-left_x-small">
+        </lightning-button>
+        <lightning-button variant="neutral" label="Approve" title="Approve" onclick={handleApprove}
+          class="slds-m-left_x-small">
+        </lightning-button>
+      </div>
+    </div> -->
+    <!-- ######################################## -->
+    <!-- #################### Loading Spinner #################### -->
+    <template if:true={isLoading}>
+      <lightning-spinner variant="brand" size="small"></lightning-spinner>
+    </template>
+    <lightning-layout>
+      <lightning-layout-item size="12">
+        <!-- <div class="slds-p-left_small slds-p-bottom_small">
+          Name : {userInfo.name}<br>
+          Designation : {userInfo.designation}<br>
+          Cader : {userInfo.cader}<br>
+          Manager : {userInfo.managerName}<br>
+          State : {userInfo.userState}<br>
+        </div> -->
+        <div class="">
+          <div class="slds-p-left_small slds-p-bottom_small">
+            <div class="slds-grid slds-wrap">
+              <div class="slds-col slds-size_1-of-2">
+                <!-- <p class="slds-text-heading_small slds-p-bottom_small">User Information</p> -->
+                <dl class="slds-dl_horizontal">
+                  <dt class="slds-col slds-size_2-of-12 slds-text-title">Name :</dt>
+                  <dd class="slds-col slds-size_10-of-12">{userInfo.name}</dd>
+
+                  <dt class="slds-col slds-size_2-of-12 slds-text-title">Designation :</dt>
+                  <dd class="slds-col slds-size_10-of-12">{userInfo.designation}</dd>
+
+                  <dt class="slds-col slds-size_2-of-12 slds-text-title">Cader :</dt>
+                  <dd class="slds-col slds-size_10-of-12">{userInfo.cader}</dd>
+
+                  <dt class="slds-col slds-size_2-of-12 slds-text-title">Manager :</dt>
+                  <dd class="slds-col slds-size_10-of-12">{userInfo.managerName}</dd>
+
+                  <dt class="slds-col slds-size_2-of-12 slds-text-title">State :</dt>
+                  <dd class="slds-col slds-size_10-of-12">{userInfo.userState}</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+        <template if:true={haveLstRecords}>
+          <div class="slds-p-left_small slds-p-bottom_small">
+            <h2 class="slds-p-bottom_x-small" style="font-weight:bold;font-size:14px;"><lightning-icon
+                icon-name="standard:expense_report" alternative-text="International Travel" size="small"
+                title="International Travel"></lightning-icon>&nbsp;&nbsp;Domestic Travel : </h2>
+            <!-- #################### Custom Table Start #################### -->
+            <div class="table-container" tabindex="0">
+              <table
+                class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                <!-- #################### Table Header Start #################### -->
+                <thead>
+                  <tr class="slds-line-height_reset slds-gutters" style="height:45px">
+                    <!-- <th class="slds-col" scope="col">
+                  <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Edit">&nbsp;
+                  </div>
+                </th> -->
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Date">Date
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="No. of Customer Visited">No. of
+                        Customer Visited
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="District Class">District Class
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Vehicle Type">Vehicle Type
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Start Km">Start Km
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="End Km">End Km
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Distance">Distance
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Fuel fare">Fuel fare (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Lodging">Lodging (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" style="width: 60px;" title="Food">Food (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Travelling(Bus/Train)">Travelling
+                        (Bus/Train) (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Local Conveyance">Local Conveyance (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Material Purchase">Material
+                        Purchase (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Hardship Allowance">Hardship
+                        Allowance (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Other Expenses">Other Expenses (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Total Expenses">Total Expenses (INR)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div style="width: 200px;" class="slds-truncate c__headerWidth" title="Description">Submitter
+                        remarks
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 1">Manager Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover1Checkbox}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover1}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 2">Officer Sales
+                        Operation
+                        Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover2Checkbox}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover2}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 3">Manager HRD Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover3Checkbox}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover3}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 4">Manager Finance
+                        Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover4Checkbox}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover4}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Approver remarks">Approver remarks
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Attachments">Attachments
+                      </div>
+                    </th>
+                  </tr>
+                </thead>
+                <!-- #################### Table Header End #################### -->
+                <!-- #################### Table Body Start #################### -->
+                <tbody>
+                  <template for:each={lstRecords} for:item="rec" for:index="indx">
+                    <tr class="slds-hint-parent slds-wrap" key={rec.Id}>
+                      <!-- <td>
+                    <a href={rec.recordUrl} target="_blank">{rec.Date__c}</a>
+                  </td> -->
+                      <!-- <td role="" data-colname="Edit" data-recid={rec.Id} data-rowindx={indx}>
+                    <span>
+                      <button data-colname="Edit" onclick={handleRowEdit} data-recid={rec.Id}
+                        data-rowindx={indx} disabled={rec.columnsDisabled.Edit}
+                        class="slds-button slds-button_icon slds-cell-edit__button" tabindex="0">
+                        <lightning-icon data-colname="Edit" data-recid={rec.Id} data-rowindx={indx}
+                          size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                        </lightning-icon>
+                      </button>
+                    </span>
+                  </td> -->
+                      <td role="gridcell">
+                        <template if:true={rec.showHyperlink.showHyperlinkInDate}>
+                          <span class="slds-grid slds-grid_align-spread">
+                            <a href={rec.recordUrl} target="_blank">
+                              <lightning-formatted-date-time value={rec.Date__c} year="numeric" month="numeric"
+                                day="numeric">
+                              </lightning-formatted-date-time></a>
+                          </span>
+                        </template>
+                        <template if:false={rec.showHyperlink.showHyperlinkInDate}>
+                          <span class="slds-grid slds-grid_align-spread">
+                            <lightning-formatted-date-time value={rec.Date__c} year="numeric" month="numeric"
+                              day="numeric">
+                            </lightning-formatted-date-time>
+                          </span>
+                        </template>
+                      </td>
+                      <td role="gridcell">
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate"
+                            title={rec.No_of_Customer_Visited}>{rec.No_of_Customer_Visited}</span>
+                        </span>
+                      </td>
+                      <td role="gridcell">
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.districtClass}>{rec.districtClass}</span>
+                        </span>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="VehicleType__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_VehicleType__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.VehicleType__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="VehicleType__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="VehicleType__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" title={rec.VehicleType__c}>{rec.VehicleType__c}
+                            </span>
+                            <span class={rec.displayEditIcon.VehicleType__c}>
+                              <button data-colname="VehicleType__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.VehicleType__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="VehicleType__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.VehicleType__c}>
+                          <!-- <lightning-combobox class="clsVehicleType__c" variant="label-hidden" value={rec.VehicleType__c}
+                        data-rowindx={indx} data-recid={rec.Id} data-colname="VehicleType__c" options={vehicleTypePickListValues}
+                        onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                      </lightning-combobox> -->
+                          <lightning-record-edit-form record-id={rec.Id} object-api-name="AM_Expense__c"
+                            onsuccess={handleSuccess} onsubmit={handleSubmit}>
+                            <lightning-input-field field-name="VehicleType__c" class="clsVehicleType__c" tabindex="0"
+                              onblur={handleBlur} data-rowindx={indx} value={rec.VehicleType__c}
+                              data-colname="VehicleType__c" data-recid={rec.Id} onchange={handleInputChange}>
+                            </lightning-input-field>
+                          </lightning-record-edit-form>
+                          <!-- <lightning-input class="clsVehicleType__c" data-colname="VehicleType__c" data-recid={rec.Id}
+                      data-rowindx={indx} label="Account Name" variant="label-hidden"
+                      value={rec.VehicleType__c} onchange={handleInputChange} onblur={handleBlur}
+                      onfocusout={handleFocusout}>
+                    </lightning-input> -->
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Start_Km__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Start_Km__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Start_Km__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Start_Km__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Start_Km__c"
+                              data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                              title={rec.Start_Km__c}>{rec.Start_Km__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Start_Km__c}>
+                              <button data-colname="Start_Km__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Start_Km__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Start_Km__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Start_Km__c}>
+                          <lightning-input class="clsStart_Km__c" data-colname="Start_Km__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.Start_Km__c}
+                            onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <template if:true={rec.displayEndKmError.showErrorInStartKm}>
+                          <div class="slds-form-element__help" style="font-style:italic;">*Start Km should <br>be less
+                            than <br>End Km</div>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="End_Km__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_End_Km__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.End_Km__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="End_Km__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="End_Km__c"
+                              data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                              title={rec.End_Km__c}>{rec.End_Km__c}
+                            </span>
+                            <span class={rec.displayEditIcon.End_Km__c}>
+                              <button data-colname="End_Km__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.End_Km__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="End_Km__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.End_Km__c}>
+                          <lightning-input class="clsEnd_Km__c" data-colname="End_Km__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.End_Km__c}
+                            onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <template if:true={rec.displayEndKmError.showErrorInEndKm}>
+                          <div class="slds-form-element__help" style="font-style:italic;">*End Km should <br>be greater
+                            than <br>Start Km</div>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="gridcell">
+                        <!--####################  Viem Mode #################### -->
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.Distance__c}>{rec.Distance__c}</span>
+                        </span>
+                      </td>
+                      <td role="gridcell">
+                        <!--####################  Viem Mode #################### -->
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.Fuel_Fare__c}>{rec.Fuel_Fare__c}</span>
+                        </span>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Lodging__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Lodging__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Lodging__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Lodging__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <template if:true={rec.displayLimit.Lodging__c}>
+                              <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Lodging__c"
+                                data-recid={rec.Id} data-rowindx={indx} class="slds-truncate" style="color: red;"
+                                title={rec.Lodging__c}>{rec.Lodging__c}
+                              </span>
+                            </template>
+                            <template if:false={rec.displayLimit.Lodging__c}>
+                              <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Lodging__c"
+                                data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                title={rec.Lodging__c}>{rec.Lodging__c}
+                              </span>
+                            </template>
+                            <span class={rec.displayEditIcon.Lodging__c}>
+                              <button data-colname="Lodging__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Lodging__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Lodging__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                          <template if:true={rec.displayLimit.Lodging__c}>
+                            <div class="slds-form-element__help" style="font-style:italic;">*Limit
+                              {rec.displayLimit.Limit_Lodging__c}</div>
+                          </template>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Lodging__c}>
+                          <lightning-input class="clsLodging__c" data-colname="Lodging__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.Lodging__c}
+                            onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Food__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Food__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Food__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Food__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <template if:true={rec.displayLimit.Food__c}>
+                              <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Food__c"
+                                data-recid={rec.Id} data-rowindx={indx} class="slds-truncate" style="color: red;"
+                                title={rec.Food__c}>{rec.Food__c}
+                              </span>
+                            </template>
+                            <template if:false={rec.displayLimit.Food__c}>
+                              <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Food__c"
+                                data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                title={rec.Food__c}>{rec.Food__c}
+                              </span>
+                            </template>
+
+                            <span class={rec.displayEditIcon.Food__c}>
+                              <button data-colname="Food__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Food__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Food__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                          <template if:true={rec.displayLimit.Food__c}>
+                            <div class="slds-form-element__help" style="font-style:italic;">*Limit
+                              {rec.displayLimit.Limit_Food__c}</div>
+                          </template>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Food__c}>
+                          <lightning-input class="clsFood__c" data-colname="Food__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.Food__c}
+                            onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Travelling_Bus_Train__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Travelling_Bus_Train__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Travelling_Bus_Train__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                            data-colname="Travelling_Bus_Train__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Travelling_Bus_Train__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" style="color: red;"
+                              title={rec.Travelling_Bus_Train__c}>{rec.Travelling_Bus_Train__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Travelling_Bus_Train__c}>
+                              <button data-colname="Travelling_Bus_Train__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Travelling_Bus_Train__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Travelling_Bus_Train__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Travelling_Bus_Train__c}>
+                          <lightning-input class="clsTravelling_Bus_Train__c" data-colname="Travelling_Bus_Train__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Travelling_Bus_Train__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Local_Conveyance__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Local_Conveyance__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Local_Conveyance__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Local_Conveyance__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Local_Conveyance__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" style="color: red;"
+                              title={rec.Local_Conveyance__c}>{rec.Local_Conveyance__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Local_Conveyance__c}>
+                              <button data-colname="Local_Conveyance__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Local_Conveyance__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Local_Conveyance__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Local_Conveyance__c}>
+                          <lightning-input class="clsLocal_Conveyance__c" data-colname="Local_Conveyance__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Local_Conveyance__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Material_Purchase__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Material_Purchase__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Material_Purchase__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                            data-colname="Material_Purchase__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Material_Purchase__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" style="color: red;"
+                              title={rec.Material_Purchase__c}>{rec.Material_Purchase__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Material_Purchase__c}>
+                              <button data-colname="Material_Purchase__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Material_Purchase__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Material_Purchase__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Material_Purchase__c}>
+                          <lightning-input class="clsMaterial_Purchase__c" data-colname="Material_Purchase__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Material_Purchase__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Hardship_Allowance__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Hardship_Allowance__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Hardship_Allowance__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                            data-colname="Hardship_Allowance__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Hardship_Allowance__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" style="color: red;"
+                              title={rec.Hardship_Allowance__c}>{rec.Hardship_Allowance__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Hardship_Allowance__c}>
+                              <button data-colname="Hardship_Allowance__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Hardship_Allowance__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Hardship_Allowance__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Hardship_Allowance__c}>
+                          <lightning-input class="clsHardship_Allowance__c" data-colname="Hardship_Allowance__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Hardship_Allowance__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Other_Expenses__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Other_Expenses__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Other_Expenses__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" style="color: red;"
+                              title={rec.Other_Expenses__c}>{rec.Other_Expenses__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Other_Expenses__c}>
+                              <button data-colname="Other_Expenses__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Other_Expenses__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Other_Expenses__c}>
+                          <lightning-input class="clsOther_Expenses__c" data-colname="Other_Expenses__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Other_Expenses__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="gridcell">
+                        <!--####################  Viem Mode #################### -->
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.Total_Expense__c}>{rec.Total_Expense__c}</span>
+                        </span>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Description__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Description__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Description__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate slds-cell-wrap" title={rec.Description__c}>{rec.Description__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Description__c}>
+                              <button data-colname="Description__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Description__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Description__c}>
+                          <lightning-input class="clsDescription__c" data-colname="Description__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.Description__c}
+                            onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_1__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Approver_1__c}
+                        data-type="checkbox">
+                        <!--####################  Viem Mode #################### -->
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_1__c" data-colname="Approver_1__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Approver 1" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout} checked={rec.Approver_1__c}
+                            disabled={rec.columnsDisabled.Approver_1__c}>
+                          </lightning-input>
+                        </div>
+                        <!-- <template if:false={rec.manageEdit.Approver_1__c}>
+                      <span class="slds-grid slds-grid--align-spread forceInlineEditCell" onmouseover={handleMouseover}
+                        onmouseout={handleMouseOut} data-colname="Approver_1__c" data-recid={rec.Id}
+                        data-rowindx={indx}>
+                        <span onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_1__c"
+                          data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                          title={rec.Approver_1__c}>{rec.Approver_1__c}
+                        </span>
+                        <span class={rec.displayEditIcon.Approver_1__c}>
+                          <button data-colname="Approver_1__c" onclick={handleEdit} data-recid={rec.Id}
+                            data-rowindx={indx}
+                            class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss" tabindex="0">
+                            <lightning-icon data-colname="Approver_1__c" data-recid={rec.Id} data-rowindx={indx}
+                              size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                            </lightning-icon>
+                          </button>
+                        </span>
+                      </span> -->
+                        <!-- </template> -->
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <!-- <template if:true={rec.manageEdit.Approver_1__c}>
+                      <lightning-input type="checkbox" class="clsApprover_1__c" data-colname="Approver_1__c" data-recid={rec.Id}
+                        data-rowindx={indx} label="Account Name" variant="label-hidden" checked={rec.Approver_1__c} value={rec.Approver_1__c}
+                        onchange={handleInputChange} onblur={handleBlur} onfocusout={handleFocusout}>
+                      </lightning-input>
+                    </template> -->
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_2__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Approver_2__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_2__c" data-colname="Approver_2__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout} checked={rec.Approver_2__c}
+                            disabled={rec.columnsDisabled.Approver_2__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_3__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Approver_3__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_3__c" data-colname="Approver_3__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout} checked={rec.Approver_3__c}
+                            disabled={rec.columnsDisabled.Approver_3__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_4__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Approver_4__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_4__c" data-colname="Approver_4__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout} checked={rec.Approver_4__c}
+                            disabled={rec.columnsDisabled.Approver_4__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                        data-colname="Approver_Remarks__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_Remarks__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Approver_Remarks__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseover} onmouseout={handleMouseOut} data-colname="Approver_Remarks__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <lightning-formatted-rich-text onmouseover={handleMouseover} onmouseout={handleMouseOut}
+                              data-colname="Approver_Remarks__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate" title={rec.Approver_Remarks__c} value={rec.Approver_Remarks__c}>
+                            </lightning-formatted-rich-text>
+                            <span class={rec.displayEditIcon.Approver_Remarks__c}>
+                              <button data-colname="Approver_Remarks__c" onclick={handleEdit} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Approver_Remarks__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Approver_Remarks__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Approver_Remarks__c}>
+                          <lightning-input-rich-text class="clsApprover_Remarks__c" data-colname="Approver_Remarks__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Approver_Remarks__c} onchange={handleInputChange} onblur={handleBlur}
+                            onfocusout={handleFocusout}>
+                          </lightning-input-rich-text>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td>
+                        <!-- <a href={rec.attachmentUrl} target="_blank">Click here</a> -->
+                        <lightning-button-group>
+                          <template if:true={disabledColumnsDetails.userLoggedInBeforeApproval}>
+                            <lightning-button data-colname="Attachments" onclick={openFileUpload} data-recid={rec.Id}
+                              data-rowindx={indx} label="Upload" data-date={rec.Date__c}></lightning-button>
+                          </template>
+                          <lightning-button data-colname="Attachments" onclick={openFileView} data-recid={rec.Id}
+                            data-rowindx={indx} label="View" data-date={rec.Date__c}></lightning-button>
+                        </lightning-button-group>
+                      </td>
+                    </tr>
+                  </template>
+                  <tr>
+                    <td colspan="7" style="text-align: right; font-weight:bold;" title="total">Total</td>
+                    <td title="Fuel fare">{fuelFareTotal}</td>
+                    <td title="Lodging">{lodgingTotal}</td>
+                    <td title="Food">{foodTotal}</td>
+                    <td title="Travelling">{travellingTotal}</td>
+                    <td title="Local Conveyance">{localConveyanceTotal}</td>
+                    <td title="Material Purchase">{materialPurchaseTotal}</td>
+                    <td title="Hardship Allowance">{hardshipAllowanceTotal}</td>
+                    <td title="Other Expenses">{otherExpensesTotal}</td>
+                    <td title="Total Expenses">{totalExpense}</td>
+                    <td colspan="7"></td>
+                  </tr>
+                </tbody>
+                <!-- #################### Table Body End #################### -->
+              </table>
+            </div>
+          </div>
+        </template>
+
+        <!-- #################### Custom Table End #################### -->
+        <!-- #################### Footer Start #################### -->
+        <div if:true={displayFooter} class="c_footer">
+          <div class="slds-modal__footer">
+            <button class="slds-button slds-button_neutral" aria-label="Cancel and close" onclick={handleCancel}>Cancel
+            </button>
+            <button class="slds-button slds-button_brand" disabled={disableSaveAction} onclick={handleSave}>Save
+            </button>
+          </div>
+        </div>
+        <!-- #################### Footer End #################### -->
+
+        <template if:true={haveLstRecords}>
+          <div class="slds-p-top_medium slds-p-left_small slds-p-bottom_small">
+            <h2 class="slds-p-bottom_x-small" style="font-weight:bold;font-size:14px;"><lightning-icon
+                icon-name="custom:custom17" alternative-text="Expense Limit for the User" size="small"
+                title="Expense Limit for the User"></lightning-icon>&nbsp;&nbsp;Domestic Expense Limit for the User : </h2>
+            <table class="tableborder" style="width: 50%;">
+              <thead>
+                <tr>
+                  <th class="tableborder" scope="col" style="width: 150px;">
+                    <div title="Cities">Cities</div>
+                  </th>
+                  <th class="tableborder" scope="col" style="width: 100px;">
+                    <div title="Hotel">Hotel(INR)</div>
+                  </th>
+                  <th class="tableborder" scope="col" style="width: 150px;">
+                    <div title="Daily Allowance">Daily Allowance(INR)</div>
+                  </th>
+                  <th class="tableborder" scope="col" style="width: 150px;">
+                    <div title="Two Wheeler Fuel Reimbursement">Two Wheeler Fuel Reimbursement(INR)</div>
+                  </th>
+                  <th class="tableborder" scope="col" style="width: 150px;">
+                    <div title="Four Wheeler Fuel Reimbursement">Four Wheeler Fuel Reimbursement(INR)</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="tableborder" data-label="Cities">
+                    <div title="A CLASS">A CLASS</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="A CLASS Hotel">{lstExpenseLimit.aClassCitiesHotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="A CLASS Daily Allowance">{lstExpenseLimit.aClassCitiesDailyAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Two Wheeler Allowance">{lstExpenseLimit.twoWheelerFuelAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Four Wheeler Allowance">{lstExpenseLimit.fourWheelerFuelAllowance}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="B CLASS">B CLASS</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="B CLASS Hotel">{lstExpenseLimit.bClassCitiesHotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="B CLASS Daily Allowance">{lstExpenseLimit.bClassCitiesDailyAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Two Wheeler Allowance">{lstExpenseLimit.twoWheelerFuelAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Four Wheeler Allowance">{lstExpenseLimit.fourWheelerFuelAllowance}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="C CLASS">C CLASS</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="C CLASS Hotel">{lstExpenseLimit.cClassCitiesHotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="C CLASS Daily Allowance">{lstExpenseLimit.cClassCitiesDailyAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Two Wheeler Allowance">{lstExpenseLimit.twoWheelerFuelAllowance}</div>
+                  </td>
+                  <td class="tableborder" data-label="Daily Allowance">
+                    <div title="Four Wheeler Allowance">{lstExpenseLimit.fourWheelerFuelAllowance}</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </template>
+
+        <!-- Show file upload starts here -->
+        <template if:true={showFileUpload}>
+          <section aria-modal="true" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container ">
+              <header class="slds-modal__header">
+                <h2 class="slds-text-heading_small">File Upload</h2>
+                <h2>Expense Date : <lightning-formatted-date-time value={expenseDate} year="numeric" month="numeric"
+                    day="numeric">
+                  </lightning-formatted-date-time></h2>
+                <lightning-icon class="slds-modal__close" icon-name="utility:close" size="small"
+                  onclick={hideFileUpload}></lightning-icon>
+              </header>
+              <div class="slds-modal__content modalBodySpinner">
+                <template if:true={isFileLoading}>
+                  <lightning-spinner variant="brand" alternative-text="Loading" size="small"></lightning-spinner>
+                </template>
+                <div class="slds-modal__content slds-p-around_medium">
+                  <!-- <lightning-input class="fileTitle" type="text" value={fileTitle} label="Enter file name" onchange={handleNameChange}></lightning-input> -->
+                  <lightning-combobox name="Category" label="Category" value={fileTitle} placeholder="Select Category"
+                    options={titleOptions} onchange={handleNameChange}>
+                  </lightning-combobox>
+                  <lightning-input class="fileUpload" type="file" value={} accept={acceptedFormats} label="Attachment"
+                    onchange={handlefileUpload}></lightning-input>
+                  <template if:true={fileData}>
+                    <p>{fileData.filename}</p>
+                  </template>
+                </div>
+                <!-- <template if:true={showAddedFiles}>
+              <div class="slds-p-around_medium">
+                <div class="slds-p-bottom_small"><h2 class="slds-text-heading_small">Added files</h2></div>
+                <template for:each={addedFiles} for:item="rec" for:index="indx">
+                  <tr class="slds-hint-parent" key={rec.Id}><td><div class="slds-p-bottom_small">{rec.Title}</div></td></tr>
+                </template>
+              </div>
+            </template> -->
+              </div>
+              <footer class="slds-modal__footer">
+                <div class="slds-float_right">
+                  <lightning-button label="Cancel" onclick={hideFileUpload}></lightning-button>
+                  <lightning-button class="slds-m-left_x-small" label="Save & New" variant="brand"
+                    onclick={handleFileSaveAndNew} data-saveaction="saveandnew"></lightning-button>
+                  <lightning-button class="slds-m-left_x-small" label="Save" variant="brand" onclick={handleFileSave}
+                    data-saveaction="save"></lightning-button>
+                </div>
+              </footer>
+            </div>
+          </section>
+          <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+
+        <!-- Show file view starts here -->
+        <template if:true={showFileView}>
+          <section aria-modal="true" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container ">
+              <header class="slds-modal__header">
+                <h2 class="slds-text-heading_small">File View</h2>
+                <h2>Expense Date : <lightning-formatted-date-time value={expenseDate} year="numeric" month="numeric"
+                    day="numeric">
+                  </lightning-formatted-date-time></h2>
+                <lightning-icon class="slds-modal__close" icon-name="utility:close" size="small"
+                  onclick={hideFileView}></lightning-icon>
+              </header>
+              <div class="slds-modal__content modalBodySpinner">
+                <template if:true={isFileViewLoading}>
+                  <lightning-spinner variant="brand" alternative-text="Loading" size="small"></lightning-spinner>
+                </template>
+                <template if:true={showFilesList}>
+                  <div class="slds-modal__content slds-p-around_medium">
+                    <table
+                      class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                      <!-- #################### Table Header Start #################### -->
+                      <thead>
+                        <tr class="slds-line-height_reset slds-gutters">
+                          <!-- <th class="slds-col" scope="col">
+                        <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Edit">&nbsp;
+                        </div>
+                      </th> -->
+                          <th class="slds-col" scope="col">
+                            <div class="slds-truncate c__headerWidth" title="Attachment Name">S. No
+                            </div>
+                          </th>
+                          <th class="slds-col" style="width: 80%;" scope="col">
+                            <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Attachment Name">Attachment
+                              Name
+                            </div>
+                          </th>
+                          <template if:true={disabledColumnsDetails.userLoggedInBeforeApproval}>
+                            <th class="slds-col" scope="col">
+                              <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Actions"></div>
+                            </th>
+                          </template>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <template for:each={attachments} for:item="rec" for:index="indx">
+                          <tr class="slds-hint-parent" key={rec.Id}>
+                            <td>
+                              <div>{rec.no}</div>
+                            </td>
+                            <td><lightning-button variant="base" label={rec.Title} data-recid={rec.Id}
+                                onclick={handleFileView} class="slds-m-left_x-small"></lightning-button>
+                            </td>
+                            <template if:true={disabledColumnsDetails.userLoggedInBeforeApproval}>
+                              <td><lightning-button variant="destructive" label='Delete' data-recid={rec.Id}
+                                  onclick={handleFileDelete} data-rowindx={indx}
+                                  class="slds-m-left_x-small"></lightning-button>
+                              </td>
+                            </template>
+                          </tr>
+                        </template>
+                      </tbody>
+                    </table>
+                  </div>
+                </template>
+                <template if:false={showFilesList}>
+                  <div class="slds-align_absolute-center" style="height:5rem">No Attachments to show</div>
+                </template>
+              </div>
+              <footer class="slds-modal__footer">
+                <div class="slds-float_right">
+                  <lightning-button label="Cancel" onclick={hideFileView}></lightning-button>
+                </div>
+              </footer>
+            </div>
+          </section>
+          <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+
+        <!-- International Claim -->
+        <template if:true={haveLstRecordsInt}>
+          <div class="slds-p-top_medium slds-p-left_small slds-p-bottom_small">
+            <h2 class="slds-p-bottom_x-small" style="font-weight:bold;font-size:14px;"><lightning-icon
+                icon-name="standard:expense_report" alternative-text="International Travel" size="small"
+                title="International Travel"></lightning-icon>&nbsp;&nbsp;International Travel : </h2>
+
+            <!-- #################### Custom Table Start #################### -->
+            <div class="table-container" tabindex="0">
+              <table
+                class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                <thead>
+                  <tr class="slds-line-height_reset slds-gutters" style="height:45px">
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Date">Date
+                      </div>
+                    </th>
+                    <th class="slds-col" style="width: 15px;" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="No. of Customer Visited">No. of
+                        Customer
+                        Visited
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Country Class">Country Class
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Hotel" style="width: 50px;">Hotel (USD)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Food" style="width: 50px;">Food (USD)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="OPE" style="width: 50px;">OPE (USD)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Total Expenses">Total Expenses (USD)
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div style="width: 200px;" class="slds-truncate c__headerWidth" title="Description">Submitter
+                        remarks
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 1">Manager Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover1CheckboxInt}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover1}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 2">Officer Sales
+                        Operation
+                        Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover2CheckboxInt}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover2}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 3">Manager HRD Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover3CheckboxInt}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover3}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth slds-cell-wrap" title="Approver 4">Manager Finance
+                        Approved
+                      </div>
+                      <div align="center" class="slds-p-top_xx-small">
+                        <lightning-input type="checkbox" label="" variant="label-hidden" value={indx}
+                          onchange={handleApprover4CheckboxInt}
+                          disabled={disabledColumnsDetails.disabledSelectAllApprover4}>
+                        </lightning-input>
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Approver remarks">Approver remarks
+                      </div>
+                    </th>
+                    <th class="slds-col" scope="col">
+                      <div class="slds-truncate c__headerWidth" title="Attachments">Attachments
+                      </div>
+                    </th>
+                  </tr>
+                </thead>
+                <!-- #################### Table Body Start #################### -->
+                <tbody>
+                  <template for:each={lstRecordsInt} for:item="rec" for:index="indx">
+                    <tr class="slds-hint-parent slds-wrap" key={rec.Id}>
+                      <td role="gridcell">
+                        <template if:true={rec.showHyperlink.showHyperlinkInDate}>
+                          <span class="slds-grid slds-grid_align-spread">
+                            <a href={rec.recordUrl} target="_blank">
+                              <lightning-formatted-date-time value={rec.Date__c} year="numeric" month="numeric"
+                                day="numeric">
+                              </lightning-formatted-date-time></a>
+                          </span>
+                        </template>
+                        <template if:false={rec.showHyperlink.showHyperlinkInDate}>
+                          <span class="slds-grid slds-grid_align-spread">
+                            <lightning-formatted-date-time value={rec.Date__c} year="numeric" month="numeric"
+                              day="numeric">
+                            </lightning-formatted-date-time>
+                          </span>
+                        </template>
+                      </td>
+                      <td role="gridcell">
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate"
+                            title={rec.No_of_Customer_Visited}>{rec.No_of_Customer_Visited}</span>
+                        </span>
+                      </td>
+                      <td role="gridcell">
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.districtClass}>{rec.districtClass}</span>
+                        </span>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Lodging__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Lodging__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Lodging__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt} data-colname="Lodging__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <template if:true={rec.displayLimit.Lodging__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Lodging__c" data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                style="color: red;" title={rec.Lodging__c}>{rec.Lodging__c}
+                              </span>
+                            </template>
+                            <template if:false={rec.displayLimit.Lodging__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Lodging__c" data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                title={rec.Lodging__c}>{rec.Lodging__c}
+                              </span>
+                            </template>
+                            <span class={rec.displayEditIcon.Lodging__c}>
+                              <button data-colname="Lodging__c" onclick={handleEditInt} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Lodging__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Lodging__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                          <template if:true={rec.displayLimit.Lodging__c}>
+                            <div class="slds-form-element__help" style="font-style:italic;">*Limit
+                              {rec.displayLimit.Limit_Lodging__c}</div>
+                          </template>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Lodging__c}>
+                          <lightning-input class="clsLodging__c resizable-input" data-colname="Lodging__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Hotel" variant="label-hidden" value={rec.Lodging__c}
+                            onchange={handleInputChangeInt} onblur={handleBlurInt} onfocusout={handleFocusoutInt}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt} data-colname="Food__c"
+                        data-recid={rec.Id} data-rowindx={indx} class={rec.manageEdit.c_Food__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Food__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt} data-colname="Food__c"
+                            data-recid={rec.Id} data-rowindx={indx}>
+                            <template if:true={rec.displayLimit.Food__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Food__c" data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                style="color: red;" title={rec.Food__c}>{rec.Food__c}
+                              </span>
+                            </template>
+                            <template if:false={rec.displayLimit.Food__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Food__c" data-recid={rec.Id} data-rowindx={indx} class="slds-truncate"
+                                title={rec.Food__c}>{rec.Food__c}
+                              </span>
+                            </template>
+
+                            <span class={rec.displayEditIcon.Food__c}>
+                              <button data-colname="Food__c" onclick={handleEditInt} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Food__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Food__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                          <template if:true={rec.displayLimit.Food__c}>
+                            <div class="slds-form-element__help" style="font-style:italic;">*Limit
+                              {rec.displayLimit.Limit_Food__c}</div>
+                          </template>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Food__c}>
+                          <lightning-input class="clsFood__c resizable-input" data-colname="Food__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Food" variant="label-hidden" value={rec.Food__c}
+                            onchange={handleInputChangeInt} onblur={handleBlurInt} onfocusout={handleFocusoutInt}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Other_Expenses__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Other_Expenses__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                            data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <template if:true={rec.displayLimit.Other_Expenses__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                                class="slds-truncate" style="color: red;"
+                                title={rec.Other_Expenses__c}>{rec.Other_Expenses__c}
+                              </span>
+                            </template>
+                            <template if:false={rec.displayLimit.Other_Expenses__c}>
+                              <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                                data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                                class="slds-truncate" title={rec.Other_Expenses__c}>{rec.Other_Expenses__c}
+                              </span>
+                            </template>
+
+                            <span class={rec.displayEditIcon.Other_Expenses__c}>
+                              <button data-colname="Other_Expenses__c" onclick={handleEditInt} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Other_Expenses__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Other_Expenses__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                          <template if:true={rec.displayLimit.Other_Expenses__c}>
+                            <div class="slds-form-element__help" style="font-style:italic;">*Limit
+                              {rec.displayLimit.Limit_Other_Expenses__c}</div>
+                          </template>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Other_Expenses__c}>
+                          <lightning-input class="clsOther_Expenses__c resizable-input" data-colname="Other_Expenses__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Food" variant="label-hidden"
+                            value={rec.Other_Expenses__c} onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="gridcell">
+                        <!--####################  Viem Mode #################### -->
+                        <span class="slds-grid slds-grid_align-spread">
+                          <span class="slds-truncate" title={rec.Total_Expense__c}>{rec.Total_Expense_International__c}</span>
+                        </span>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Description__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Description__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                            data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <span onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                              data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                              class="slds-truncate slds-cell-wrap" title={rec.Description__c}>{rec.Description__c}
+                            </span>
+                            <span class={rec.displayEditIcon.Description__c}>
+                              <button data-colname="Description__c" onclick={handleEditInt} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Description__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Description__c" data-recid={rec.Id} data-rowindx={indx}
+                                  size="xx-small" icon-name="utility:edit" alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Description__c}>
+                          <lightning-input class="clsDescription__c" data-colname="Description__c" data-recid={rec.Id}
+                            data-rowindx={indx} label="Account Name" variant="label-hidden" value={rec.Description__c}
+                            onchange={handleInputChangeInt} onblur={handleBlurInt} onfocusout={handleFocusoutInt}>
+                          </lightning-input>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Approver_1__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_1__c} data-type="checkbox">
+                        <!--####################  Viem Mode #################### -->
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_1__c" data-colname="Approver_1__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Approver 1" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt} checked={rec.Approver_1__c}
+                            disabled={rec.columnsDisabled.Approver_1__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Approver_2__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_2__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_2__c" data-colname="Approver_2__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt} checked={rec.Approver_2__c}
+                            disabled={rec.columnsDisabled.Approver_2__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Approver_3__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_3__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_3__c" data-colname="Approver_3__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt} checked={rec.Approver_3__c}
+                            disabled={rec.columnsDisabled.Approver_3__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Approver_4__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_4__c}>
+                        <div align="center">
+                          <lightning-input type="checkbox" class="clsApprover_4__c" data-colname="Approver_4__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={indx} data-type="checkbox" onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt} checked={rec.Approver_4__c}
+                            disabled={rec.columnsDisabled.Approver_4__c}>
+                          </lightning-input>
+                        </div>
+                      </td>
+                      <td role="" onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                        data-colname="Approver_Remarks__c" data-recid={rec.Id} data-rowindx={indx}
+                        class={rec.manageEdit.c_Approver_Remarks__c}>
+                        <!--####################  Viem Mode #################### -->
+                        <template if:false={rec.manageEdit.Approver_Remarks__c}>
+                          <span class="slds-grid slds-grid--align-spread forceInlineEditCell"
+                            onmouseover={handleMouseoverInt} onmouseout={handleMouseOutInt}
+                            data-colname="Approver_Remarks__c" data-recid={rec.Id} data-rowindx={indx}>
+                            <lightning-formatted-rich-text onmouseover={handleMouseoverInt}
+                              onmouseout={handleMouseOutInt} data-colname="Approver_Remarks__c" data-recid={rec.Id}
+                              data-rowindx={indx} class="slds-truncate" title={rec.Approver_Remarks__c}
+                              value={rec.Approver_Remarks__c}>
+                            </lightning-formatted-rich-text>
+                            <span class={rec.displayEditIcon.Approver_Remarks__c}>
+                              <button data-colname="Approver_Remarks__c" onclick={handleEditInt} data-recid={rec.Id}
+                                data-rowindx={indx} disabled={rec.columnsDisabled.Approver_Remarks__c}
+                                class="slds-button slds-button_icon slds-cell-edit__button c__editButtonCss"
+                                tabindex="0">
+                                <lightning-icon data-colname="Approver_Remarks__c" data-recid={rec.Id}
+                                  data-rowindx={indx} size="xx-small" icon-name="utility:edit"
+                                  alternative-text="editIcon">
+                                </lightning-icon>
+                              </button>
+                            </span>
+                          </span>
+                        </template>
+                        <!-- ################################ -->
+                        <!--####################  Edit Mode #################### -->
+                        <template if:true={rec.manageEdit.Approver_Remarks__c}>
+                          <lightning-input-rich-text class="clsApprover_Remarks__c" data-colname="Approver_Remarks__c"
+                            data-recid={rec.Id} data-rowindx={indx} label="Account Name" variant="label-hidden"
+                            value={rec.Approver_Remarks__c} onchange={handleInputChangeInt} onblur={handleBlurInt}
+                            onfocusout={handleFocusoutInt}>
+                          </lightning-input-rich-text>
+                        </template>
+                        <!-- ################################ -->
+                      </td>
+                      <td>
+                        <!-- <a href={rec.attachmentUrl} target="_blank">Click here</a> -->
+                        <lightning-button-group>
+                          <template if:true={disabledColumnsDetails.userLoggedInBeforeApproval}>
+                            <lightning-button data-colname="Attachments" onclick={openFileUpload} data-recid={rec.Id}
+                              data-rowindx={indx} label="Upload" data-date={rec.Date__c}></lightning-button>
+                          </template>
+                          <lightning-button data-colname="Attachments" onclick={openFileView} data-recid={rec.Id}
+                            data-rowindx={indx} label="View" data-date={rec.Date__c}></lightning-button>
+                        </lightning-button-group>
+                      </td>
+                    </tr>
+                  </template>
+                  <tr>
+                    <td colspan="3" style="text-align: right; font-weight:bold;" title="total">Total</td>
+                    <td title="Hotel Int">{hotelInt}</td>
+                    <td title="Food Int">{foodInt}</td>
+                    <td title="OPE Int">{opeInt}</td>
+                    <td title="Total Expenses Int">{totalExpenseInt}</td>
+                    <td colspan="7"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </template>
+        <!-- #################### Custom Table End #################### -->
+        <!-- #################### Footer Start #################### -->
+        <div if:true={displayFooterInt} class="c_footer">
+          <div class="slds-modal__footer">
+            <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+              onclick={handleCancelInt}>Cancel
+            </button>
+            <button class="slds-button slds-button_brand" disabled={disableSaveActionInt} onclick={handleSaveInt}>Save
+            </button>
+          </div>
+        </div>
+        <!-- #################### Footer End #################### -->
+
+        <template if:true={haveLstRecordsInt}>
+          <div class="slds-p-top_medium slds-p-left_small slds-p-bottom_small">
+            <h2 class="slds-p-bottom_x-small" style="font-weight:bold;font-size:14px;"><lightning-icon
+                icon-name="custom:custom17" alternative-text="Expense Limit for the User" size="small"
+                title="Expense Limit for the User"></lightning-icon>&nbsp;&nbsp;International Expense Limit for the User : </h2>
+            <table class="tableborder" style="width: 32%;">
+              <thead>
+                <tr>
+                  <th class="tableborder" scope="col">
+                    <div title="Class">Country Class</div>
+                  </th>
+                  <th class="tableborder" scope="col">
+                    <div title="Food">Food(USD)</div>
+                  </th>
+                  <th class="tableborder" scope="col">
+                    <div title="Hotel">Hotel(USD)</div>
+                  </th>
+                  <th class="tableborder" scope="col">
+                    <div title="OPE">OPE(USD)</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="AFRICA">AFRICA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="AFRICA Food">{lstExpenseLimitInt.africa_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="AFRICA Hotel">{lstExpenseLimitInt.africa_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="AFRICA OPE">{lstExpenseLimitInt.africa_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="ANDEAN">ANDEAN</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="ANDEAN Food">{lstExpenseLimitInt.andean_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="ANDEAN Hotel">{lstExpenseLimitInt.andean_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="ANDEAN OPE">{lstExpenseLimitInt.andean_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="CARIBBEAN">CARIBBEAN</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="CARIBBEAN Food">{lstExpenseLimitInt.caribbean_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="CARIBBEAN Hotel">{lstExpenseLimitInt.caribbean_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="CARIBBEAN OPE">{lstExpenseLimitInt.caribbean_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="CENTRAL AMERICA">CENTRAL AMERICA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="CENTRAL AMERICA Food">{lstExpenseLimitInt.centralAmerica_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="CENTRAL AMERICA Hotel">{lstExpenseLimitInt.centralAmerica_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="CENTRAL AMERICA OPE">{lstExpenseLimitInt.centralAmerica_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="CIS">CIS</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="CIS Food">{lstExpenseLimitInt.cis_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="CIS Hotel">{lstExpenseLimitInt.cis_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="CIS OPE">{lstExpenseLimitInt.cis_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="EUROPE">EUROPE</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="EUROPE Food">{lstExpenseLimitInt.europe_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="EUROPE Hotel">{lstExpenseLimitInt.europe_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="EUROPE OPE">{lstExpenseLimitInt.europe_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="MIDDLE EAST">MIDDLE EAST</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="MIDDLE EAST Food">{lstExpenseLimitInt.middleEast_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="MIDDLE EAST Hotel">{lstExpenseLimitInt.middleEast_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="MIDDLE EAST OPE">{lstExpenseLimitInt.middleEast_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="NORTH AMERICA">NORTH AMERICA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="NORTH AMERICA Food">{lstExpenseLimitInt.northAmerica_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="NORTH AMERICA Hotel">{lstExpenseLimitInt.northAmerica_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="NORTH AMERICA OPE">{lstExpenseLimitInt.northAmerica_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="OCEANIA">OCEANIA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="OCEANIA Food">{lstExpenseLimitInt.oceania_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="OCEANIA Hotel">{lstExpenseLimitInt.oceania_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="OCEANIA OPE">{lstExpenseLimitInt.oceania_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="REST OF SOUTH AMERICA">REST OF SOUTH AMERICA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="REST OF SOUTH AMERICA Food">{lstExpenseLimitInt.restOfSouthAmerica_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="REST OF SOUTH AMERICA Hotel">{lstExpenseLimitInt.restOfSouthAmerica_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="REST OF SOUTH AMERICA OPE">{lstExpenseLimitInt.restOfSouthAmerica_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="ROW">ROW</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="ROW Food">{lstExpenseLimitInt.row_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="ROW Hotel">{lstExpenseLimitInt.row_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="ROW OPE">{lstExpenseLimitInt.row_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="SAARC">SAARC</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="SAARC Food">{lstExpenseLimitInt.saarc_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="SAARC Hotel">{lstExpenseLimitInt.saarc_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="SAARC OPE">{lstExpenseLimitInt.saarc_OPE}</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="tableborder" data-label="Class">
+                    <div title="SOUTH EAST ASIA">SOUTH EAST ASIA</div>
+                  </td>
+                  <td class="tableborder" data-label="Food">
+                    <div title="SOUTH EAST ASIA Food">{lstExpenseLimitInt.southEastAsia_Food}</div>
+                  </td>
+                  <td class="tableborder" data-label="Hotel">
+                    <div title="SOUTH EAST ASIA Hotel">{lstExpenseLimitInt.southEastAsia_Hotel}</div>
+                  </td>
+                  <td class="tableborder" data-label="OPE">
+                    <div title="SOUTH EAST ASIA OPE">{lstExpenseLimitInt.southEastAsia_OPE}</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </template>
+      </lightning-layout-item>
+    </lightning-layout>
+  </lightning-card>
+</template>

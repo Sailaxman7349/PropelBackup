@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Open_Reason__c</fullName>
+    <label>Open Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No customer support</fullName>
+                <default>false</default>
+                <label>No customer support</label>
+            </value>
+            <value>
+                <fullName>No manpower available</fullName>
+                <default>false</default>
+                <label>No manpower available</label>
+            </value>
+            <value>
+                <fullName>No spare available</fullName>
+                <default>false</default>
+                <label>No spare available</label>
+            </value>
+            <value>
+                <fullName>Delay in spares supply</fullName>
+                <default>false</default>
+                <label>Delay in spares supply</label>
+            </value>
+            <value>
+                <fullName>Delay in support from Internal Department</fullName>
+                <default>false</default>
+                <label>Delay in support from Internal Department</label>
+            </value>
+            <value>
+                <fullName>Delay in support from Vendor</fullName>
+                <default>false</default>
+                <label>Delay in support from Vendor</label>
+            </value>
+            <value>
+                <fullName>Delay due to natural calamities</fullName>
+                <default>false</default>
+                <label>Delay due to natural calamities</label>
+            </value>
+            <value>
+                <fullName>Under Observation</fullName>
+                <default>false</default>
+                <label>Under Observation</label>
+            </value>
+            <value>
+                <fullName>Long Duration Job</fullName>
+                <default>false</default>
+                <label>Long Duration Job</label>
+            </value>
+            <value>
+                <fullName>Error in CRM App</fullName>
+                <default>false</default>
+                <label>Error in CRM App</label>
+            </value>
+            <value>
+                <fullName>Failed in ontime reach</fullName>
+                <default>false</default>
+                <label>Failed in ontime reach</label>
+            </value>
+            <value>
+                <fullName>Unskilled Service Engineer</fullName>
+                <default>false</default>
+                <label>Unskilled Service Engineer</label>
+            </value>
+            <value>
+                <fullName>Delay by Engineer to close in CRM</fullName>
+                <default>false</default>
+                <label>Delay by Engineer to close in CRM</label>
+            </value>
+            <value>
+                <fullName>Delay in FOC Spare Dispatch</fullName>
+                <default>false</default>
+                <label>Delay in FOC Spare Dispatch</label>
+            </value>
+            <value>
+                <fullName>Due to site accident not able to close the call</fullName>
+                <default>false</default>
+                <label>Due to site accident not able to close the call</label>
+            </value>
+            <value>
+                <fullName>Closed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Closed</label>
+            </value>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Open</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

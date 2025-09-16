@@ -1,0 +1,81 @@
+<template>
+  <lightning-card>
+    <div class="slds-p-around_medium">
+      <lightning-input
+        label="Material Code"
+        value={newMaterialCode}
+        onchange={handleMaterialCodeChange}
+        placeholder="Enter material code">
+      </lightning-input>
+
+      <template if:true={newMaterialCode}>
+        <p>Entered Material Code: {newMaterialCode}</p>
+      </template>
+
+      <lightning-button
+        label="Add Material Code"
+        onclick={addMaterialCode}
+        class="slds-m-top_small">
+      </lightning-button>
+
+      <template if:true={materialCodesList.length}>
+        <ul class="slds-list_dotted slds-m-top_small">
+          <template for:each={materialCodesList} for:item="code">
+            <li key={code} class="slds-list__item slds-m-bottom_small slds-grid slds-grid_align-spread">
+              <span>{code}</span>
+              <lightning-button
+                icon-name="utility:delete"
+                alternative-text="Remove"
+                class="slds-button_icon slds-button_icon-inverse"
+                onclick={removeMaterialCode}
+                data-id={code}
+                title="Remove">
+              </lightning-button>
+            </li>
+          </template>
+        </ul>
+      </template>
+
+      <lightning-dual-listbox
+        name="plants"
+        label="Plants"
+        source-label="Available Plants"
+        selected-label="Selected Plants"
+        options={plantOptions}
+        value={selectedPlants}
+        onchange={handlePlantsChange}>
+      </lightning-dual-listbox>
+
+      <lightning-dual-listbox
+        name="storageLocations"
+        label="Storage Locations"
+        source-label="Available Storage Locations"
+        selected-label="Selected Storage Locations"
+        options={storageLocationOptions}
+        value={selectedStorageLocations}
+        onchange={handleStorageLocationsChange}>
+      </lightning-dual-listbox>
+
+      <div class="slds-m-top_medium slds-text-align_center">
+        <lightning-button label="Fetch Details" onclick={fetchDetails} class="slds-m-top_small"></lightning-button>
+        <lightning-button label="Clear" onclick={clearAll} class="slds-m-left_medium"></lightning-button>
+      </div>
+
+      <template if:true={errorMessage}>
+        <div class="slds-text-color_error slds-m-top_medium slds-align_absolute-center">{errorMessage}</div>
+      </template>
+
+      <lightning-card if:true={showData} title="SAP Material Stock Details" class="table-class">
+        <template if:true={data}>
+          <lightning-datatable
+            key-field="MATNR"
+            data={data}
+            columns={columns}
+            hide-checkbox-column>
+          </lightning-datatable>
+        </template>
+      </lightning-card>
+
+    </div>
+  </lightning-card>
+</template>

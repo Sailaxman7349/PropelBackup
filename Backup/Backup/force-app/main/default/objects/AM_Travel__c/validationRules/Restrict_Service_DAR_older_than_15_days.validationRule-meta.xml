@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Service_DAR_older_than_15_days</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    RecordType.Name = &apos;Service&apos;, 
+    OR(
+        From_Date__c &lt;  DATETIMEVALUE(TODAY()-15), 
+        To_Date__c &lt; DATETIMEVALUE(TODAY()-15)
+    )
+)</errorConditionFormula>
+    <errorMessage>DAR cannot be created if it is more than 15 days ago</errorMessage>
+</ValidationRule>

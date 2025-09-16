@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant_Stage__c</fullName>
+    <label>Plant Stage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aggregates crushing 3 stage</fullName>
+                <default>false</default>
+                <label>Aggregates crushing 3 stage</label>
+            </value>
+            <value>
+                <fullName>Aggregates crushing 2 stage</fullName>
+                <default>false</default>
+                <label>Aggregates crushing 2 stage</label>
+            </value>
+            <value>
+                <fullName>Soling crushing 1 stage</fullName>
+                <default>false</default>
+                <label>Soling crushing 1 stage</label>
+            </value>
+            <value>
+                <fullName>WMM crushing 2 stage</fullName>
+                <default>false</default>
+                <label>WMM crushing 2 stage</label>
+            </value>
+            <value>
+                <fullName>GSB Crushing 2 stage</fullName>
+                <default>false</default>
+                <label>GSB Crushing 2 stage</label>
+            </value>
+            <value>
+                <fullName>40MM crushing 2 stage</fullName>
+                <default>false</default>
+                <label>40MM crushing 2 stage</label>
+            </value>
+            <value>
+                <fullName>20MM Crushing 2 stage</fullName>
+                <default>false</default>
+                <label>20MM Crushing 2 stage</label>
+            </value>
+            <value>
+                <fullName>Dry sand 3 stage</fullName>
+                <default>false</default>
+                <label>Dry sand 3 stage</label>
+            </value>
+            <value>
+                <fullName>Washing sand 3 stage</fullName>
+                <default>false</default>
+                <label>Washing sand 3 stage</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

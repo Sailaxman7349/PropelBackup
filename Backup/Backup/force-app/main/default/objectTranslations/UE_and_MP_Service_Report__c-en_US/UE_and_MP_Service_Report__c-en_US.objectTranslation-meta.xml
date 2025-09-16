@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Equipment Service Report</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Equipment Service Reports</value>
+    </caseValues>
+    <layouts>
+        <layout>AVC &amp; Sand Master -Interlocking</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Cone - QM &amp; PM</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Liner Details --></label>
+            <section>Liner Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Cone- AVC &amp; Sand Master</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Liner Details --></label>
+            <section>Liner Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Ecowash</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Water Pump Motor Details --></label>
+            <section>Water Pump Motor Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Feeder</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Deck Details --></label>
+            <section>Deck Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+        <sections>
+            <label><!-- Unbalanced Motor Details --></label>
+            <section>Unbalanced Motor Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Jaw Crusher</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Liner Details --></label>
+            <section>Liner Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Prowash</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Water Pump Motor Details --></label>
+            <section>Water Pump Motor Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>QM &amp; PM - Interlocking</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Sand Washer</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Liner Details --></label>
+            <section>Liner Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+        <sections>
+            <label><!-- Water Pump Motor Details --></label>
+            <section>Water Pump Motor Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Screen-1</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Deck Details --></label>
+            <section>Deck Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+        <sections>
+            <label><!-- Unbalanced/Motor Details --></label>
+            <section>Unbalanced/Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Water Pump Motor Details --></label>
+            <section>Water Pump Motor Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>UE and MP Service Report Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>VSI</layout>
+        <sections>
+            <label><!-- Additional Details --></label>
+            <section>Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Details --></label>
+            <section>Equipment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Equipment Parameters --></label>
+            <section>Equipment Parameters</section>
+        </sections>
+        <sections>
+            <label><!-- Liner Details --></label>
+            <section>Liner Details</section>
+        </sections>
+        <sections>
+            <label><!-- Motor Details --></label>
+            <section>Motor Details</section>
+        </sections>
+        <sections>
+            <label><!-- Parameter --></label>
+            <section>Parameter</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Edit Machine Detail --></label>
+        <name>Edit_Machine_Detail</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- AVC &amp; Sand Master-Interlocking --></label>
+        <name>AVC_Sand_Master_Interlocking</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- CONE - QM &amp; PM --></label>
+        <name>CONE_QM_PM</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Cone- AVC &amp; Sand Master --></label>
+        <name>Cone_AVC_Sand_Master</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Ecowash --></label>
+        <name>Ecowash</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Feeder --></label>
+        <name>Feeder</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Jaw Crusher --></label>
+        <name>Jaw_Crusher</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Prowash --></label>
+        <name>Prowash</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- QM &amp; PM - Interlocking --></label>
+        <name>QM_PM_Interlocking</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Sand Washer --></label>
+        <name>Sand_Washer</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Screen-1 --></label>
+        <name>Screen_1</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- VSI --></label>
+        <name>VSI</name>
+    </recordTypes>
+    <startsWith>Vowel</startsWith>
+</CustomObjectTranslation>

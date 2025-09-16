@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Type__c</fullName>
+    <label>Product Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Feeders</fullName>
+                <default>false</default>
+                <label>Feeders</label>
+            </value>
+            <value>
+                <fullName>Crushers</fullName>
+                <default>false</default>
+                <label>Crushers</label>
+            </value>
+            <value>
+                <fullName>Impactors</fullName>
+                <default>false</default>
+                <label>Impactors</label>
+            </value>
+            <value>
+                <fullName>Screens</fullName>
+                <default>false</default>
+                <label>Screens</label>
+            </value>
+            <value>
+                <fullName>Washing System</fullName>
+                <default>false</default>
+                <label>Washing System</label>
+            </value>
+            <value>
+                <fullName>Classifiers</fullName>
+                <default>false</default>
+                <label>Classifiers</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Model --></label>
+    <name>Model__c</name>
+    <picklistValues>
+        <masterLabel>Skid Mounted</masterLabel>
+        <translation><!-- Skid Mounted --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stationary</masterLabel>
+        <translation><!-- Stationary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Track</masterLabel>
+        <translation><!-- Track --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wheel or Profast</masterLabel>
+        <translation><!-- Wheel or Profast --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

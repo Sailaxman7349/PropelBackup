@@ -1,0 +1,80 @@
+<apex:page Controller="AM_WrcVfController" renderAs="pdf" standardStylesheets="false" applyHtmlTag="false" applyBodyTag="false" showHeader="false">
+    <html>
+    <head>
+        <style type="text/css" media="print">
+            @page {
+                size: A4;
+                margin: 0.5cm; /* Added more margin for better separation */
+                margin-top: 3cm;
+                border: 2px solid black;
+                @top-center {
+                    content: element(header);
+                }
+                @bottom-center {
+                    content: element(footer);
+                }
+                @bottom-right {
+                    font-family: Arial Unicode MS;
+                    font-size: 6pt;
+                    content: " ";
+                }
+            }
+            div.header {
+                padding: 2px;
+                position: running(header);
+            }
+            div.body {
+                padding: 4px;
+            }
+            div.footer {
+                display: block;
+                padding: 5px;
+                position: running(footer);
+            }     
+            .pagenumber:before {
+                content: counter(page);
+            }
+            .pagecount:before {
+                content: counter(pages);
+            }
+            .container {
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+            .table-container {
+                font-weight: lighter;
+                font-family: verdana;
+                font-size: 9px;
+                border: 1px solid black;
+                width: 100%;        
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .content {
+                flex: 1;
+                padding-bottom: 50px; /* Adjust this value to match the height of your footer */
+            }    
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <c:AM_svrHeader headerName="WARRANTY REGISTRATION CERTIFICATE" />
+        </div>
+        <div class="body">
+            <apex:repeat value="{!allWrcPages}" var="wrapper">
+                <c:AM_WrcBody wrc="{!wrapper.wrcRecord}" checkpointRecords="{!wrapper.checkpointsDetails}" imageURL="{!imageURL}" equipmentName="{!wrapper.equipmentName}" traineeDetails="{!traineeDetails}"/>
+                
+                <apex:outputPanel rendered="{!NOT(wrapper.isLast)}">
+                    <div class="page-break"></div>
+                </apex:outputPanel>
+            </apex:repeat>
+        </div>
+        <div class="footer">
+            <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+        </div>
+        
+    </body>
+    </html>
+</apex:page>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Invalid_Status_Transitions</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(
+            ISPICKVAL(Status, &apos;Needs Review&apos;),
+            ISPICKVAL(Status, &apos;Pending for Technical Approval&apos;),            
+            ISPICKVAL(Status, &apos;Technical Approved&apos;),
+            ISPICKVAL(Status, &apos;Technical Rejected&apos;),
+            ISPICKVAL(Status, &apos;Pending Discount Approval&apos;),
+            ISPICKVAL(Status, &apos;Discount Approved&apos;),
+            ISPICKVAL(Status, &apos;Discount Rejected&apos;)
+        )</errorConditionFormula>
+    <errorMessage>Invalid status transition. Please check your status update</errorMessage>
+</ValidationRule>

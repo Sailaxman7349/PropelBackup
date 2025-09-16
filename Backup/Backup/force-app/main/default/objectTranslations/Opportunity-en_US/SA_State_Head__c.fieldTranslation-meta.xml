@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- SA State Head --></label>
+    <name>SA_State_Head__c</name>
+    <relationshipLabel><!-- Opportunities (SA State Head) --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>DAR</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>DARs</value>
+    </caseValues>
+    <layouts>
+        <layout>Service Layout</layout>
+        <sections>
+            <label><!-- Address Information --></label>
+            <section>Address Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Travel Information --></label>
+            <section>Travel Information</section>
+        </sections>
+        <sections>
+            <label><!-- Travel Outcome --></label>
+            <section>Travel Outcome</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Travel Layout</layout>
+        <sections>
+            <label><!-- Address Information --></label>
+            <section>Address Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Travel Information --></label>
+            <section>Travel Information</section>
+        </sections>
+        <sections>
+            <label><!-- Travel Outcome --></label>
+            <section>Travel Outcome</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Sales --></label>
+        <name>Sales</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Service --></label>
+        <name>Service</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Currency should be INR for Domestic Travel --></errorMessage>
+        <name>Currency_Validation_for_India</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Currency should be USD for International Travel --></errorMessage>
+        <name>Currency_Validation_for_Other_Countries</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- To Date must be after From Date --></errorMessage>
+        <name>From_date_To_date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- To Date must be after From Date --></errorMessage>
+        <name>Future_DAR_From_date_To_date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Future DAR To date can&apos;t be different --></errorMessage>
+        <name>Future_DAR_Same_Date_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please fill all the fields before close the DAR --></errorMessage>
+        <name>If_Status_is_closed_all_should_be_filled</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please fill all the fields before save the record --></errorMessage>
+        <name>If_Status_is_future_all_should_be_filled</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- DAR cannot be created if it is more than 15 days ago --></errorMessage>
+        <name>Restrict_Service_DAR_older_than_15_days</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- From date and To date can&apos;t be different. --></errorMessage>
+        <name>Same_day_validation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- New --></label>
+        <name>New</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_DAR --></label>
+        <name>New_DAR</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_DAR_From_Account --></label>
+        <name>New_DAR_From_Account</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_DAR_From_Lead --></label>
+        <name>New_DAR_From_Lead</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_DAR_From_Opportunity --></label>
+        <name>New_DAR_From_Opportunity</name>
+    </webLinks>
+</CustomObjectTranslation>

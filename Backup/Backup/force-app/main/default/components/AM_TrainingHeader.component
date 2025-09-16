@@ -1,0 +1,27 @@
+<apex:component controller="AM_TrainingPDFExtension" >
+    <apex:attribute name="Case" type="Case" description="Case Record" required="true"/>
+    <table style="font-weight: lighter; font-family: verdana; font-size: 9px; border: 1px solid black; width: 100%;margin-bottom:0px">
+        <tr>
+            <td style="text-align: left; vertical-align: top; padding-top: 10px;">
+                <img src="{!URLFOR($Resource.BusinessLogo)}" title="logo" width="150" height="80" align="left" />
+                <br/> <br/> 
+            </td>
+            <td style="text-align: center; ">
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px; margin-bottom: 0;">
+                    <apex:outputText value="{!$Label.Propel_Name}" /> <br/> 
+                </p>
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px; margin-bottom: 0;">
+                    <apex:outputText value="{!$Label.FIELD_TRAINING_REPORT}" /><br/> 
+                </p>
+            </td>
+            <td style="text-align: right; vertical-align: top; padding-top: 20px;">
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px; margin-bottom: 0;">
+                    <apex:outputText value="{!$Label.TYPE_OF_PLANT}" /><br/> 
+                </p>
+                <p style="font-weight: bolder; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!Case.Scope_of_the_Plant__c} <br/> 
+                </p>
+            </td>
+        </tr>
+    </table>
+</apex:component>

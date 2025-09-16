@@ -1,0 +1,28 @@
+:host {
+    display: block;
+    overflow-x: auto;
+}
+.button-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px; /* Add padding to adjust the position */
+}
+.slds-text-color_error {
+    color: red;
+}
+.desktop-width {
+    width: 35%;
+}
+
+/* Override for mobile screens */
+@media screen and (max-width: 767px) {
+    .desktop-width {
+        width: 100%;
+    }
+}
+
+.hide-button .slds-button {
+    display: none !important;
+    opacity: 0; 
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mode_of_Transport_c__c</fullName>
+    <label>Mode of Transport</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Road</fullName>
+                <default>false</default>
+                <label>Road</label>
+            </value>
+            <value>
+                <fullName>AIR</fullName>
+                <default>false</default>
+                <label>AIR</label>
+            </value>
+            <value>
+                <fullName>SV(SEPARATE VEHICLE)</fullName>
+                <default>false</default>
+                <label>SV(SEPARATE VEHICLE)</label>
+            </value>
+            <value>
+                <fullName>Dealer</fullName>
+                <default>false</default>
+                <label>Dealer</label>
+            </value>
+            <value>
+                <fullName>ARC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>ARC</label>
+            </value>
+            <value>
+                <fullName>Courier</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Courier</label>
+            </value>
+            <value>
+                <fullName>MSS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MSS</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>SRS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SRS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

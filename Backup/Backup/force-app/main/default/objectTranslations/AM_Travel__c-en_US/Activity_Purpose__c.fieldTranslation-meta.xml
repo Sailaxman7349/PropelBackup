@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Activity Purpose --></label>
+    <name>Activity_Purpose__c</name>
+    <picklistValues>
+        <masterLabel>Advance Collection</masterLabel>
+        <translation><!-- Advance Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>After Sales Support</masterLabel>
+        <translation><!-- After Sales Support --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appointment Made</masterLabel>
+        <translation><!-- Appointment Made --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cold Call(Call)</masterLabel>
+        <translation><!-- Cold Call(Call) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cold Call(Visit)</masterLabel>
+        <translation><!-- Cold Call(Visit) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Discussion</masterLabel>
+        <translation><!-- Commercial Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commissioning Verification</masterLabel>
+        <translation><!-- Commissioning Verification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Company Duty</masterLabel>
+        <translation><!-- Company Duty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Courtesy Visit</masterLabel>
+        <translation><!-- Courtesy Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Complaints Visit</masterLabel>
+        <translation><!-- Customer Complaints Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Dis-satisfaction</masterLabel>
+        <translation><!-- Customer Dis-satisfaction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Discussion</masterLabel>
+        <translation><!-- Customer Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Family Function</masterLabel>
+        <translation><!-- Customer Family Function --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer HO Visit</masterLabel>
+        <translation><!-- Customer HO Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO Follow-up</masterLabel>
+        <translation><!-- DO Follow-up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Collection</masterLabel>
+        <translation><!-- Data Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Collection - Entity</masterLabel>
+        <translation><!-- Data Collection - Entity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Demo</masterLabel>
+        <translation><!-- Demo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enquiry Register</masterLabel>
+        <translation><!-- Enquiry Register --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enquiry Visit</masterLabel>
+        <translation><!-- Enquiry Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Erection Issue</masterLabel>
+        <translation><!-- Erection Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Event Participation</masterLabel>
+        <translation><!-- Event Participation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exclusive Courtesy Visit</masterLabel>
+        <translation><!-- Exclusive Courtesy Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow-up</masterLabel>
+        <translation><!-- Follow-up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Discussion</masterLabel>
+        <translation><!-- General Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gift Issuance</masterLabel>
+        <translation><!-- Gift Issuance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gift Issuance - Entity</masterLabel>
+        <translation><!-- Gift Issuance - Entity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Lead</masterLabel>
+        <translation><!-- HO Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Visit</masterLabel>
+        <translation><!-- HO Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Visit with Customer</masterLabel>
+        <translation><!-- HO Visit with Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO visit with the Customer</masterLabel>
+        <translation><!-- HO visit with the Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Head Office Meeting</masterLabel>
+        <translation><!-- Head Office Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installation Status Checking</masterLabel>
+        <translation><!-- Installation Status Checking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Team Meeting</masterLabel>
+        <translation><!-- Internal Team Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Layout Discussion</masterLabel>
+        <translation><!-- Layout Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leave</masterLabel>
+        <translation><!-- Leave --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing</masterLabel>
+        <translation><!-- Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting</masterLabel>
+        <translation><!-- Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting With Customer</masterLabel>
+        <translation><!-- Meeting With Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negotiation Visit</masterLabel>
+        <translation><!-- Negotiation Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Offer Discussion</masterLabel>
+        <translation><!-- Offer Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Lost Collection</masterLabel>
+        <translation><!-- Order Lost Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Lost Discussion</masterLabel>
+        <translation><!-- Order Lost Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PI Discussion</masterLabel>
+        <translation><!-- PI Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PIS Collection</masterLabel>
+        <translation><!-- PIS Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PO Collection</masterLabel>
+        <translation><!-- PO Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant Inauguration</masterLabel>
+        <translation><!-- Plant Inauguration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Project Status Checking</masterLabel>
+        <translation><!-- Project Status Checking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ring Fencing Visit</masterLabel>
+        <translation><!-- Ring Fencing Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Issue</masterLabel>
+        <translation><!-- Service Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Site Visit Taken</masterLabel>
+        <translation><!-- Site Visit Taken --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spares Issue</masterLabel>
+        <translation><!-- Spares Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Technical Discussion</masterLabel>
+        <translation><!-- Technical Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tele calling Follow ups</masterLabel>
+        <translation><!-- Tele calling Follow ups --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Training the Juniors</masterLabel>
+        <translation><!-- Training the Juniors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virtual Meeting</masterLabel>
+        <translation><!-- Virtual Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Week Off</masterLabel>
+        <translation><!-- Week Off --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

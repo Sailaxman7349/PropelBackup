@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_HOD_List_View</fullName>
+    <columns>NAME</columns>
+    <columns>Period__c</columns>
+    <columns>AM_Claim_Age__c</columns>
+    <columns>Service_Approval_Status__c</columns>
+    <columns>From_Date__c</columns>
+    <columns>To_Date__c</columns>
+    <columns>Total_Claim_Amount__c</columns>
+    <columns>AM_Submitter_s_Manager__c</columns>
+    <columns>AM_Submitter_s_State__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>AM_Claim__c.Service</value>
+    </filters>
+    <filters>
+        <field>Service_Approval_Status__c</field>
+        <operation>equals</operation>
+        <value>Manager Approval</value>
+    </filters>
+    <filters>
+        <field>HOD_Approval_Required__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Service HOD List View</label>
+    <sharedTo>
+        <role>HEAD_OF_DEPARTMENT_SERVICE</role>
+    </sharedTo>
+</ListView>

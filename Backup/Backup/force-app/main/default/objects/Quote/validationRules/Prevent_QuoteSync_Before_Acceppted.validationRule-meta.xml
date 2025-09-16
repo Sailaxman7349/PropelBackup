@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_QuoteSync_Before_Acceppted</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISPICKVAL(Status, &quot;Accepted&quot;)),
+    IsSyncing
+)</errorConditionFormula>
+    <errorMessage>Syncing can only be initiated when the status is &apos;Accepted</errorMessage>
+</ValidationRule>

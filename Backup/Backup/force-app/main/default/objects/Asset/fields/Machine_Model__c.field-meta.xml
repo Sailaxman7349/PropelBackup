@@ -1,0 +1,2124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Machine_Model__c</fullName>
+    <label>Machine Model</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Machine_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AVJ811</fullName>
+                <default>false</default>
+                <label>AVJ811</label>
+            </value>
+            <value>
+                <fullName>AVJ811 V2.0</fullName>
+                <default>false</default>
+                <label>AVJ811 V2.0</label>
+            </value>
+            <value>
+                <fullName>AVJ811 V2 HYD</fullName>
+                <default>false</default>
+                <label>AVJ811 V2 HYD</label>
+            </value>
+            <value>
+                <fullName>AVJ811 SPL HYD</fullName>
+                <default>false</default>
+                <label>AVJ811 SPL HYD</label>
+            </value>
+            <value>
+                <fullName>AVJ709</fullName>
+                <default>false</default>
+                <label>AVJ709</label>
+            </value>
+            <value>
+                <fullName>AVJ912</fullName>
+                <default>false</default>
+                <label>AVJ912</label>
+            </value>
+            <value>
+                <fullName>AVJ811 SPL</fullName>
+                <default>false</default>
+                <label>AVJ811 SPL</label>
+            </value>
+            <value>
+                <fullName>AVJ1214</fullName>
+                <default>false</default>
+                <label>AVJ1214</label>
+            </value>
+            <value>
+                <fullName>AVJ508</fullName>
+                <default>false</default>
+                <label>AVJ508</label>
+            </value>
+            <value>
+                <fullName>AVJ912 HYD</fullName>
+                <default>false</default>
+                <label>AVJ912 HYD</label>
+            </value>
+            <value>
+                <fullName>AVC250</fullName>
+                <default>false</default>
+                <label>AVC250</label>
+            </value>
+            <value>
+                <fullName>SM250</fullName>
+                <default>false</default>
+                <label>SM250</label>
+            </value>
+            <value>
+                <fullName>SM200</fullName>
+                <default>false</default>
+                <label>SM200</label>
+            </value>
+            <value>
+                <fullName>SM200 EU</fullName>
+                <default>false</default>
+                <label>SM200 EU</label>
+            </value>
+            <value>
+                <fullName>AVC220</fullName>
+                <default>false</default>
+                <label>AVC220</label>
+            </value>
+            <value>
+                <fullName>SM150</fullName>
+                <default>false</default>
+                <label>SM150</label>
+            </value>
+            <value>
+                <fullName>AVC160</fullName>
+                <default>false</default>
+                <label>AVC160</label>
+            </value>
+            <value>
+                <fullName>SM100</fullName>
+                <default>false</default>
+                <label>SM100</label>
+            </value>
+            <value>
+                <fullName>AVC125</fullName>
+                <default>false</default>
+                <label>AVC125</label>
+            </value>
+            <value>
+                <fullName>AVC350</fullName>
+                <default>false</default>
+                <label>AVC350</label>
+            </value>
+            <value>
+                <fullName>AVCG600</fullName>
+                <default>false</default>
+                <label>AVCG600</label>
+            </value>
+            <value>
+                <fullName>AVCG350</fullName>
+                <default>false</default>
+                <label>AVCG350</label>
+            </value>
+            <value>
+                <fullName>SM320</fullName>
+                <default>false</default>
+                <label>SM320</label>
+            </value>
+            <value>
+                <fullName>QM350</fullName>
+                <default>false</default>
+                <label>QM350</label>
+            </value>
+            <value>
+                <fullName>QM350 ST40</fullName>
+                <default>false</default>
+                <label>QM350 ST40</label>
+            </value>
+            <value>
+                <fullName>QM 250 ST40</fullName>
+                <default>false</default>
+                <label>QM 250 ST40</label>
+            </value>
+            <value>
+                <fullName>SQM230</fullName>
+                <default>false</default>
+                <label>SQM230</label>
+            </value>
+            <value>
+                <fullName>SQM320</fullName>
+                <default>false</default>
+                <label>SQM320</label>
+            </value>
+            <value>
+                <fullName>AVVI55</fullName>
+                <default>false</default>
+                <label>AVVI55</label>
+            </value>
+            <value>
+                <fullName>AVVI55 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI55 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI55 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI55 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI75</fullName>
+                <default>false</default>
+                <label>AVVI75</label>
+            </value>
+            <value>
+                <fullName>AVVI75 4P</fullName>
+                <default>false</default>
+                <label>AVVI75 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI75 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI75 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI75 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI75 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI100</fullName>
+                <default>false</default>
+                <label>AVVI100</label>
+            </value>
+            <value>
+                <fullName>AVVI100 4P</fullName>
+                <default>false</default>
+                <label>AVVI100 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI100 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI100 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI100 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI100 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI150</fullName>
+                <default>false</default>
+                <label>AVVI150</label>
+            </value>
+            <value>
+                <fullName>AVVI150 4P</fullName>
+                <default>false</default>
+                <label>AVVI150 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI150 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI150 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI150 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI150 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI200</fullName>
+                <default>false</default>
+                <label>AVVI200</label>
+            </value>
+            <value>
+                <fullName>AVVI200 4P</fullName>
+                <default>false</default>
+                <label>AVVI200 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 5P</fullName>
+                <default>false</default>
+                <label>AVVI200 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 RL 3P</fullName>
+                <default>false</default>
+                <label>AVVI200 RL 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 RL 4P</fullName>
+                <default>false</default>
+                <label>AVVI200 RL 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 RL 5P</fullName>
+                <default>false</default>
+                <label>AVVI200 RL 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI200 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI200 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI200 WA 5P</fullName>
+                <default>false</default>
+                <label>AVVI200 WA 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 3P</fullName>
+                <default>false</default>
+                <label>AVVI250 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 4P</fullName>
+                <default>false</default>
+                <label>AVVI250 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 5P</fullName>
+                <default>false</default>
+                <label>AVVI250 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 3P AS</fullName>
+                <default>false</default>
+                <label>AVVI250 3P AS</label>
+            </value>
+            <value>
+                <fullName>AVVI250 5P AS</fullName>
+                <default>false</default>
+                <label>AVVI250 5P AS</label>
+            </value>
+            <value>
+                <fullName>AVVI250 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI250 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI250 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 WA 5P</fullName>
+                <default>false</default>
+                <label>AVVI250 WA 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI250 RL 5P</fullName>
+                <default>false</default>
+                <label>AVVI250 RL 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI300</fullName>
+                <default>false</default>
+                <label>AVVI300</label>
+            </value>
+            <value>
+                <fullName>AVVI300 4P</fullName>
+                <default>false</default>
+                <label>AVVI300 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI300 5P</fullName>
+                <default>false</default>
+                <label>AVVI300 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI300 4P RL</fullName>
+                <default>false</default>
+                <label>AVVI300 4P RL</label>
+            </value>
+            <value>
+                <fullName>AVVI300 RL</fullName>
+                <default>false</default>
+                <label>AVVI300 RL</label>
+            </value>
+            <value>
+                <fullName>AVVI300WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI300WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI300 WA 5P</fullName>
+                <default>false</default>
+                <label>AVVI300 WA 5P</label>
+            </value>
+            <value>
+                <fullName>AVVI500 4P</fullName>
+                <default>false</default>
+                <label>AVVI500 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI500 3P</fullName>
+                <default>false</default>
+                <label>AVVI500 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI500 WA 3P</fullName>
+                <default>false</default>
+                <label>AVVI500 WA 3P</label>
+            </value>
+            <value>
+                <fullName>AVVI500 WA 4P</fullName>
+                <default>false</default>
+                <label>AVVI500 WA 4P</label>
+            </value>
+            <value>
+                <fullName>AVVI500 WA 5P</fullName>
+                <default>false</default>
+                <label>AVVI500 WA 5P</label>
+            </value>
+            <value>
+                <fullName>MVS1540 2D</fullName>
+                <default>false</default>
+                <label>MVS1540 2D</label>
+            </value>
+            <value>
+                <fullName>MVS1540 2D WS</fullName>
+                <default>false</default>
+                <label>MVS1540 2D WS</label>
+            </value>
+            <value>
+                <fullName>MVS1540 3D</fullName>
+                <default>false</default>
+                <label>MVS1540 3D</label>
+            </value>
+            <value>
+                <fullName>MVS1540 3D WS</fullName>
+                <default>false</default>
+                <label>MVS1540 3D WS</label>
+            </value>
+            <value>
+                <fullName>MVS1540 3D V2.0 WS</fullName>
+                <default>false</default>
+                <label>MVS1540 3D V2.0 WS</label>
+            </value>
+            <value>
+                <fullName>MVS1540 4D</fullName>
+                <default>false</default>
+                <label>MVS1540 4D</label>
+            </value>
+            <value>
+                <fullName>MVS1845 2D</fullName>
+                <default>false</default>
+                <label>MVS1845 2D</label>
+            </value>
+            <value>
+                <fullName>MVS1845 3D</fullName>
+                <default>false</default>
+                <label>MVS1845 3D</label>
+            </value>
+            <value>
+                <fullName>MVS1845 4D</fullName>
+                <default>false</default>
+                <label>MVS1845 4D</label>
+            </value>
+            <value>
+                <fullName>MVS2060 2D</fullName>
+                <default>false</default>
+                <label>MVS2060 2D</label>
+            </value>
+            <value>
+                <fullName>MVS2060 3D</fullName>
+                <default>false</default>
+                <label>MVS2060 3D</label>
+            </value>
+            <value>
+                <fullName>MVS2060 4D</fullName>
+                <default>false</default>
+                <label>MVS2060 4D</label>
+            </value>
+            <value>
+                <fullName>MVS2060 4D V2 WS</fullName>
+                <default>false</default>
+                <label>MVS2060 4D V2 WS</label>
+            </value>
+            <value>
+                <fullName>MVS2561 4D</fullName>
+                <default>false</default>
+                <label>MVS2561 4D</label>
+            </value>
+            <value>
+                <fullName>MVS2561 4D WS</fullName>
+                <default>false</default>
+                <label>MVS2561 4D WS</label>
+            </value>
+            <value>
+                <fullName>MVS2060 3D WS</fullName>
+                <default>false</default>
+                <label>MVS2060 3D WS</label>
+            </value>
+            <value>
+                <fullName>MVS2060 4D WS</fullName>
+                <default>false</default>
+                <label>MVS2060 4D WS</label>
+            </value>
+            <value>
+                <fullName>MVS2060 3D HF</fullName>
+                <default>false</default>
+                <label>MVS2060 3D HF</label>
+            </value>
+            <value>
+                <fullName>MVS1845 4D WS</fullName>
+                <default>false</default>
+                <label>MVS1845 4D WS</label>
+            </value>
+            <value>
+                <fullName>MVS2060 3D PS</fullName>
+                <default>false</default>
+                <label>MVS2060 3D PS</label>
+            </value>
+            <value>
+                <fullName>MVS2561 3D</fullName>
+                <default>false</default>
+                <label>MVS2561 3D</label>
+            </value>
+            <value>
+                <fullName>MVS1860 4D</fullName>
+                <default>false</default>
+                <label>MVS1860 4D</label>
+            </value>
+            <value>
+                <fullName>MVS1861 4D</fullName>
+                <default>false</default>
+                <label>MVS1861 4D</label>
+            </value>
+            <value>
+                <fullName>MVS1561 3D</fullName>
+                <default>false</default>
+                <label>MVS1561 3D</label>
+            </value>
+            <value>
+                <fullName>MVS1850 1D</fullName>
+                <default>false</default>
+                <label>MVS1850 1D</label>
+            </value>
+            <value>
+                <fullName>MVS2060 3D HFS</fullName>
+                <default>false</default>
+                <label>MVS2060 3D HFS</label>
+            </value>
+            <value>
+                <fullName>MVS1837 2D</fullName>
+                <default>false</default>
+                <label>MVS1837 2D</label>
+            </value>
+            <value>
+                <fullName>PSS1550</fullName>
+                <default>false</default>
+                <label>PSS1550</label>
+            </value>
+            <value>
+                <fullName>AVGF1142 HL</fullName>
+                <default>false</default>
+                <label>AVGF1142 HL</label>
+            </value>
+            <value>
+                <fullName>AVGF1142 5D</fullName>
+                <default>false</default>
+                <label>AVGF1142 5D</label>
+            </value>
+            <value>
+                <fullName>AVGS1125</fullName>
+                <default>false</default>
+                <label>AVGS1125</label>
+            </value>
+            <value>
+                <fullName>AVGS925</fullName>
+                <default>false</default>
+                <label>AVGS925</label>
+            </value>
+            <value>
+                <fullName>AVGS1325</fullName>
+                <default>false</default>
+                <label>AVGS1325</label>
+            </value>
+            <value>
+                <fullName>AVGS1630</fullName>
+                <default>false</default>
+                <label>AVGS1630</label>
+            </value>
+            <value>
+                <fullName>AVGF1348</fullName>
+                <default>false</default>
+                <label>AVGF1348</label>
+            </value>
+            <value>
+                <fullName>AVGF1136</fullName>
+                <default>false</default>
+                <label>AVGF1136</label>
+            </value>
+            <value>
+                <fullName>AVGF1340</fullName>
+                <default>false</default>
+                <label>AVGF1340</label>
+            </value>
+            <value>
+                <fullName>AVGF1353</fullName>
+                <default>false</default>
+                <label>AVGF1353</label>
+            </value>
+            <value>
+                <fullName>AVGF1353 5D</fullName>
+                <default>false</default>
+                <label>AVGF1353 5D</label>
+            </value>
+            <value>
+                <fullName>AVF1650</fullName>
+                <default>false</default>
+                <label>AVF1650</label>
+            </value>
+            <value>
+                <fullName>AVGF1661</fullName>
+                <default>false</default>
+                <label>AVGF1661</label>
+            </value>
+            <value>
+                <fullName>AVGF1661 5D</fullName>
+                <default>false</default>
+                <label>AVGF1661 5D</label>
+            </value>
+            <value>
+                <fullName>AVGF1344</fullName>
+                <default>false</default>
+                <label>AVGF1344</label>
+            </value>
+            <value>
+                <fullName>AVGF1344 5D</fullName>
+                <default>false</default>
+                <label>AVGF1344 5D</label>
+            </value>
+            <value>
+                <fullName>AVGF930</fullName>
+                <default>false</default>
+                <label>AVGF930</label>
+            </value>
+            <value>
+                <fullName>AVGF940</fullName>
+                <default>false</default>
+                <label>AVGF940</label>
+            </value>
+            <value>
+                <fullName>PW100 RV V2</fullName>
+                <default>false</default>
+                <label>PW100 RV V2</label>
+            </value>
+            <value>
+                <fullName>PW150 RV V2</fullName>
+                <default>false</default>
+                <label>PW150 RV V2</label>
+            </value>
+            <value>
+                <fullName>PW200 RV V2</fullName>
+                <default>false</default>
+                <label>PW200 RV V2</label>
+            </value>
+            <value>
+                <fullName>PW250 RV V2</fullName>
+                <default>false</default>
+                <label>PW250 RV V2</label>
+            </value>
+            <value>
+                <fullName>PW100 V2</fullName>
+                <default>false</default>
+                <label>PW100 V2</label>
+            </value>
+            <value>
+                <fullName>DCPW100</fullName>
+                <default>false</default>
+                <label>DCPW100</label>
+            </value>
+            <value>
+                <fullName>PW150 V2</fullName>
+                <default>false</default>
+                <label>PW150 V2</label>
+            </value>
+            <value>
+                <fullName>PW200 V2</fullName>
+                <default>false</default>
+                <label>PW200 V2</label>
+            </value>
+            <value>
+                <fullName>PW250 V2</fullName>
+                <default>false</default>
+                <label>PW250 V2</label>
+            </value>
+            <value>
+                <fullName>PW250 SPL</fullName>
+                <default>false</default>
+                <label>PW250 SPL</label>
+            </value>
+            <value>
+                <fullName>DPW250</fullName>
+                <default>false</default>
+                <label>DPW250</label>
+            </value>
+            <value>
+                <fullName>DPW250 SPL</fullName>
+                <default>false</default>
+                <label>DPW250 SPL</label>
+            </value>
+            <value>
+                <fullName>AVAC100</fullName>
+                <default>false</default>
+                <label>AVAC100</label>
+            </value>
+            <value>
+                <fullName>AVAC150</fullName>
+                <default>false</default>
+                <label>AVAC150</label>
+            </value>
+            <value>
+                <fullName>AVAC200</fullName>
+                <default>false</default>
+                <label>AVAC200</label>
+            </value>
+            <value>
+                <fullName>AVAC200 DUAL</fullName>
+                <default>false</default>
+                <label>AVAC200 DUAL</label>
+            </value>
+            <value>
+                <fullName>EW100</fullName>
+                <default>false</default>
+                <label>EW100</label>
+            </value>
+            <value>
+                <fullName>EW150</fullName>
+                <default>false</default>
+                <label>EW150</label>
+            </value>
+            <value>
+                <fullName>EW200</fullName>
+                <default>false</default>
+                <label>EW200</label>
+            </value>
+            <value>
+                <fullName>SW75</fullName>
+                <default>false</default>
+                <label>SW75</label>
+            </value>
+            <value>
+                <fullName>SW100</fullName>
+                <default>false</default>
+                <label>SW100</label>
+            </value>
+            <value>
+                <fullName>DSW100</fullName>
+                <default>false</default>
+                <label>DSW100</label>
+            </value>
+            <value>
+                <fullName>SW150</fullName>
+                <default>false</default>
+                <label>SW150</label>
+            </value>
+            <value>
+                <fullName>SW200</fullName>
+                <default>false</default>
+                <label>SW200</label>
+            </value>
+            <value>
+                <fullName>HC100</fullName>
+                <default>false</default>
+                <label>HC100</label>
+            </value>
+            <value>
+                <fullName>DW75</fullName>
+                <default>false</default>
+                <label>DW75</label>
+            </value>
+            <value>
+                <fullName>DW100</fullName>
+                <default>false</default>
+                <label>DW100</label>
+            </value>
+            <value>
+                <fullName>DW100 DUAL</fullName>
+                <default>false</default>
+                <label>DW100 DUAL</label>
+            </value>
+            <value>
+                <fullName>DW150</fullName>
+                <default>false</default>
+                <label>DW150</label>
+            </value>
+            <value>
+                <fullName>DW200</fullName>
+                <default>false</default>
+                <label>DW200</label>
+            </value>
+            <value>
+                <fullName>DW300</fullName>
+                <default>false</default>
+                <label>DW300</label>
+            </value>
+            <value>
+                <fullName>CDW250</fullName>
+                <default>false</default>
+                <label>CDW250</label>
+            </value>
+            <value>
+                <fullName>CDW100</fullName>
+                <default>false</default>
+                <label>CDW100</label>
+            </value>
+            <value>
+                <fullName>CDW200 V2</fullName>
+                <default>false</default>
+                <label>CDW200 V2</label>
+            </value>
+            <value>
+                <fullName>CDW200</fullName>
+                <default>false</default>
+                <label>CDW200</label>
+            </value>
+            <value>
+                <fullName>PRFMJ811</fullName>
+                <default>false</default>
+                <label>PRFMJ811</label>
+            </value>
+            <value>
+                <fullName>PRFMC220</fullName>
+                <default>false</default>
+                <label>PRFMC220</label>
+            </value>
+            <value>
+                <fullName>PRFMQ250</fullName>
+                <default>false</default>
+                <label>PRFMQ250</label>
+            </value>
+            <value>
+                <fullName>PRFMSQ230</fullName>
+                <default>false</default>
+                <label>PRFMSQ230</label>
+            </value>
+            <value>
+                <fullName>PRFMC250</fullName>
+                <default>false</default>
+                <label>PRFMC250</label>
+            </value>
+            <value>
+                <fullName>PRFMV200</fullName>
+                <default>false</default>
+                <label>PRFMV200</label>
+            </value>
+            <value>
+                <fullName>PRFMV250 4P</fullName>
+                <default>false</default>
+                <label>PRFMV250 4P</label>
+            </value>
+            <value>
+                <fullName>PRFMV200 4P</fullName>
+                <default>false</default>
+                <label>PRFMV200 4P</label>
+            </value>
+            <value>
+                <fullName>PRFMJ811 V2 HYD</fullName>
+                <default>false</default>
+                <label>PRFMJ811 V2 HYD</label>
+            </value>
+            <value>
+                <fullName>PRFMJ811S HYD</fullName>
+                <default>false</default>
+                <label>PRFMJ811S HYD</label>
+            </value>
+            <value>
+                <fullName>MVS1860</fullName>
+                <default>false</default>
+                <label>MVS1860</label>
+            </value>
+            <value>
+                <fullName>PRFMJ811 V2</fullName>
+                <default>false</default>
+                <label>PRFMJ811 V2</label>
+            </value>
+            <value>
+                <fullName>PRFMQ350</fullName>
+                <default>false</default>
+                <label>PRFMQ350</label>
+            </value>
+            <value>
+                <fullName>PRFMJ912</fullName>
+                <default>false</default>
+                <label>PRFMJ912</label>
+            </value>
+            <value>
+                <fullName>TMJ811S</fullName>
+                <default>false</default>
+                <label>TMJ811S</label>
+            </value>
+            <value>
+                <fullName>TMJ811S CAT</fullName>
+                <default>false</default>
+                <label>TMJ811S CAT</label>
+            </value>
+            <value>
+                <fullName>TMJ811S CUMMINS</fullName>
+                <default>false</default>
+                <label>TMJ811S CUMMINS</label>
+            </value>
+            <value>
+                <fullName>TMJ811 SCANIA EU</fullName>
+                <default>false</default>
+                <label>TMJ811 SCANIA EU</label>
+            </value>
+            <value>
+                <fullName>TMJ811 CAT EU</fullName>
+                <default>false</default>
+                <label>TMJ811 CAT EU</label>
+            </value>
+            <value>
+                <fullName>TMJ811 SCANIA AUS</fullName>
+                <default>false</default>
+                <label>TMJ811 SCANIA AUS</label>
+            </value>
+            <value>
+                <fullName>TMCQ250</fullName>
+                <default>false</default>
+                <label>TMCQ250</label>
+            </value>
+            <value>
+                <fullName>TMCQ250 CAT</fullName>
+                <default>false</default>
+                <label>TMCQ250 CAT</label>
+            </value>
+            <value>
+                <fullName>TMCQ250 CUMMINS</fullName>
+                <default>false</default>
+                <label>TMCQ250 CUMMINS</label>
+            </value>
+            <value>
+                <fullName>TMCQ250 SCANIA EU</fullName>
+                <default>false</default>
+                <label>TMCQ250 SCANIA EU</label>
+            </value>
+            <value>
+                <fullName>TMCQ250 SCANIA AUS</fullName>
+                <default>false</default>
+                <label>TMCQ250 SCANIA AUS</label>
+            </value>
+            <value>
+                <fullName>TMCAVC250 CUMMINS</fullName>
+                <default>false</default>
+                <label>TMCAVC250 CUMMINS</label>
+            </value>
+            <value>
+                <fullName>TMCC250</fullName>
+                <default>false</default>
+                <label>TMCC250</label>
+            </value>
+            <value>
+                <fullName>TMCSQ230</fullName>
+                <default>false</default>
+                <label>TMCSQ230</label>
+            </value>
+            <value>
+                <fullName>TMCQ350</fullName>
+                <default>false</default>
+                <label>TMCQ350</label>
+            </value>
+            <value>
+                <fullName>TMCQ350 SCANIA AUS</fullName>
+                <default>false</default>
+                <label>TMCQ350 SCANIA AUS</label>
+            </value>
+            <value>
+                <fullName>TMS1561 TIPPING 3D</fullName>
+                <default>false</default>
+                <label>TMS1561 TIPPING 3D</label>
+            </value>
+            <value>
+                <fullName>TMS1561 3D</fullName>
+                <default>false</default>
+                <label>TMS1561 3D</label>
+            </value>
+            <value>
+                <fullName>TMS1561 V.GRID EICH</fullName>
+                <default>false</default>
+                <label>TMS1561 V.GRID EICH</label>
+            </value>
+            <value>
+                <fullName>TMS1561 TIPPING AUS</fullName>
+                <default>false</default>
+                <label>TMS1561 TIPPING AUS</label>
+            </value>
+            <value>
+                <fullName>TMS1561 T.GRID EICHER</fullName>
+                <default>false</default>
+                <label>TMS1561 T.GRID EICHER</label>
+            </value>
+            <value>
+                <fullName>TMS1861 4D</fullName>
+                <default>false</default>
+                <label>TMS1861 4D</label>
+            </value>
+            <value>
+                <fullName>TMV200</fullName>
+                <default>false</default>
+                <label>TMV200</label>
+            </value>
+            <value>
+                <fullName>TMV300</fullName>
+                <default>false</default>
+                <label>TMV300</label>
+            </value>
+            <value>
+                <fullName>TMV300 SCANIA AUS</fullName>
+                <default>false</default>
+                <label>TMV300 SCANIA AUS</label>
+            </value>
+            <value>
+                <fullName>TMCQ250S</fullName>
+                <default>false</default>
+                <label>TMCQ250S</label>
+            </value>
+            <value>
+                <fullName>TMCSQM 230 S</fullName>
+                <default>false</default>
+                <label>TMCSQM 230 S</label>
+            </value>
+            <value>
+                <fullName>TMCQM250 S CAT</fullName>
+                <default>false</default>
+                <label>TMCQM250 S CAT</label>
+            </value>
+            <value>
+                <fullName>TMCQM250 S TAD</fullName>
+                <default>false</default>
+                <label>TMCQM250 S TAD</label>
+            </value>
+            <value>
+                <fullName>TRACK STACKER LF 565</fullName>
+                <default>false</default>
+                <label>TRACK STACKER LF 565</label>
+            </value>
+            <value>
+                <fullName>PSS1550 BF</fullName>
+                <default>false</default>
+                <label>PSS1550 BF</label>
+            </value>
+            <value>
+                <fullName>PSS1550 AF</fullName>
+                <default>false</default>
+                <label>PSS1550 AF</label>
+            </value>
+            <value>
+                <fullName>PSS1550 AF CAT</fullName>
+                <default>false</default>
+                <label>PSS1550 AF CAT</label>
+            </value>
+            <value>
+                <fullName>PSS1550 AF EICH</fullName>
+                <default>false</default>
+                <label>PSS1550 AF EICH</label>
+            </value>
+            <value>
+                <fullName>AF PSS1550</fullName>
+                <default>false</default>
+                <label>AF PSS1550</label>
+            </value>
+            <value>
+                <fullName>AVTH6M</fullName>
+                <default>false</default>
+                <label>AVTH6M</label>
+            </value>
+            <value>
+                <fullName>AVTH 10M</fullName>
+                <default>false</default>
+                <label>AVTH 10M</label>
+            </value>
+            <value>
+                <fullName>AVTH8M</fullName>
+                <default>false</default>
+                <label>AVTH8M</label>
+            </value>
+            <value>
+                <fullName>AVTH10M</fullName>
+                <default>false</default>
+                <label>AVTH10M</label>
+            </value>
+            <value>
+                <fullName>AVTH12M</fullName>
+                <default>false</default>
+                <label>AVTH12M</label>
+            </value>
+            <value>
+                <fullName>AVTH16M</fullName>
+                <default>false</default>
+                <label>AVTH16M</label>
+            </value>
+            <value>
+                <fullName>AVRC1300</fullName>
+                <default>false</default>
+                <label>AVRC1300</label>
+            </value>
+            <value>
+                <fullName>HSI250</fullName>
+                <default>false</default>
+                <label>HSI250</label>
+            </value>
+            <value>
+                <fullName>AW250</fullName>
+                <default>false</default>
+                <label>AW250</label>
+            </value>
+            <value>
+                <fullName>IWTH10M</fullName>
+                <default>false</default>
+                <label>IWTH10M</label>
+            </value>
+            <value>
+                <fullName>IWP150 V2.0</fullName>
+                <default>false</default>
+                <label>IWP150 V2.0</label>
+            </value>
+            <value>
+                <fullName>IW100</fullName>
+                <default>false</default>
+                <label>IW100</label>
+            </value>
+            <value>
+                <fullName>AVPF208</fullName>
+                <default>false</default>
+                <label>AVPF208</label>
+            </value>
+            <value>
+                <fullName>AVPF210</fullName>
+                <default>false</default>
+                <label>AVPF210</label>
+            </value>
+            <value>
+                <fullName>AVPF158</fullName>
+                <default>false</default>
+                <label>AVPF158</label>
+            </value>
+            <value>
+                <fullName>MVS1845</fullName>
+                <default>false</default>
+                <label>MVS1845</label>
+            </value>
+            <value>
+                <fullName>MVS2060</fullName>
+                <default>false</default>
+                <label>MVS2060</label>
+            </value>
+            <value>
+                <fullName>PW100</fullName>
+                <default>false</default>
+                <label>PW100</label>
+            </value>
+            <value>
+                <fullName>AVGF1142</fullName>
+                <default>false</default>
+                <label>AVGF1142</label>
+            </value>
+            <value>
+                <fullName>QM250</fullName>
+                <default>false</default>
+                <label>QM250</label>
+            </value>
+            <value>
+                <fullName>PW200</fullName>
+                <default>false</default>
+                <label>PW200</label>
+            </value>
+            <value>
+                <fullName>AVGF158</fullName>
+                <default>false</default>
+                <label>AVGF158</label>
+            </value>
+            <value>
+                <fullName>PW150</fullName>
+                <default>false</default>
+                <label>PW150</label>
+            </value>
+            <value>
+                <fullName>PW250</fullName>
+                <default>false</default>
+                <label>PW250</label>
+            </value>
+            <value>
+                <fullName>MVS1540</fullName>
+                <default>false</default>
+                <label>MVS1540</label>
+            </value>
+            <value>
+                <fullName>MVS1545 2D WS</fullName>
+                <default>false</default>
+                <label>MVS1545 2D WS</label>
+            </value>
+            <value>
+                <fullName>QM200</fullName>
+                <default>false</default>
+                <label>QM200</label>
+            </value>
+            <value>
+                <fullName>AVVI160</fullName>
+                <default>false</default>
+                <label>AVVI160</label>
+            </value>
+            <value>
+                <fullName>AVVI190</fullName>
+                <default>false</default>
+                <label>AVVI190</label>
+            </value>
+            <value>
+                <fullName>AVVI220</fullName>
+                <default>false</default>
+                <label>AVVI220</label>
+            </value>
+            <value>
+                <fullName>TMC C250</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>TMC C250</label>
+            </value>
+            <value>
+                <fullName>VSI110</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>VSI110</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>ROLL CRUSHER</controllingFieldValue>
+            <valueName>AVRC1300</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SAND WASHER</controllingFieldValue>
+            <valueName>SW75</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SAND WASHER</controllingFieldValue>
+            <valueName>SW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SAND WASHER</controllingFieldValue>
+            <valueName>DSW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SAND WASHER</controllingFieldValue>
+            <valueName>SW150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SAND WASHER</controllingFieldValue>
+            <valueName>SW200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCALPER</controllingFieldValue>
+            <valueName>PSS1550</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 2D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 2D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 3D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 3D V2.0 WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1845 2D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1845 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1845 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 2D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 4D V2 WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2561 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2561 4D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 3D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 4D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 3D HF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1845 4D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 3D PS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2561 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1860 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1861 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1561 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1850 1D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060 3D HFS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1837 2D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1860</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1845</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS2060</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1540</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SCREEN</controllingFieldValue>
+            <valueName>MVS1545 2D WS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH6M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH 10M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH8M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH10M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH12M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>THICKENER</controllingFieldValue>
+            <valueName>AVTH16M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE</controllingFieldValue>
+            <valueName>TMCAVC250 CUMMINS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE</controllingFieldValue>
+            <valueName>TMCC250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250 CAT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250 CUMMINS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250 SCANIA EU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250 SCANIA AUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCSQ230</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ350</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ350 SCANIA AUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQ250S</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCSQM 230 S</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQM250 S CAT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK CONE QM</controllingFieldValue>
+            <valueName>TMCQM250 S TAD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811S</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811S CAT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811S CUMMINS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811 SCANIA EU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811 CAT EU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK JAW</controllingFieldValue>
+            <valueName>TMJ811 SCANIA AUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCALPER</controllingFieldValue>
+            <valueName>PSS1550 BF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCALPER</controllingFieldValue>
+            <valueName>PSS1550 AF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCALPER</controllingFieldValue>
+            <valueName>PSS1550 AF CAT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCALPER</controllingFieldValue>
+            <valueName>PSS1550 AF EICH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1561 TIPPING 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1561 3D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1561 V.GRID EICH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1561 TIPPING AUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1561 T.GRID EICHER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK SCREEN</controllingFieldValue>
+            <valueName>TMS1861 4D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1142 HL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1142 5D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1348</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1136</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1340</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1353</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1353 5D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVF1650</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1661</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1661 5D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1344</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1344 5D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF930</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF940</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF1142</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY FEEDER</controllingFieldValue>
+            <valueName>AVGF158</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK STACKER</controllingFieldValue>
+            <valueName>TRACK STACKER LF 565</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY SCREEN</controllingFieldValue>
+            <valueName>AVGS1125</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY SCREEN</controllingFieldValue>
+            <valueName>AVGS925</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY SCREEN</controllingFieldValue>
+            <valueName>AVGS1325</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GRIZZLY SCREEN</controllingFieldValue>
+            <valueName>AVGS1630</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK VSI</controllingFieldValue>
+            <valueName>TMV200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK VSI</controllingFieldValue>
+            <valueName>TMV300</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TRACK VSI</controllingFieldValue>
+            <valueName>TMV300 SCANIA AUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HSI</controllingFieldValue>
+            <valueName>HSI250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI55</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI55 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI55 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI75</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI75 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI75 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI75 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI100 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI100 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI100 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI150 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI150 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI150 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 RL 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 RL 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 RL 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI200 WA 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 3P AS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 5P AS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 WA 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI250 RL 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300 4P RL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300 RL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI300 WA 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI500 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI500 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI500 WA 3P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI500 WA 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI500 WA 5P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI160</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI190</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>VSI</controllingFieldValue>
+            <valueName>AVVI220</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HYDRO CYCLONE</controllingFieldValue>
+            <valueName>HC100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>INTEGRATED WASHING</controllingFieldValue>
+            <valueName>IWTH10M</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>INTEGRATED WASHING</controllingFieldValue>
+            <valueName>IWP150 V2.0</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>INTEGRATED WASHING</controllingFieldValue>
+            <valueName>IW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ811</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ811 V2.0</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ811 V2 HYD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ811 SPL HYD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ709</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ912</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ811 SPL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ1214</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ508</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JAW</controllingFieldValue>
+            <valueName>AVJ912 HYD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PAN FEEDER</controllingFieldValue>
+            <valueName>AVPF208</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PAN FEEDER</controllingFieldValue>
+            <valueName>AVPF210</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PAN FEEDER</controllingFieldValue>
+            <valueName>AVPF158</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST CONE</controllingFieldValue>
+            <valueName>PRFMC220</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST CONE</controllingFieldValue>
+            <valueName>PRFMC250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST CONE QM</controllingFieldValue>
+            <valueName>PRFMQ250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST CONE QM</controllingFieldValue>
+            <valueName>PRFMSQ230</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST CONE QM</controllingFieldValue>
+            <valueName>PRFMQ350</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST JAW</controllingFieldValue>
+            <valueName>PRFMJ811</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST JAW</controllingFieldValue>
+            <valueName>PRFMJ811 V2 HYD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST JAW</controllingFieldValue>
+            <valueName>PRFMJ811S HYD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST JAW</controllingFieldValue>
+            <valueName>PRFMJ811 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST JAW</controllingFieldValue>
+            <valueName>PRFMJ912</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AIR CLASSIFIER</controllingFieldValue>
+            <valueName>AVAC100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AIR CLASSIFIER</controllingFieldValue>
+            <valueName>AVAC150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AIR CLASSIFIER</controllingFieldValue>
+            <valueName>AVAC200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AIR CLASSIFIER</controllingFieldValue>
+            <valueName>AVAC200 DUAL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AIR WASHER</controllingFieldValue>
+            <valueName>AW250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>APRON FEEDER</controllingFieldValue>
+            <valueName>AF PSS1550</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>AVC250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM200 EU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>AVC220</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>AVC160</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>AVC125</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>AVC350</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE</controllingFieldValue>
+            <valueName>SM320</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE GYRATORY</controllingFieldValue>
+            <valueName>AVCG600</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE GYRATORY</controllingFieldValue>
+            <valueName>AVCG350</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>QM350</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>QM350 ST40</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>QM 250 ST40</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>SQM230</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>SQM320</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>QM250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONE QM</controllingFieldValue>
+            <valueName>QM200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CYCLONE DEWATERING</controllingFieldValue>
+            <valueName>CDW250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CYCLONE DEWATERING</controllingFieldValue>
+            <valueName>CDW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CYCLONE DEWATERING</controllingFieldValue>
+            <valueName>CDW200 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CYCLONE DEWATERING</controllingFieldValue>
+            <valueName>CDW200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW75</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW100 DUAL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>DEWATERING</controllingFieldValue>
+            <valueName>DW300</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ECO WASH</controllingFieldValue>
+            <valueName>EW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ECO WASH</controllingFieldValue>
+            <valueName>EW150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ECO WASH</controllingFieldValue>
+            <valueName>EW200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST VSI</controllingFieldValue>
+            <valueName>PRFMV200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST VSI</controllingFieldValue>
+            <valueName>PRFMV250 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROFAST VSI</controllingFieldValue>
+            <valueName>PRFMV200 4P</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW100 RV V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW150 RV V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW200 RV V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW250 RV V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW100 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>DCPW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW150 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW200 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW250 V2</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW250 SPL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>DPW250</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>DPW250 SPL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW100</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW200</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW150</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PRO WASH</controllingFieldValue>
+            <valueName>PW250</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Conveyance__c</fullName>
+    <label>Conveyance</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Local Purchase</fullName>
+                <default>false</default>
+                <label>Local Purchase</label>
+            </value>
+            <value>
+                <fullName>Local Transport</fullName>
+                <default>false</default>
+                <label>Local Transport</label>
+            </value>
+            <value>
+                <fullName>Local - Repair &amp; Service</fullName>
+                <default>false</default>
+                <label>Local - Repair &amp; Service</label>
+            </value>
+            <value>
+                <fullName>HO - Repair &amp; Service</fullName>
+                <default>false</default>
+                <label>HO - Repair &amp; Service</label>
+            </value>
+            <value>
+                <fullName>Consumable</fullName>
+                <default>false</default>
+                <label>Consumable</label>
+            </value>
+            <value>
+                <fullName>Crane</fullName>
+                <default>false</default>
+                <label>Crane</label>
+            </value>
+            <value>
+                <fullName>Medical Expenses</fullName>
+                <default>false</default>
+                <label>Medical Expenses</label>
+            </value>
+            <value>
+                <fullName>Parcel &amp; Courier</fullName>
+                <default>false</default>
+                <label>Parcel &amp; Courier</label>
+            </value>
+            <value>
+                <fullName>Stationary</fullName>
+                <default>false</default>
+                <label>Stationary</label>
+            </value>
+            <value>
+                <fullName>House Keeping</fullName>
+                <default>false</default>
+                <label>House Keeping</label>
+            </value>
+            <value>
+                <fullName>Chemicals purchase</fullName>
+                <default>false</default>
+                <label>Chemicals purchase</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

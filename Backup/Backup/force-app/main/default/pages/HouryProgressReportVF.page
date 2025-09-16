@@ -1,0 +1,208 @@
+<apex:page controller="AM_HourlyReportController" renderAs="pdf" standardStylesheets="false" applyHtmlTag="false" applyBodyTag="false"
+           showHeader="false"> 
+    <html>
+        <head>
+            <style type="text/css" media="print">
+                @page {
+                padding-top: 0px;
+                size: A4;
+                margin: 3cm 1.5cm 3.5cm 1.5cm;
+                @top-center {
+                content: element(header);
+                }
+                @bottom-center {
+                content: element(footer);
+                }
+                @bottom-right {
+                font-family: Arial Unicode MS;
+                font-size: 6pt;
+                content: " ";
+                }
+                }
+                div.header {
+                padding: 7.3px;
+                position: running(header);
+                }
+                div.footer {
+                display: block;
+                padding: 5px;
+                position: running(footer);
+                }     
+                .pagenumber:before {
+                content: counter(page);
+                }
+                .pagecount:before {
+                content: counter(pages);
+                }
+                .container {
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+                }
+                .content {
+                flex: 1;
+                padding-bottom: 50px;
+                }    
+                .logo-container {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                }
+                .table-container {
+                font-weight: lighter; 
+                font-family: verdana; 
+                font-size: 9px; 
+                border: 0.5px solid black; 
+                width: 100%;
+                margin: 0 auto; /* Center the table horizontally */
+                text-align: center; /* Center text inside the table */
+                }
+                .table-container p {
+                font-size: 13px;
+                font-weight: bold;
+                margin: 0;
+                padding: 5px 0;
+                }
+                .report-details-table {
+                width: 100%;
+                border-collapse: collapse;
+                font-family: verdana;
+                font-size: 9px;
+                margin-bottom: 20px;
+                }
+                .report-details-table td {
+                padding: 5px;
+                }
+                .report-details-table td.label {
+                font-weight: bold;
+                text-align: left;
+                width: 25%;
+                }
+                .report-details-table td.value {
+                text-align: left;
+                width: 25%;
+                }
+            </style>
+        </head>
+        
+        <body>
+            <!-- Header -->
+            <div class="header">
+                <c:QuotePDFHeader />
+            </div>
+            
+            <!-- Footer -->
+            <div class="footer">
+                <div style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 3px">
+                    Page <span class="pagenumber"/> of <span class="pagecount"/>
+                </div>
+            </div>
+            <!-- Content -->
+            <div class="content">
+                <table class="table-container">
+                    <tr>
+                        <td>
+                            <p>PROPEL INDUSTRIES PVT LTD.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p>AMC PLANT HOUR TO HOUR PROGRESS REPORT</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p>CLIENT - KKR INFRASTRUCTURE PVT LTD RAMPURA M.P</p>
+                        </td>
+                    </tr>
+                </table>
+                <apex:variable var="index" value="{!Number}"/>
+                <apex:variable var="parentCount" value="{!ReportSize}"/>
+                <apex:repeat value="{!parentRecords}" var="report">
+                    <table border="0.5px" style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%;" cellspacing="0" cellpadding="4">
+                        <caption style="font-weight: bold; font-family: verdana; font-size: 11px; padding-bottom: 10px; margin-top: 10px;">Report Details</caption>
+                        <tr>
+                            <td class="label">Date:</td>
+                            <td class="value">
+                                <apex:outputText style="font-weight:lighter;font-family:verdana;font-size:9PX;padding:3px" value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!report.Date__c}" />
+                                </apex:outputText></td>
+                            <td class="label">Month:</td>
+                            <td class="value">{!report.Month__c}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Region:</td>
+                            <td class="value">{!report.Plant_AMC_OMC__r.Plant__r.Service_Region__c}</td>
+                            <td class="label">Week:</td>
+                            <td class="value">{!report.Week__c}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Quarry Name:</td>
+                            <td class="value">{!report.Plant_AMC_OMC__r.Plant__r.Name}</td>
+                            <td class="label">Capacity:</td>
+                            <td class="value">{!report.Plant_AMC_OMC__r.Plant__r.TPH_Plant_Capacity__c}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Crusher Location:</td>
+                            <td class="value">
+                                {!report.Plant_AMC_OMC__r.Plant__r.Plant_Address1__c}
+                                <apex:outputText rendered="{!NOT(ISBLANK(report.Plant_AMC_OMC__r.Plant__r.Plant_Address_2__c))}">
+                                    , {!report.Plant_AMC_OMC__r.Plant__r.Plant_Address_2__c}
+                                </apex:outputText>
+                                <!-- Check if Plant_Address_3__c is not empty -->
+                                <apex:outputText rendered="{!NOT(ISBLANK(report.Plant_AMC_OMC__r.Plant__r.Plant_Address_3__c))}">
+                                    , {!report.Plant_AMC_OMC__r.Plant__r.Plant_Address_3__c}
+                                </apex:outputText>
+                            </td>
+                            <td class="label">Warranty:</td>
+                            <td class="value">{!report.Plant_AMC_OMC__r.Plant__r.Status_Of_Warranty__c}</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Plant Type:</td>
+                            <td class="value">{!report.Plant_AMC_OMC__r.Plant__r.Plant_Type__c}</td>
+                            <td class="label">Commissioned Date:</td>
+                            <td class="value">
+                                <apex:outputText style="font-weight:lighter;font-family:verdana;font-size:9PX;padding:3px" value="{0,date,dd/MM/yyyy}">
+                                    <apex:param value="{!report.Plant_AMC_OMC__r.Plant__r.Commissioned_Date__c}" />
+                                </apex:outputText></td>
+                        </tr>
+                    </table>
+                    
+                    <table style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%; margin-top: 0px;" border="0.5px" cellspacing="0" cellpadding="4">
+                        <caption style="font-weight: bold; font-family: verdana; font-size: 11px; padding-bottom: 10px; margin-top: 10px;">Hourly Progress Details</caption>
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Plant Status</th>
+                                <th>Active Minutes</th>
+                                <th>Inactive Minutes</th>
+                                <th>Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <apex:repeat value="{!report.Hourly_Line_Item__r}" var="lineItem">
+                                <tr>
+                                    <td>{!lineItem.Time_Slots__c}</td>
+                                    <td>{!lineItem.Plant_Status__c}</td>
+                                    <td>{!lineItem.Active_Minutes__c}</td>
+                                    <td>{!lineItem.Inactive_Minutes__c}</td>
+                                    <td>{!lineItem.Remarks__c}</td>
+                                </tr>
+                            </apex:repeat>
+                        </tbody>
+                    </table>
+                    <apex:outputPanel rendered="{!index < parentCount}">
+                        <div style="page-break-after: always"/>
+                    </apex:outputPanel>
+                    
+                    <!-- Increment the index -->
+                    <apex:variable var="index" value="{!index + 1}"/>
+                    
+                </apex:repeat>
+                
+            </div>
+            
+            
+        </body>
+    </html>
+</apex:page>

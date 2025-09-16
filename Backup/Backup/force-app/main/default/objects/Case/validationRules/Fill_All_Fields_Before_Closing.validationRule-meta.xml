@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fill_All_Fields_Before_Closing</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status, &quot;Closed&quot;),
+    OR(
+        ISBLANK(Complaint_Date_Time__c),
+        ISBLANK(Case_Registered_By__c),
+        ISPICKVAL(Complaint_Booked_By__c,&quot;&quot;),
+        ISPICKVAL(Complaint_Type__c,&quot;&quot;),
+        ISBLANK(Voice_of_Customer__c),
+        ISBLANK(Voice_of_Service__c),
+        ISPICKVAL(Vendor_Type__c,&quot;&quot;),
+        ISBLANK(Vendor_Model__c),
+        ISBLANK(Vendor_Serial_Number__c),
+        ISPICKVAL(Priority__c,&quot;&quot;),
+        ISPICKVAL(Breakdown_Complaint__c,&quot;&quot;),
+        ISPICKVAL(Service_Support_Type__c,&quot;&quot;),
+        ISPICKVAL(User_Type__c,&quot;&quot;),
+        ISBLANK(Complaint_Allocated_By__c),
+        ISBLANK(Complaint_Allocated_On__c),
+        ISBLANK(Complaint_Allocated_To__c),
+        ISPICKVAL(Complaint_Allocated_To_Region__c,&quot;&quot;),
+        ISBLANK(Complaint_Allocated_To__c),
+        ISBLANK(Engineer_Reached_Date__c),
+        ISPICKVAL(Mode_Of_Visit__c,&quot;&quot;),
+        ISBLANK(MTTR_Hour__c),
+        ISPICKVAL(MTTR_Duration__c,&quot;&quot;)
+    )
+)</errorConditionFormula>
+    <errorMessage>Make sure to fill all the fields before closing</errorMessage>
+</ValidationRule>

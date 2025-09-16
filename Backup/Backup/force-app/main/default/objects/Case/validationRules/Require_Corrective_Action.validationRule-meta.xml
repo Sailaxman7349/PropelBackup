@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Corrective_Action</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Case_Stage__c, &apos;Closed&apos;),
+    RecordTypeName__c = &apos;Complaint&apos;,
+    ISBLANK(Complaint_Corrective_Action__c)
+)</errorConditionFormula>
+    <errorDisplayField>Complaint_Corrective_Action__c</errorDisplayField>
+    <errorMessage>Please provide a Complaint Corrective Action</errorMessage>
+</ValidationRule>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complaint_Allocated_To__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Engineer allocation for Call</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>$Source.Complaint_Allocated_To_Region__c</field>
+            <operation>equals</operation>
+            <valueField>User.Region__c</valueField>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Complaint_Allocated_To</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

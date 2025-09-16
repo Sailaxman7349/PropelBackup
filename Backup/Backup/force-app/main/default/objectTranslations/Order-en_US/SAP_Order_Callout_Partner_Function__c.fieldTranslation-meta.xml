@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Partner Function --></label>
+    <name>SAP_Order_Callout_Partner_Function__c</name>
+    <picklistValues>
+        <masterLabel>Ship-to-Party</masterLabel>
+        <translation><!-- Ship-to-Party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sold-to-Party</masterLabel>
+        <translation><!-- Sold-to-Party --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

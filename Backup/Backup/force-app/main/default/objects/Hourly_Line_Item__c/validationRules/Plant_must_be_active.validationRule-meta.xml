@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant_must_be_active</fullName>
+    <active>true</active>
+    <errorConditionFormula>!Hour_to_Hour_Progress_Report__r.Plant_AMC_OMC__r.Active__c</errorConditionFormula>
+    <errorMessage>Plant must be Active</errorMessage>
+</ValidationRule>

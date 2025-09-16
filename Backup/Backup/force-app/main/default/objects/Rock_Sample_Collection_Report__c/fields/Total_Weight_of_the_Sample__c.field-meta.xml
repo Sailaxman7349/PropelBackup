@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Weight_of_the_Sample__c</fullName>
+    <externalId>false</externalId>
+    <formula>Weight_of_the_sample_1__c + Weight_of_the_sample_2__c + Weight_of_the_sample_3__c + Weight_of_the_sample_4__c + Weight_of_the_sample_5__c + Weight_of_the_sample_6__c + Weight_of_the_sample_7__c + Weight_of_the_sample_8__c + Weight_of_the_sample_9__c + Weight_of_the_sample_10__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Weight of the Sample</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

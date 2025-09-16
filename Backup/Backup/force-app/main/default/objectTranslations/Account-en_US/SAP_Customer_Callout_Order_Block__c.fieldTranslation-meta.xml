@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Order Block --></label>
+    <name>SAP_Customer_Callout_Order_Block__c</name>
+    <picklistValues>
+        <masterLabel>All free of charge</masterLabel>
+        <translation><!-- All free of charge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DRM Billing Block</masterLabel>
+        <translation><!-- DRM Billing Block --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overall block</masterLabel>
+        <translation><!-- Overall block --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Test block</masterLabel>
+        <translation><!-- Test block --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>test (e)</masterLabel>
+        <translation><!-- test (e) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

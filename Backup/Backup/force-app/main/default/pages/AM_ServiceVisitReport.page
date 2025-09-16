@@ -1,0 +1,112 @@
+<apex:page Controller="AM_ServiceVisitReportVfController" renderAs="pdf" standardStylesheets="false" applyHtmlTag="false" applyBodyTag="false" showHeader="false">
+    <html>
+    <head>
+        <style type="text/css" media="print">
+            @page {
+                size: A4;
+                margin: 0.5cm; /* Added more margin for better separation */
+                margin-top: 3cm;
+                border: 2px solid black;
+                @top-center {
+                    content: element(header);
+                }
+                @bottom-center {
+                    content: element(footer);
+                }
+                @bottom-right {
+                    font-family: Arial Unicode MS;
+                    font-size: 6pt;
+                    content: " ";
+                }
+            }
+            div.header {
+                padding: 2px;
+                position: running(header);
+            }
+            div.body {
+                padding: 4px;
+            }
+            div.footer {
+                display: block;
+                padding: 5px;
+                position: running(footer);
+            }     
+            .pagenumber:before {
+                content: counter(page);
+            }
+            .pagecount:before {
+                content: counter(pages);
+            }
+            .container {
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+            .table-container {
+                font-weight: lighter;
+                font-family: verdana;
+                font-size: 9px;
+                border: 1px solid black;
+                width: 100%;        
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .content {
+                flex: 1;
+                padding-bottom: 50px; /* Adjust this value to match the height of your footer */
+            }    
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <c:AM_svrHeader headerName="Service Visit Report" />
+        </div>
+        <div class="body">
+            <c:AM_svrBody svr="{!svrRecord}" imageURL="{!imageURL}" caseCreatedDate="{!caseCreatedDate}" />
+            
+            <apex:repeat value="{!childPages}" var="wrapper">
+                <div class="page-break"></div>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Jaw_Crusher'}">
+                    <c:AM_svrJawCrusher equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}"/>
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Cone_AVC_Sand_Master'}">
+                    <c:AM_svrConeAVCandSandMaster equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'AVC_Sand_Master_Interlocking'}">
+                    <c:AM_SVRAVCandSandmasterInterlocking equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'CONE_QM_PM'}">
+                    <c:AM_SVRConeQMandPM equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'QM_PM_Interlocking'}">
+                    <c:AM_SVRQMandPMInterlocking equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'VSI'}">
+                    <c:AM_SVRVsi equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Feeder'}">
+                    <c:AM_SVRFeeder equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Screen_1'}">
+                    <c:AM_SVRScreen1 equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Sand_Washer'}">
+                    <c:AM_SVRSandWasher equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Ecowash'}">
+                    <c:AM_SVREcoWash equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+                <apex:outputPanel rendered="{!wrapper.equipmentName == 'Prowash'}">
+                    <c:AM_SVRProWash equipment="{!wrapper.equipmentDetails}" checkpointRecords="{!wrapper.checkpointsDetails}" />
+                </apex:outputPanel>
+            </apex:repeat>
+            
+        </div>
+        <div class="footer">
+            <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+        </div>
+        
+    </body>
+    </html>
+</apex:page>

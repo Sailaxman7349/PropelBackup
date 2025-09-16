@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MQL_Required_for_Conversion</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(MQL__c),
+    ISPICKVAL(Status, &apos;Converted&apos;)
+)</errorConditionFormula>
+    <errorMessage>Lead cannot be converted as MQL (Marketing Qualified Lead) is not marked. Please mark the lead as an MQL before converting</errorMessage>
+</ValidationRule>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Call_Name_Purpose_of_Visit__c</fullName>
+    <label>Call Name / Purpose of Visit</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Call_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sales Promotion</fullName>
+                <default>false</default>
+                <label>Sales Promotion</label>
+            </value>
+            <value>
+                <fullName>Civil Marking</fullName>
+                <default>false</default>
+                <label>Civil Marking</label>
+            </value>
+            <value>
+                <fullName>Arrival Inspection of New Equipment Unloading</fullName>
+                <default>false</default>
+                <label>Arrival Inspection of New Equipment Unloading</label>
+            </value>
+            <value>
+                <fullName>Erection of Individual Equipment</fullName>
+                <default>false</default>
+                <label>Erection of Individual Equipment</label>
+            </value>
+            <value>
+                <fullName>Erection of Multiple Equipment</fullName>
+                <default>false</default>
+                <label>Erection of Multiple Equipment</label>
+            </value>
+            <value>
+                <fullName>Commissioning</fullName>
+                <default>false</default>
+                <label>Commissioning</label>
+            </value>
+            <value>
+                <fullName>Joint Commissioning (Plant)</fullName>
+                <default>false</default>
+                <label>Joint Commissioning (Plant)</label>
+            </value>
+            <value>
+                <fullName>Training to Customer</fullName>
+                <default>false</default>
+                <label>Training to Customer</label>
+            </value>
+            <value>
+                <fullName>Performance Guarantee Test</fullName>
+                <default>false</default>
+                <label>Performance Guarantee Test</label>
+            </value>
+            <value>
+                <fullName>Periodic Service Request</fullName>
+                <default>false</default>
+                <label>Periodic Service Request</label>
+            </value>
+            <value>
+                <fullName>Preventive Visit</fullName>
+                <default>false</default>
+                <label>Preventive Visit</label>
+            </value>
+            <value>
+                <fullName>Parts Replacement</fullName>
+                <default>false</default>
+                <label>Parts Replacement</label>
+            </value>
+            <value>
+                <fullName>FOC Parts Replacement</fullName>
+                <default>false</default>
+                <label>FOC Parts Replacement</label>
+            </value>
+            <value>
+                <fullName>After Market Sales Promotion</fullName>
+                <default>false</default>
+                <label>After Market Sales Promotion</label>
+            </value>
+            <value>
+                <fullName>Parts Promotion</fullName>
+                <default>false</default>
+                <label>Parts Promotion</label>
+            </value>
+            <value>
+                <fullName>On Office Training</fullName>
+                <default>false</default>
+                <label>On Office Training</label>
+            </value>
+            <value>
+                <fullName>Return FOC Material</fullName>
+                <default>false</default>
+                <label>Return FOC Material</label>
+            </value>
+            <value>
+                <fullName>Additional Service Support</fullName>
+                <default>false</default>
+                <label>Additional Service Support</label>
+            </value>
+            <value>
+                <fullName>On Job Training</fullName>
+                <default>false</default>
+                <label>On Job Training</label>
+            </value>
+            <value>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+                <label>Campaign</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Courtesy Visit</fullName>
+                <default>false</default>
+                <label>Courtesy Visit</label>
+            </value>
+            <value>
+                <fullName>Travelling</fullName>
+                <default>false</default>
+                <label>Travelling</label>
+            </value>
+            <value>
+                <fullName>Leave</fullName>
+                <default>false</default>
+                <label>Leave</label>
+            </value>
+            <value>
+                <fullName>Sick Leave</fullName>
+                <default>false</default>
+                <label>Sick Leave</label>
+            </value>
+            <value>
+                <fullName>Week off</fullName>
+                <default>false</default>
+                <label>Week off</label>
+            </value>
+            <value>
+                <fullName>Comp off</fullName>
+                <default>false</default>
+                <label>Comp off</label>
+            </value>
+            <value>
+                <fullName>Major Breakdown (MB1)</fullName>
+                <default>false</default>
+                <label>Major Breakdown (MB1)</label>
+            </value>
+            <value>
+                <fullName>Minor Break down (MB2)</fullName>
+                <default>false</default>
+                <label>Minor Break down (MB2)</label>
+            </value>
+            <value>
+                <fullName>Trouble Shooting (TS)</fullName>
+                <default>false</default>
+                <label>Trouble Shooting (TS)</label>
+            </value>
+            <value>
+                <fullName>Rock Sample Collection</fullName>
+                <default>false</default>
+                <label>Rock Sample Collection</label>
+            </value>
+            <value>
+                <fullName>Spare Material Request</fullName>
+                <default>false</default>
+                <label>Spare Material Request</label>
+            </value>
+            <value>
+                <fullName>Spare Consumption Request</fullName>
+                <default>false</default>
+                <label>Spare Consumption Request</label>
+            </value>
+            <value>
+                <fullName>Daily Plant Performance Monitoring</fullName>
+                <default>false</default>
+                <label>Daily Plant Performance Monitoring</label>
+            </value>
+            <value>
+                <fullName>Reporting Work</fullName>
+                <default>false</default>
+                <label>Reporting Work</label>
+            </value>
+            <value>
+                <fullName>Office-HO</fullName>
+                <default>false</default>
+                <label>Office-HO</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Sales Promotion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Civil Marking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Arrival Inspection of New Equipment Unloading</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Erection of Individual Equipment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Erection of Multiple Equipment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Commissioning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Joint Commissioning (Plant)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Training to Customer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Performance Guarantee Test</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Periodic Service Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Preventive Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Parts Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>FOC Parts Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>After Market Sales Promotion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Parts Promotion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>On Office Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Return FOC Material</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Additional Service Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>On Job Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Campaign</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Courtesy Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Travelling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Rock Sample Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Spare Material Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Spare Consumption Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Activity</controllingFieldValue>
+            <valueName>Daily Plant Performance Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaint</controllingFieldValue>
+            <valueName>Major Breakdown (MB1)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaint</controllingFieldValue>
+            <valueName>Minor Break down (MB2)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaint</controllingFieldValue>
+            <valueName>Trouble Shooting (TS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <valueName>Leave</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <valueName>Sick Leave</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <valueName>Week off</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <valueName>Comp off</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

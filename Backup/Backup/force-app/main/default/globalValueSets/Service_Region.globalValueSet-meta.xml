@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>East</fullName>
+        <default>false</default>
+        <label>East</label>
+    </customValue>
+    <customValue>
+        <fullName>North</fullName>
+        <default>false</default>
+        <label>North</label>
+    </customValue>
+    <customValue>
+        <fullName>South 1</fullName>
+        <default>false</default>
+        <label>South 1</label>
+    </customValue>
+    <customValue>
+        <fullName>South 2</fullName>
+        <default>false</default>
+        <label>South 2</label>
+    </customValue>
+    <customValue>
+        <fullName>South 3</fullName>
+        <default>false</default>
+        <label>South 3</label>
+    </customValue>
+    <customValue>
+        <fullName>West</fullName>
+        <default>false</default>
+        <label>West</label>
+    </customValue>
+    <customValue>
+        <fullName>South</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>South</label>
+    </customValue>
+    <customValue>
+        <fullName>Central</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Central</label>
+    </customValue>
+    <customValue>
+        <fullName>All</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>All</label>
+    </customValue>
+    <masterLabel>Service Region</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

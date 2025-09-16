@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Category__c</fullName>
+    <label>Activity Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Activity_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer - Call</fullName>
+                <default>false</default>
+                <label>Customer - Call</label>
+            </value>
+            <value>
+                <fullName>Customer - Visit</fullName>
+                <default>false</default>
+                <label>Customer - Visit</label>
+            </value>
+            <value>
+                <fullName>Builders Association</fullName>
+                <default>false</default>
+                <label>Builders Association</label>
+            </value>
+            <value>
+                <fullName>Crushers Association</fullName>
+                <default>false</default>
+                <label>Crushers Association</label>
+            </value>
+            <value>
+                <fullName>Dealers Office</fullName>
+                <default>false</default>
+                <label>Dealers Office</label>
+            </value>
+            <value>
+                <fullName>DIC</fullName>
+                <default>false</default>
+                <label>DIC</label>
+            </value>
+            <value>
+                <fullName>Financiers</fullName>
+                <default>false</default>
+                <label>Financiers</label>
+            </value>
+            <value>
+                <fullName>Head Office Visit</fullName>
+                <default>false</default>
+                <label>Head Office Visit</label>
+            </value>
+            <value>
+                <fullName>Home Telecalling</fullName>
+                <default>false</default>
+                <label>Home Telecalling</label>
+            </value>
+            <value>
+                <fullName>Leave</fullName>
+                <default>false</default>
+                <label>Leave</label>
+            </value>
+            <value>
+                <fullName>Mining Office</fullName>
+                <default>false</default>
+                <label>Mining Office</label>
+            </value>
+            <value>
+                <fullName>Ministry of Commerce</fullName>
+                <default>false</default>
+                <label>Ministry of Commerce</label>
+            </value>
+            <value>
+                <fullName>Pollution Board</fullName>
+                <default>false</default>
+                <label>Pollution Board</label>
+            </value>
+            <value>
+                <fullName>Promotional Activity</fullName>
+                <default>false</default>
+                <label>Promotional Activity</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Travel</fullName>
+                <default>false</default>
+                <label>Travel</label>
+            </value>
+            <value>
+                <fullName>Virtual Meeting</fullName>
+                <default>false</default>
+                <label>Virtual Meeting</label>
+            </value>
+            <value>
+                <fullName>Builders Association - Call</fullName>
+                <default>false</default>
+                <label>Builders Association - Call</label>
+            </value>
+            <value>
+                <fullName>Financiers - Call</fullName>
+                <default>false</default>
+                <label>Financiers - Call</label>
+            </value>
+            <value>
+                <fullName>Ministry Of Commerce - Call</fullName>
+                <default>false</default>
+                <label>Ministry Of Commerce - Call</label>
+            </value>
+            <value>
+                <fullName>Pollution Board - Call</fullName>
+                <default>false</default>
+                <label>Pollution Board - Call</label>
+            </value>
+            <value>
+                <fullName>Work From Home</fullName>
+                <default>false</default>
+                <label>Work From Home</label>
+            </value>
+            <value>
+                <fullName>Week Off</fullName>
+                <default>false</default>
+                <label>Week Off</label>
+            </value>
+            <value>
+                <fullName>Customer</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Customer</label>
+            </value>
+            <value>
+                <fullName>Direct Meeting</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Direct Meeting</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Builders Association</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Crushers Association</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Dealers Office</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>DIC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Financiers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Mining Office</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Ministry of Commerce</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit</controllingFieldValue>
+            <valueName>Pollution Board</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call</controllingFieldValue>
+            <valueName>Home Telecalling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call</controllingFieldValue>
+            <valueName>Builders Association - Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call</controllingFieldValue>
+            <valueName>Financiers - Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call</controllingFieldValue>
+            <valueName>Ministry Of Commerce - Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call</controllingFieldValue>
+            <valueName>Pollution Board - Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Head Office Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Leave</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Travel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Virtual Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Work From Home</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Week Off</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit - Company</controllingFieldValue>
+            <valueName>Customer - Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Call - Company</controllingFieldValue>
+            <valueName>Customer - Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Visit - Other</controllingFieldValue>
+            <controllingFieldValue>Call - Other</controllingFieldValue>
+            <valueName>Promotional Activity</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

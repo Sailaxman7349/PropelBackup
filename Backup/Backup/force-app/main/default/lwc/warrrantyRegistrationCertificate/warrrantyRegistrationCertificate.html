@@ -1,0 +1,28 @@
+<template>
+    <div class ="custom-datatable slds-grid slds-gutters slds-align_absolute-center">
+    <lightning-card>
+        <c-am_custom-types key-field="id" data={data} columns={columns} hide-checkbox-column="true"
+        onbooleanchanged={booleanChanged} onsave={handleOnsave} wrap-table-header="true">
+    </c-am_custom-types>
+    </lightning-card>
+    </div>
+    
+    <div class ="custom-datatable slds-grid slds-gutters slds-align_absolute-center">
+    <lightning-card>
+        <c-am_custom-types key-field="id" data={equipmentData} columns={equipmentColumn} hide-checkbox-column="true"
+        onbooleanchanged={booleanChanged} onsave={handleOnsave} wrap-table-header="true">
+    </c-am_custom-types>
+    </lightning-card>
+    </div>
+
+    <div if:true={showActions} class="c_footer">
+        <div class="slds-modal__footer">
+            <lightning-button variant="brand-outline" label="Cancel"  onclick={handleCancel} class="slds-m-left_x-small"></lightning-button>
+
+            <lightning-button variant="brand" label="Save" onclick={handleOnsave} class="slds-m-left_x-small"></lightning-button>
+            
+        </div>
+    </div>  
+
+
+</template>

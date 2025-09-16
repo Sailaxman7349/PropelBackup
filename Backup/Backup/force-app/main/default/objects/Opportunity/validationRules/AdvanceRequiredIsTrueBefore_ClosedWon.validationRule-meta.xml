@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AdvanceRequiredIsTrueBefore_ClosedWon</fullName>
+    <active>true</active>
+    <description>Advance Required Field should be True before marking the Opportunity as Closed Won</description>
+    <errorConditionFormula>IF(ISPICKVAL(StageName, &quot;Closed Won&quot;), IF(Advance_Required__c &amp;&amp; ISBLANK(Advance_Amount__c), TRUE, FALSE) ,FALSE)</errorConditionFormula>
+    <errorMessage>Opportunity cannot be marked as Closed Won unless Advance Amount is provided when Advance Required is checked.</errorMessage>
+</ValidationRule>

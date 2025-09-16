@@ -1,0 +1,11 @@
+.custom-datatable {
+    width: 99%;
+}
+.c_footer {
+	position: sticky !important;
+	bottom: 0 !important;
+	z-index: 2;
+}
+.slds-modal__footer {
+	text-align: center !important;
+}

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Activity Result --></label>
+    <name>Activity_Result__c</name>
+    <picklistValues>
+        <masterLabel>Activity Done</masterLabel>
+        <translation><!-- Activity Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance Collected</masterLabel>
+        <translation><!-- Advance Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance Received</masterLabel>
+        <translation><!-- Advance Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appointment Made</masterLabel>
+        <translation><!-- Appointment Made --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Attended</masterLabel>
+        <translation><!-- Attended --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billed</masterLabel>
+        <translation><!-- Billed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collected</masterLabel>
+        <translation><!-- Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Completed</masterLabel>
+        <translation><!-- Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Courtesy Visit</masterLabel>
+        <translation><!-- Courtesy Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Collected</masterLabel>
+        <translation><!-- Data Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Data Not Collected</masterLabel>
+        <translation><!-- Data Not Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disqualified</masterLabel>
+        <translation><!-- Disqualified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disqualified Contact</masterLabel>
+        <translation><!-- Disqualified Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate Lead</masterLabel>
+        <translation><!-- Duplicate Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email In-person</masterLabel>
+        <translation><!-- Email In-person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enquiry Registered</masterLabel>
+        <translation><!-- Enquiry Registered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Escalated to HO</masterLabel>
+        <translation><!-- Escalated to HO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow Up Completed</masterLabel>
+        <translation><!-- Follow Up Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow up</masterLabel>
+        <translation><!-- Follow up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Enquiry</masterLabel>
+        <translation><!-- General Enquiry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Meeting Completed</masterLabel>
+        <translation><!-- HO Meeting Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Visit Completed</masterLabel>
+        <translation><!-- HO Visit Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HO Visit with Customer</masterLabel>
+        <translation><!-- HO Visit with Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Follow Up</masterLabel>
+        <translation><!-- In Follow Up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Informed to Project Engineer</masterLabel>
+        <translation><!-- Informed to Project Engineer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Informed to Service Engineer</masterLabel>
+        <translation><!-- Informed to Service Engineer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Issue Informed</masterLabel>
+        <translation><!-- Issue Informed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Issued</masterLabel>
+        <translation><!-- Issued --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting Completed</masterLabel>
+        <translation><!-- Meeting Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Attended</masterLabel>
+        <translation><!-- Not Attended --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Collected</masterLabel>
+        <translation><!-- Not Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Completed</masterLabel>
+        <translation><!-- Not Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Interested</masterLabel>
+        <translation><!-- Not Interested --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Issued</masterLabel>
+        <translation><!-- Not Issued --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Propel Scope</masterLabel>
+        <translation><!-- Not Propel Scope --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Responded</masterLabel>
+        <translation><!-- Not Responded --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Responding</masterLabel>
+        <translation><!-- Not Responding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Visited</masterLabel>
+        <translation><!-- Not Visited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not in Propel Scope</masterLabel>
+        <translation><!-- Not in Propel Scope --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Offer Given</masterLabel>
+        <translation><!-- Offer Given --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Finalized</masterLabel>
+        <translation><!-- Order Finalized --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Lost</masterLabel>
+        <translation><!-- Order Lost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Lost Discussion Done</masterLabel>
+        <translation><!-- Order Lost Discussion Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order Won</masterLabel>
+        <translation><!-- Order Won --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order not Finalized</masterLabel>
+        <translation><!-- Order not Finalized --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PO Collected</masterLabel>
+        <translation><!-- PO Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partially Collected</masterLabel>
+        <translation><!-- Partially Collected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partially Completed</masterLabel>
+        <translation><!-- Partially Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending/Postponed</masterLabel>
+        <translation><!-- Pending/Postponed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registered as Dissatisfied</masterLabel>
+        <translation><!-- Registered as Dissatisfied --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registered the Customer Complaint</masterLabel>
+        <translation><!-- Registered the Customer Complaint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Site Visit Completed</masterLabel>
+        <translation><!-- Site Visit Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Site Visit Done</masterLabel>
+        <translation><!-- Site Visit Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Support Done</masterLabel>
+        <translation><!-- Support Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Technical Discussion Done</masterLabel>
+        <translation><!-- Technical Discussion Done --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Timeline Delay</masterLabel>
+        <translation><!-- Timeline Delay --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Timeline Delay Escalation to HO</masterLabel>
+        <translation><!-- Timeline Delay Escalation to HO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Under Negotiation</masterLabel>
+        <translation><!-- Under Negotiation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Visit Completed</masterLabel>
+        <translation><!-- Visit Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Visited</masterLabel>
+        <translation><!-- Visited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Week Off Completed</masterLabel>
+        <translation><!-- Week Off Completed --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Time_Slots__c</fullName>
+    <label>Time Slots</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>12AM - 1AM</fullName>
+                <default>false</default>
+                <label>12AM - 1AM</label>
+            </value>
+            <value>
+                <fullName>1AM - 2AM</fullName>
+                <default>false</default>
+                <label>1AM - 2AM</label>
+            </value>
+            <value>
+                <fullName>2AM - 3AM</fullName>
+                <default>false</default>
+                <label>2AM - 3AM</label>
+            </value>
+            <value>
+                <fullName>3AM - 4AM</fullName>
+                <default>false</default>
+                <label>3AM - 4AM</label>
+            </value>
+            <value>
+                <fullName>4AM - 5AM</fullName>
+                <default>false</default>
+                <label>4AM - 5AM</label>
+            </value>
+            <value>
+                <fullName>5AM - 6AM</fullName>
+                <default>false</default>
+                <label>5AM - 6AM</label>
+            </value>
+            <value>
+                <fullName>6AM - 7AM</fullName>
+                <default>false</default>
+                <label>6AM - 7AM</label>
+            </value>
+            <value>
+                <fullName>7AM - 8AM</fullName>
+                <default>false</default>
+                <label>7AM - 8AM</label>
+            </value>
+            <value>
+                <fullName>8AM - 9AM</fullName>
+                <default>false</default>
+                <label>8AM - 9AM</label>
+            </value>
+            <value>
+                <fullName>9AM - 10AM</fullName>
+                <default>false</default>
+                <label>9AM - 10AM</label>
+            </value>
+            <value>
+                <fullName>10 AM - 11 AM</fullName>
+                <default>false</default>
+                <label>10 AM - 11 AM</label>
+            </value>
+            <value>
+                <fullName>11AM - 12PM</fullName>
+                <default>false</default>
+                <label>11AM - 12PM</label>
+            </value>
+            <value>
+                <fullName>12PM - 1PM</fullName>
+                <default>false</default>
+                <label>12PM - 1PM</label>
+            </value>
+            <value>
+                <fullName>1PM - 2PM</fullName>
+                <default>false</default>
+                <label>1PM - 2PM</label>
+            </value>
+            <value>
+                <fullName>2PM- 3PM</fullName>
+                <default>false</default>
+                <label>2PM- 3PM</label>
+            </value>
+            <value>
+                <fullName>3PM- 4PM</fullName>
+                <default>false</default>
+                <label>3PM- 4PM</label>
+            </value>
+            <value>
+                <fullName>4PM - 5PM</fullName>
+                <default>false</default>
+                <label>4PM - 5PM</label>
+            </value>
+            <value>
+                <fullName>5PM - 6PM</fullName>
+                <default>false</default>
+                <label>5PM - 6PM</label>
+            </value>
+            <value>
+                <fullName>6PM - 7PM</fullName>
+                <default>false</default>
+                <label>6PM - 7PM</label>
+            </value>
+            <value>
+                <fullName>7PM - 8PM</fullName>
+                <default>false</default>
+                <label>7PM - 8PM</label>
+            </value>
+            <value>
+                <fullName>8PM - 9PM</fullName>
+                <default>false</default>
+                <label>8PM - 9PM</label>
+            </value>
+            <value>
+                <fullName>9PM - 10PM</fullName>
+                <default>false</default>
+                <label>9PM - 10PM</label>
+            </value>
+            <value>
+                <fullName>10PM - 11PM</fullName>
+                <default>false</default>
+                <label>10PM - 11PM</label>
+            </value>
+            <value>
+                <fullName>11PM - 12AM</fullName>
+                <default>false</default>
+                <label>11PM - 12AM</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

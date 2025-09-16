@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/o/Warranty_Registration_Certificate__c/new?useRecordTypeCheck=1
+&amp;defaultFieldValues=
+Machine_Model_Name__c={!URLENCODE(Case.Machine_Model_Name__c)},
+Machine_Serial_Number__c={!URLENCODE(Case.Machine_Serial_Number__c)},
+Machine_Type_Name__c={!URLENCODE(Case.Machine_Type_Name__c)},
+Activity__c={!Case.Id}</url>
+</WebLink>

@@ -1,0 +1,57 @@
+.container {
+  padding: 20px;
+  text-align: center; /* Center-align the content within the container */
+}
+
+.header {
+  font-weight: bold; /* Make the header text bold */
+  font-size: 16px; /* Set the font size as needed */
+  margin-bottom: 20px; /* Add space between header and other elements */
+}
+.currency-field {
+  text-align: left;
+  max-width: 300px;
+  margin-top: 20px;
+}
+.spacer {
+  margin-bottom: 20px; /* Space between header and table */
+  
+}
+.additional-rows {
+  margin-top: 20px;
+}
+
+.info-line {
+  padding: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: flex-end; /* Align items to the right */
+}
+
+.info-label {
+  margin-right: 10px; /* Adjust space between label and value */
+  text-align: right; /* Align label to the right */
+}
+.custom-grid {
+margin-top: 20px; /* Adjust the top margin as needed */
+text-align: right; /* Align the grids to the right */
+}
+.slds-grid {
+margin-bottom: 10px; /* Space between each grid */
+}
+.slds-col {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+.slds-col span {
+margin-right: 1px; /* Adjust this value to reduce the gap */
+}
+.info-value {
+  font-weight: normal; /* Adjust value font weight */
+  /* Add other styles if needed */
+}
+
+.red-text {
+  color: red;
+}

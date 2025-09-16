@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_DARs</fullName>
+    <columns>NAME</columns>
+    <columns>Company_Name_Formula__c</columns>
+    <columns>Activity_Purpose__c</columns>
+    <columns>TravelUser__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>From_date_formula__c</columns>
+    <columns>Entry_DateTime__c</columns>
+    <columns>Exit_DateTime__c</columns>
+    <columns>RECORDTYPE</columns>
+    <filterScope>Everything</filterScope>
+    <label>All DARs</label>
+</ListView>

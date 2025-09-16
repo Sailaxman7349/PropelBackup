@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <assignments>
+        <name>Initialize_Time_Values</name>
+        <label>Initialize Time Values</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>12AM - 1AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>1AM - 2AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>2AM - 3AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>3AM - 4AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>4AM - 5AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>5AM - 6AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>6AM - 7AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>7AM - 8AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>8AM - 9AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>9AM - 10AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>10 AM - 11 AM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>11AM - 12PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>12PM - 1PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>1PM - 2PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>2PM- 3PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>3PM- 4PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>4PM - 5PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>5PM - 6PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>6PM - 7PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>7PM - 8PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>8PM - 9PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>9PM - 10PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>10PM - 11PM</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TimeValues</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>11PM - 12AM</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_1</targetReference>
+        </connector>
+    </assignments>
+    <environments>Default</environments>
+    <interviewLabel>AM_Create Hourly Line Items {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>AM_Create Hourly Line Items</label>
+    <loops>
+        <name>Loop_1</name>
+        <label>Loop 1</label>
+        <locationX>176</locationX>
+        <locationY>431</locationY>
+        <collectionReference>TimeValues</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Create_Hourly_Line_Item</targetReference>
+        </nextValueConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Hourly_Line_Item</name>
+        <label>Create Hourly Line Item</label>
+        <locationX>264</locationX>
+        <locationY>539</locationY>
+        <connector>
+            <targetReference>Loop_1</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Hour_to_Hour_Progress_Report__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Time_Slots__c</field>
+            <value>
+                <elementReference>Loop_1</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Hourly_Line_Item__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Initialize_Time_Values</targetReference>
+        </connector>
+        <object>Hourly_Progress_Report__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>lineItem1</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Hourly_Line_Item__c</objectType>
+    </variables>
+    <variables>
+        <name>TimeValues</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

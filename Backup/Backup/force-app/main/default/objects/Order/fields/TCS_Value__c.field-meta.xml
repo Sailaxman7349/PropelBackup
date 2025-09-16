@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TCS_Value__c</fullName>
+    <formula>IF( Price_Recalculated__c  == false, (LineItems_Total__c +  Erection_Commissioning__c +  Boarding_Lodging__c +  OverHeads_Value__c +  Transportation_Value__c +  Insurance_Value__c +  Tax_Value__c ) * ( TCS__c),(LineItems_Total__c + Tax_Value__c) *  TCS__c  )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>TCS Value</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

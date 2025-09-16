@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Group__c</fullName>
+    <label>Account Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>YDOM</fullName>
+                <default>false</default>
+                <label>AV:Domestic Customer - Goods</label>
+            </value>
+            <value>
+                <fullName>YEXP</fullName>
+                <default>false</default>
+                <label>AV:Export Customer - Goods</label>
+            </value>
+            <value>
+                <fullName>YBRN</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Branch Customer</label>
+            </value>
+            <value>
+                <fullName>YSED</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Domestic Customer - Service</label>
+            </value>
+            <value>
+                <fullName>YEMP</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Employee Customer Group</label>
+            </value>
+            <value>
+                <fullName>YSEI</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Export Customer - Services</label>
+            </value>
+            <value>
+                <fullName>YINT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Inter Company Customer</label>
+            </value>
+            <value>
+                <fullName>YJOB</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Job Work Customer</label>
+            </value>
+            <value>
+                <fullName>YONE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:One Time Customer</label>
+            </value>
+            <value>
+                <fullName>YSUB</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AV:Sub Contract Customers</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

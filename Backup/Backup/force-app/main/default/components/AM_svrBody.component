@@ -1,0 +1,383 @@
+<apex:component >
+    <apex:attribute name="svr" type="Service_Visit_Report__c" description="SVR Record" required="true"/>
+    <apex:attribute name="caseCreatedDate" type="DateTime" description="Case CreatedDate" required="true"/>
+    <apex:attribute name="imageURL" type="String" description="URL of the signature image" required="false"/>
+    <!-- <div style="border: 1px solid black;"> -->
+    <html>
+        <head>
+            <style type="text/css" media="print">
+                @page {
+                    size: A4;
+                    @top-center {
+                        content: element(header);
+                    }
+                    @bottom-center {
+                        content: element(footer);
+                    }
+                    @bottom-right {
+                        font-family: Arial Unicode MS;
+                        font-size: 6pt;
+                        content: " ";
+                    }
+                }
+                div.header {
+                    padding: 2px;
+                    position: running(header);
+                }
+                div.body {
+                    padding: 4px;
+                }
+                div.footer {
+                    display: block;
+                    padding: 5px;
+                    position: running(footer);
+                }     
+                .pagenumber:before {
+                    content: counter(page);
+                }
+                .pagecount:before {
+                    content: counter(pages);
+                }
+                .table-container {
+                    font-weight: lighter;
+                    font-family: verdana;
+                    font-size: 9px;
+                    border: 1px solid black;
+                    width: 100%;        
+                }
+                .page-break {
+                    page-break-before: always;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="footer">
+                <div style="font-weight:bold;font-family:verdana;font-size:9px;">Page <span class="pagenumber"/> of <span class="pagecount"/></div>
+            </div>
+            <div style="text-align: center;">
+                <h1 style="font-family: verdana; font-size: 14px; font-weight: bold;">SERVICE VISIT REPORT</h1>
+            </div>
+            <table class="table-container" style="margin-top:0px; page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>CALL Number</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Complaint</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Reporting</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>Date &amp; Time of Completion</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!svr.Case__r.Complaint_Activity_Id__c}" /> , &nbsp; <apex:outputText value="{!svr.Case__r.CaseNumber}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!caseCreatedDate}" />
+                            </apex:outputText>
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!svr.Case__r.Engineer_Reached_Date__c}" />
+                            </apex:outputText>
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy} {0,time,hh:mm:ss a}">
+                                <apex:param value="{!svr.Date_Time_of_Completion__c}" />
+                            </apex:outputText>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: top;">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            CUSTOMER NAME &amp; Site Location 
+                        </div>
+                        <div style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding-right: 5px;">
+                            {!svr.Case__r.Account.Name}<br/>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Name))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Name}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Service_Region__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Service_Region__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_Address1__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_Address1__c}" />, &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_Address_2__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_Address_2__c}" />, &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_Address_3__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_Address_3__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_City__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_City__c}" /> &nbsp; - &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_District__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_District__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_State__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_State__c}" /><br/>
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_Country__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_Country__c}" /> &nbsp; - &nbsp;
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!NOT(ISBLANK(svr.Case__r.Plant__r.Plant_Pincode__c))}">
+                                <apex:outputText value="{!svr.Case__r.Plant__r.Plant_Pincode__c}" /><br/>
+                            </apex:outputPanel>
+                        </div>
+                    </td>
+                    <td style="text-align: left; vertical-align: top;">
+                        <div style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Contact Person Name 
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!svr.Case__r.Contact.Name}" />
+                            </span>
+                        </div>
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                Mobile No.  
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!svr.Case__r.ContactPhone}" />
+                            </span>
+                        </p>
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                E Mail ID  
+                            </span>
+                            <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                                <apex:outputText value="{!svr.Case__r.ContactEmail}" />
+                            </span>
+                        </p>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: top;">
+                        <span style="font-weight: bold; font-family: verdana; margin-bottom: 0;">
+                            Complaint Requested by Details:
+                        </span>
+                        <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <apex:outputText value="{!svr.Complaint_Raised_by__c}" />
+                        </span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span style="font-weight: bold; font-family: verdana; margin-bottom: 0;">
+                            Nature of complaints:  
+                        </span>
+                        <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <apex:outputText value="{!svr.Case__r.Voice_of_Customer__c}" />
+                        </span>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>PLANT (TPH)</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>STAGE</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>MODEL</div>
+                        </th>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold">
+                            <div>SCOPE</div>
+                        </th> 
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!svr.Case__r.Plant__r.TPH_Plant_Capacity__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!svr.Case__r.Plant__r.Stage__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!svr.Model__c}" />
+                        </td>
+                        <td style="text-align: center; vertical-align: top;">
+                            <apex:outputText value="{!svr.Case__r.Scope_of_the_Plant__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; vertical-align: top; font-weight:bold" colspan="2">
+                            <div style="font-size: 13px">APPLICATION DETAILS</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top; width:50%">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px;">Blasted Ore  /  Rock Braking Ore</div>
+                        </td>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Blasted_Ore_Rock_Braking_Ore__c}" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px;">Drill Hole Size meant for Blasting (mm)</div>
+                        </td>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Drill_Hole_Size_meant_for_Blasting_mm__c}" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px;">Type &amp; Size of Feeding Equipment</div>
+                        </td>
+                        <td style="text-align: left; vertical-align: top;">
+                            {!svr.Type_of_the_Feeding_Equipment__c} &nbsp; - &nbsp; {!svr.Size_of_Feeding_Equipment__c}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px;">Customer revised Layout without Intimation</div>
+                        </td>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputPanel rendered="{!svr.Revised_Layout_without_Intimation__c == true}">
+                                <apex:outputText value="Yes" />
+                            </apex:outputPanel>
+                            <apex:outputPanel rendered="{!svr.Revised_Layout_without_Intimation__c == false}">
+                                <apex:outputText value="No" />
+                            </apex:outputPanel>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <div style="font-weight: bold; font-family: verdana; font-size: 9px;">Ambient Temperature in Deg. Centigrade</div>
+                        </td>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Ambient_Temperature_in_Deg_Centigrade__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <tr>
+                    <td style="text-align: left; vertical-align: top;">
+                        <span style="font-weight: bold; font-family: verdana; margin-bottom: 0;">
+                            Hour Meter Reading (HMR): 
+                        </span>
+                        <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <apex:outputText value="{!svr.Hour_Meter_Reading__c}" />
+                        </span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span style="font-weight: bold; font-family: verdana; margin-bottom: 0;">
+                            Commissioning Month &amp; Year:
+                        </span>
+                        <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            <apex:outputText value="{0,date,dd/MM/yyyy}">
+                                <apex:param value="{!svr.Commissioning_Month_Year__c}" />
+                            </apex:outputText>
+                        </span>
+                    </td>
+                </tr>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: left; vertical-align: top; font-weight:bold">
+                            <div>Observations / Action Taken</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Observations__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: left; vertical-align: top; font-weight:bold">
+                            <div>Maintenance Observation / Suggestions for Customer</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Maintenance_Observation__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <br/>
+            <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+                <thead>
+                    <tr>
+                        <th style="text-align: left; vertical-align: top; font-weight:bold">
+                            <div>Recommended Spares</div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="text-align: left; vertical-align: top;">
+                            <apex:outputText value="{!svr.Maintenance_Observation_Suggestions_fo__c}" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div style="padding:6px">
+                <table style="page-break-inside: avoid;">
+                    <td style="text-align: left; vertical-align: top;">
+                        <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                            {!$label.SIGNATURE_OF_CUSTOMER}
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.NAME_Contact_Number}: 
+                            </span>
+                            <span style="font-weight: lighter; margin-right: 5px;">
+                                {!svr.Case__r.Contact.Name} &nbsp; &amp; &nbsp; {!svr.Case__r.Contact.Designation__c} &nbsp; &amp; &nbsp; {!svr.Case__r.ContactMobile}<br/>
+                            </span>
+                            <br/>
+                            <span style="font-weight: bolder; padding-right: 5px;">
+                                {!$label.Signature}:
+                            </span>
+                            <apex:image url="{!imageURL}" width="80px" height="50px"/>
+                        </p>
+                    </td>
+                </table>    
+            </div>
+        </body>
+    </html>
+</apex:component>

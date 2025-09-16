@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealer_Name__c</fullName>
+    <label>Dealer Name</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Madhura Engineering Services Private Limited</fullName>
+                <default>false</default>
+                <label>Madhura Engineering Services Private Limited</label>
+            </value>
+            <value>
+                <fullName>EsdeeInfra Industries Pvt Ltd</fullName>
+                <default>false</default>
+                <label>EsdeeInfra Industries Pvt Ltd</label>
+            </value>
+            <value>
+                <fullName>Xonbary Business Technology</fullName>
+                <default>false</default>
+                <label>Xonbary Business Technology</label>
+            </value>
+            <value>
+                <fullName>Coral Engion Private Limited</fullName>
+                <default>false</default>
+                <label>Coral Engion Private Limited</label>
+            </value>
+            <value>
+                <fullName>Adrik Solutions private limited</fullName>
+                <default>false</default>
+                <label>Adrik Solutions private limited</label>
+            </value>
+            <value>
+                <fullName>Equipage Infracore Private Limited (EIPL)</fullName>
+                <default>false</default>
+                <label>Equipage Infracore Private Limited (EIPL)</label>
+            </value>
+            <value>
+                <fullName>Constech Heavey Equipment Pvt. Ltd</fullName>
+                <default>false</default>
+                <label>Constech Heavey Equipment Pvt. Ltd</label>
+            </value>
+            <value>
+                <fullName>AIMS Sales &amp; Service Pvt.Ltd</fullName>
+                <default>false</default>
+                <label>AIMS Sales &amp; Service Pvt.Ltd</label>
+            </value>
+            <value>
+                <fullName>Vak Consequip Solutions</fullName>
+                <default>false</default>
+                <label>Vak Consequip Solutions</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

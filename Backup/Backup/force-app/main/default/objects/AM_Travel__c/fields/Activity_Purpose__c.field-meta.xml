@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Purpose__c</fullName>
+    <label>Activity Purpose</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Activity_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cold Call(Visit)</fullName>
+                <default>false</default>
+                <label>Cold Call(Visit)</label>
+            </value>
+            <value>
+                <fullName>Cold Call(Call)</fullName>
+                <default>false</default>
+                <label>Cold Call(Call)</label>
+            </value>
+            <value>
+                <fullName>Company Duty</fullName>
+                <default>false</default>
+                <label>Company Duty</label>
+            </value>
+            <value>
+                <fullName>Customer Discussion</fullName>
+                <default>false</default>
+                <label>Customer Discussion</label>
+            </value>
+            <value>
+                <fullName>Demo</fullName>
+                <default>false</default>
+                <label>Demo</label>
+            </value>
+            <value>
+                <fullName>DO Follow-up</fullName>
+                <default>false</default>
+                <label>DO Follow-up</label>
+            </value>
+            <value>
+                <fullName>Event Participation</fullName>
+                <default>false</default>
+                <label>Event Participation</label>
+            </value>
+            <value>
+                <fullName>General Discussion</fullName>
+                <default>false</default>
+                <label>General Discussion</label>
+            </value>
+            <value>
+                <fullName>Head Office Meeting</fullName>
+                <default>false</default>
+                <label>Head Office Meeting</label>
+            </value>
+            <value>
+                <fullName>HO Visit</fullName>
+                <default>false</default>
+                <label>HO Visit</label>
+            </value>
+            <value>
+                <fullName>HO Visit with Customer</fullName>
+                <default>false</default>
+                <label>HO Visit with Customer</label>
+            </value>
+            <value>
+                <fullName>Leave</fullName>
+                <default>false</default>
+                <label>Leave</label>
+            </value>
+            <value>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+                <label>Marketing</label>
+            </value>
+            <value>
+                <fullName>Meeting</fullName>
+                <default>false</default>
+                <label>Meeting</label>
+            </value>
+            <value>
+                <fullName>Training the Juniors</fullName>
+                <default>false</default>
+                <label>Training the Juniors</label>
+            </value>
+            <value>
+                <fullName>Virtual Meeting</fullName>
+                <default>false</default>
+                <label>Virtual Meeting</label>
+            </value>
+            <value>
+                <fullName>Advance Collection</fullName>
+                <default>false</default>
+                <label>Advance Collection</label>
+            </value>
+            <value>
+                <fullName>After Sales Support</fullName>
+                <default>false</default>
+                <label>After Sales Support</label>
+            </value>
+            <value>
+                <fullName>Appointment Made</fullName>
+                <default>false</default>
+                <label>Appointment Made</label>
+            </value>
+            <value>
+                <fullName>Commercial Discussion</fullName>
+                <default>false</default>
+                <label>Commercial Discussion</label>
+            </value>
+            <value>
+                <fullName>Commissioning Verification</fullName>
+                <default>false</default>
+                <label>Commissioning Verification</label>
+            </value>
+            <value>
+                <fullName>Courtesy Visit</fullName>
+                <default>false</default>
+                <label>Courtesy Visit</label>
+            </value>
+            <value>
+                <fullName>Customer Complaints Visit</fullName>
+                <default>false</default>
+                <label>Customer Complaints Visit</label>
+            </value>
+            <value>
+                <fullName>Customer Dis-satisfaction</fullName>
+                <default>false</default>
+                <label>Customer Dis-satisfaction</label>
+            </value>
+            <value>
+                <fullName>Customer Family Function</fullName>
+                <default>false</default>
+                <label>Customer Family Function</label>
+            </value>
+            <value>
+                <fullName>Customer HO Visit</fullName>
+                <default>false</default>
+                <label>Customer HO Visit</label>
+            </value>
+            <value>
+                <fullName>Data Collection</fullName>
+                <default>false</default>
+                <label>Data Collection</label>
+            </value>
+            <value>
+                <fullName>Enquiry Register</fullName>
+                <default>false</default>
+                <label>Enquiry Register</label>
+            </value>
+            <value>
+                <fullName>Enquiry Visit</fullName>
+                <default>false</default>
+                <label>Enquiry Visit</label>
+            </value>
+            <value>
+                <fullName>Erection Issue</fullName>
+                <default>false</default>
+                <label>Erection Issue</label>
+            </value>
+            <value>
+                <fullName>Exclusive Courtesy Visit</fullName>
+                <default>false</default>
+                <label>Exclusive Courtesy Visit</label>
+            </value>
+            <value>
+                <fullName>Follow-up</fullName>
+                <default>false</default>
+                <label>Follow-up</label>
+            </value>
+            <value>
+                <fullName>Gift Issuance</fullName>
+                <default>false</default>
+                <label>Gift Issuance</label>
+            </value>
+            <value>
+                <fullName>HO Lead</fullName>
+                <default>false</default>
+                <label>HO Lead</label>
+            </value>
+            <value>
+                <fullName>HO visit with the Customer</fullName>
+                <default>false</default>
+                <label>HO visit with the Customer</label>
+            </value>
+            <value>
+                <fullName>Installation Status Checking</fullName>
+                <default>false</default>
+                <label>Installation Status Checking</label>
+            </value>
+            <value>
+                <fullName>Layout Discussion</fullName>
+                <default>false</default>
+                <label>Layout Discussion</label>
+            </value>
+            <value>
+                <fullName>Negotiation Visit</fullName>
+                <default>false</default>
+                <label>Negotiation Visit</label>
+            </value>
+            <value>
+                <fullName>Offer Discussion</fullName>
+                <default>false</default>
+                <label>Offer Discussion</label>
+            </value>
+            <value>
+                <fullName>Order Lost Collection</fullName>
+                <default>false</default>
+                <label>Order Lost Collection</label>
+            </value>
+            <value>
+                <fullName>Order Lost Discussion</fullName>
+                <default>false</default>
+                <label>Order Lost Discussion</label>
+            </value>
+            <value>
+                <fullName>PI Discussion</fullName>
+                <default>false</default>
+                <label>PI Discussion</label>
+            </value>
+            <value>
+                <fullName>PIS Collection</fullName>
+                <default>false</default>
+                <label>PIS Collection</label>
+            </value>
+            <value>
+                <fullName>Plant Inauguration</fullName>
+                <default>false</default>
+                <label>Plant Inauguration</label>
+            </value>
+            <value>
+                <fullName>PO Collection</fullName>
+                <default>false</default>
+                <label>PO Collection</label>
+            </value>
+            <value>
+                <fullName>Project Status Checking</fullName>
+                <default>false</default>
+                <label>Project Status Checking</label>
+            </value>
+            <value>
+                <fullName>Ring Fencing Visit</fullName>
+                <default>false</default>
+                <label>Ring Fencing Visit</label>
+            </value>
+            <value>
+                <fullName>Service Issue</fullName>
+                <default>false</default>
+                <label>Service Issue</label>
+            </value>
+            <value>
+                <fullName>Site Visit Taken</fullName>
+                <default>false</default>
+                <label>Site Visit Taken</label>
+            </value>
+            <value>
+                <fullName>Spares Issue</fullName>
+                <default>false</default>
+                <label>Spares Issue</label>
+            </value>
+            <value>
+                <fullName>Technical Discussion</fullName>
+                <default>false</default>
+                <label>Technical Discussion</label>
+            </value>
+            <value>
+                <fullName>Gift Issuance - Entity</fullName>
+                <default>false</default>
+                <label>Gift Issuance - Entity</label>
+            </value>
+            <value>
+                <fullName>Data Collection - Entity</fullName>
+                <default>false</default>
+                <label>Data Collection - Entity</label>
+            </value>
+            <value>
+                <fullName>Tele calling Follow ups</fullName>
+                <default>false</default>
+                <label>Tele calling Follow ups</label>
+            </value>
+            <value>
+                <fullName>Week Off</fullName>
+                <default>false</default>
+                <label>Week Off</label>
+            </value>
+            <value>
+                <fullName>Meeting With Customer</fullName>
+                <default>false</default>
+                <label>Meeting With Customer</label>
+            </value>
+            <value>
+                <fullName>Internal Team Meeting</fullName>
+                <default>false</default>
+                <label>Internal Team Meeting</label>
+            </value>
+            <value>
+                <fullName>Annual Business Meet</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Annual Business Meet</label>
+            </value>
+            <value>
+                <fullName>Cold Call</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cold Call</label>
+            </value>
+            <value>
+                <fullName>E&amp;C</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>E&amp;C</label>
+            </value>
+            <value>
+                <fullName>Negotiation Call</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Negotiation Call</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Purchase</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Purchase</label>
+            </value>
+            <value>
+                <fullName>Service</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Service</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Pollution Board - Call</controllingFieldValue>
+            <controllingFieldValue>Builders Association - Call</controllingFieldValue>
+            <controllingFieldValue>Home Telecalling</controllingFieldValue>
+            <controllingFieldValue>Ministry Of Commerce - Call</controllingFieldValue>
+            <valueName>Virtual Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pollution Board - Call</controllingFieldValue>
+            <controllingFieldValue>Mining Office</controllingFieldValue>
+            <controllingFieldValue>Ministry of Commerce</controllingFieldValue>
+            <controllingFieldValue>Pollution Board</controllingFieldValue>
+            <controllingFieldValue>Builders Association - Call</controllingFieldValue>
+            <controllingFieldValue>Builders Association</controllingFieldValue>
+            <controllingFieldValue>Crushers Association</controllingFieldValue>
+            <controllingFieldValue>Dealers Office</controllingFieldValue>
+            <controllingFieldValue>DIC</controllingFieldValue>
+            <controllingFieldValue>Home Telecalling</controllingFieldValue>
+            <controllingFieldValue>Ministry Of Commerce - Call</controllingFieldValue>
+            <valueName>Data Collection - Entity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Work From Home</controllingFieldValue>
+            <valueName>Tele calling Follow ups</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Week Off</controllingFieldValue>
+            <valueName>Week Off</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mining Office</controllingFieldValue>
+            <controllingFieldValue>Ministry of Commerce</controllingFieldValue>
+            <controllingFieldValue>Pollution Board</controllingFieldValue>
+            <controllingFieldValue>Builders Association</controllingFieldValue>
+            <controllingFieldValue>Crushers Association</controllingFieldValue>
+            <controllingFieldValue>DIC</controllingFieldValue>
+            <valueName>Event Participation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mining Office</controllingFieldValue>
+            <controllingFieldValue>Ministry of Commerce</controllingFieldValue>
+            <controllingFieldValue>Pollution Board</controllingFieldValue>
+            <controllingFieldValue>Builders Association</controllingFieldValue>
+            <controllingFieldValue>Crushers Association</controllingFieldValue>
+            <controllingFieldValue>DIC</controllingFieldValue>
+            <controllingFieldValue>Financiers</controllingFieldValue>
+            <valueName>Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mining Office</controllingFieldValue>
+            <controllingFieldValue>Ministry of Commerce</controllingFieldValue>
+            <controllingFieldValue>Pollution Board</controllingFieldValue>
+            <controllingFieldValue>Builders Association</controllingFieldValue>
+            <controllingFieldValue>Crushers Association</controllingFieldValue>
+            <controllingFieldValue>DIC</controllingFieldValue>
+            <controllingFieldValue>Financiers</controllingFieldValue>
+            <valueName>Gift Issuance - Entity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Promotional Activity</controllingFieldValue>
+            <valueName>Marketing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Training the Juniors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Travel</controllingFieldValue>
+            <valueName>Company Duty</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <valueName>Demo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <valueName>Meeting With Customer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Virtual Meeting</controllingFieldValue>
+            <valueName>Internal Team Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <valueName>Cold Call(Call)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <valueName>Appointment Made</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <valueName>Data Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Erection Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Follow-up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>HO Lead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Order Lost Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>PIS Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Project Status Checking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Service Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Call</controllingFieldValue>
+            <valueName>Spares Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Cold Call(Visit)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <controllingFieldValue>Head Office Visit</controllingFieldValue>
+            <valueName>HO Visit with Customer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Advance Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>After Sales Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Commercial Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Commissioning Verification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Courtesy Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Customer Complaints Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Customer Dis-satisfaction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Customer Family Function</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Enquiry Register</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Enquiry Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Exclusive Courtesy Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Gift Issuance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Installation Status Checking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Layout Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Negotiation Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Offer Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Order Lost Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>PI Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Plant Inauguration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>PO Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Ring Fencing Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Site Visit Taken</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer - Visit</controllingFieldValue>
+            <valueName>Technical Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dealers Office</controllingFieldValue>
+            <valueName>Customer Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financiers</controllingFieldValue>
+            <controllingFieldValue>Financiers - Call</controllingFieldValue>
+            <valueName>DO Follow-up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Financiers</controllingFieldValue>
+            <controllingFieldValue>Financiers - Call</controllingFieldValue>
+            <valueName>General Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Head Office Visit</controllingFieldValue>
+            <valueName>Head Office Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Head Office Visit</controllingFieldValue>
+            <valueName>HO Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Leave</controllingFieldValue>
+            <valueName>Leave</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

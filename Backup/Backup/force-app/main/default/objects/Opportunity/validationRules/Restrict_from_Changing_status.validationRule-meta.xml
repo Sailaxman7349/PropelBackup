@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_from_Changing_status</fullName>
+    <active>true</active>
+    <description>When an Opportunity is closed (Won/Lost), Sales Manager or State Head should NOT be able edit the opportunity stage. Can be edited only by Regional Head / Export Region Head/Export Global Head/MD.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(StageName),
+    OR(
+        ISPICKVAL(PRIORVALUE(StageName), &quot;Closed Won&quot;),
+        ISPICKVAL(PRIORVALUE(StageName), &quot;Closed Lost&quot;)
+    ),
+    NOT(
+        OR(
+            $Profile.Name = &quot;System Administrator&quot;,
+            $UserRole.Name = &quot;Regional Head Central&quot;,
+            $UserRole.Name = &quot;Regional Head East&quot;,
+            $UserRole.Name = &quot;Regional Head North&quot;,
+            $UserRole.Name = &quot;Regional Head South&quot;,
+            $UserRole.Name = &quot;Regional Head West&quot;,
+            $UserRole.Name = &quot;JMD&quot;,
+            $UserRole.Name = &quot;MD&quot;,
+            $UserRole.Name = &quot;Export Region Head 2&quot;,
+            $UserRole.Name = &quot;Export Global Head&quot;,
+            $UserRole.Name = &quot;Domestic &amp; Export Region 1 Head&quot;
+        )
+    ),
+NOT(
+        AND(
+            ISCHANGED(Manager_s_Comments__c),
+            $User.Id =  Owner.ManagerId 
+        )
+    ),
+NOT(
+        AND(
+            ISCHANGED(HO_Comments__c),
+            $Profile.Name =&apos;BDM&apos;
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Can be edited only by Regional Manager / Country Head / JMD / MD</errorMessage>
+</ValidationRule>

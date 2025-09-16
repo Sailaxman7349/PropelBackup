@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealer_Name__c</fullName>
+    <label>Spare Material supplied From</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>VAK Consequip Solution</fullName>
+                <default>false</default>
+                <label>VAK Consequip Solution</label>
+            </value>
+            <value>
+                <fullName>Constech Heavy Equipment Private Limited</fullName>
+                <default>false</default>
+                <label>Constech Heavy Equipment Private Limited</label>
+            </value>
+            <value>
+                <fullName>Adrik Soution private limited</fullName>
+                <default>false</default>
+                <label>Adrik Soution private limited</label>
+            </value>
+            <value>
+                <fullName>Aims Sales and Service Private Limited</fullName>
+                <default>false</default>
+                <label>Aims Sales and Service Private Limited</label>
+            </value>
+            <value>
+                <fullName>Coral Engicon Private Limited</fullName>
+                <default>false</default>
+                <label>Coral Engicon Private Limited</label>
+            </value>
+            <value>
+                <fullName>Equipepage Infra core Private Limited</fullName>
+                <default>false</default>
+                <label>Equipepage Infra core Private Limited</label>
+            </value>
+            <value>
+                <fullName>Madhura Engineering Service</fullName>
+                <default>false</default>
+                <label>Madhura Engineering Service</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

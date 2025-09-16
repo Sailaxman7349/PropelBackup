@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Stage__c</fullName>
+    <label>Case Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Case Registration</fullName>
+                <default>true</default>
+                <label>Case Registration</label>
+            </value>
+            <value>
+                <fullName>Engineer Allocation</fullName>
+                <default>false</default>
+                <label>Engineer Allocation</label>
+            </value>
+            <value>
+                <fullName>Engineer Action (Call)</fullName>
+                <default>false</default>
+                <label>Engineer Action (Call)</label>
+            </value>
+            <value>
+                <fullName>Engineer Action (Visit)</fullName>
+                <default>false</default>
+                <label>Engineer Action (Visit)</label>
+            </value>
+            <value>
+                <fullName>RM Final Action</fullName>
+                <default>false</default>
+                <label>RM Final Action</label>
+            </value>
+            <value>
+                <fullName>Closed</fullName>
+                <default>false</default>
+                <label>Closed</label>
+            </value>
+            <value>
+                <fullName>Short Closed</fullName>
+                <default>false</default>
+                <label>Short Closed</label>
+            </value>
+            <value>
+                <fullName>Re Open</fullName>
+                <default>false</default>
+                <label>Re Open</label>
+            </value>
+            <value>
+                <fullName>Assign to RM</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Assign to RM</label>
+            </value>
+            <value>
+                <fullName>Pending For Approval (Visit)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Pending For Approval (Visit)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

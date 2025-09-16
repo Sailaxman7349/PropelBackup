@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plant Stage --></label>
+    <name>Plant_Stage__c</name>
+    <picklistValues>
+        <masterLabel>20MM Crushing 2 stage</masterLabel>
+        <translation><!-- 20MM Crushing 2 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>40MM crushing 2 stage</masterLabel>
+        <translation><!-- 40MM crushing 2 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aggregates crushing 2 stage</masterLabel>
+        <translation><!-- Aggregates crushing 2 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aggregates crushing 3 stage</masterLabel>
+        <translation><!-- Aggregates crushing 3 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dry sand 3 stage</masterLabel>
+        <translation><!-- Dry sand 3 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GSB Crushing 2 stage</masterLabel>
+        <translation><!-- GSB Crushing 2 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soling crushing 1 stage</masterLabel>
+        <translation><!-- Soling crushing 1 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WMM crushing 2 stage</masterLabel>
+        <translation><!-- WMM crushing 2 stage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Washing sand 3 stage</masterLabel>
+        <translation><!-- Washing sand 3 stage --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

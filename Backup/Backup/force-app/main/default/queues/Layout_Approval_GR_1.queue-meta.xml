@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Layout Approval GR 1</name>
+    <queueMembers>
+        <users>
+            <user>nagu@propelind.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Layout__c</sobjectType>
+    </queueSobject>
+    <queueSobject>
+        <sobjectType>Task</sobjectType>
+    </queueSobject>
+</Queue>

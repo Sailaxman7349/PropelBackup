@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UE_and_Mobile_Plant_Installation_Case__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>UE and Mobile Plant Installation Case</label>
+    <referenceTo>Case</referenceTo>
+    <relationshipLabel>All Complaint Cases</relationshipLabel>
+    <relationshipName>All_Complaint_Cases</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

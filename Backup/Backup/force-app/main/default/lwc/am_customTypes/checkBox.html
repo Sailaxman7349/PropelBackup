@@ -1,0 +1,11 @@
+<template>
+    <template if:false={typeAttributes.isTotalRow}>
+        <c-am_custom-check-box
+        value= {value}
+        record-id= {typeAttributes.recordId}
+        column-name = {typeAttributes.column}
+        is-disabled = {typeAttributes.isDisabled}>
+        </c-am_custom-check-box>
+    </template>
+    
+</template>

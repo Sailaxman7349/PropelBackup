@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Reason_Direct_Vist</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISCHANGED(RM_Reassigned_Reason__c),
+    ISPICKVAL(Case_Stage__c,&quot;Engineer Action (Visit)&quot;),
+    ISPICKVAL(RM_Reassigned_Reason__c,&quot;Need Direct Visit Approval&quot;)
+)</errorConditionFormula>
+    <errorMessage>The reason &apos;Need Direct Visit Approval&apos; is not allowed in the &apos;Engineer Action (For Visit)&apos; stage</errorMessage>
+</ValidationRule>

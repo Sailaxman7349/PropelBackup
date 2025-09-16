@@ -1,0 +1,200 @@
+<template>
+    <lightning-card title="Tonnage Readings" variant="base">
+        <template if:true={isLoading}>
+            <lightning-spinner variant="brand" size="small"></lightning-spinner>
+        </template>
+
+        <template if:false={recordsAvailables}>
+            <div class="slds-align_absolute-center" style="height:5rem">{noRecords}</div>
+        </template>
+
+        <template if:true={recordsAvailables}>
+            <lightning-button label="Add Tonnage" onclick={addTonnageRecord} slot="actions"
+                class="slds-m-right_x-small"></lightning-button>
+            <lightning-layout>
+                <lightning-layout-item size="12">
+                    <div class="table-container" tabindex="0">
+                        <table
+                            class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered scrollable-table">
+                            <thead>
+                                <tr>
+                                    <th class="slds-col sticky-column-header slds-truncate slds-cell-wrap" scope="col">Date</th>
+                                    <template for:each={headerNames} for:item="item">
+                                        <th class="slds-col" scope="col" colspan="3" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" title="headerName">{item.headerName}</div>
+                                        </th>
+                                    </template>
+
+                                    <th colspan="3" scope="col" class="slds-col">
+                                        <div class="slds-truncate slds-cell-wrap">Total 1 Stage Crushing</div>
+                                    </th>
+                                    <th colspan="3" scope="col" class="slds-col">
+                                        <div class="slds-truncate slds-cell-wrap">Total 2 Stage Crushing</div>
+                                    </th>
+                                    <th colspan="3" scope="col" class="slds-col">
+                                        <div class="slds-truncate slds-cell-wrap">Total 3 Stage Crushing</div>
+                                    </th>
+
+                                    <th colspan="3" scope="col" class="slds-col">
+                                        <div class="slds-truncate slds-cell-wrap">Grand Total</div>
+                                    </th>
+                                    
+
+                                </tr>
+                                <tr class="slds-line-height_reset slds-gutters" style="height:25px">
+                                    <th class="slds-col sticky-column-header" scope="col">
+                                        <div class="slds-truncate slds-cell-wrap"></div>
+                                    </th>
+                                    <template for:each={headerNames} for:item="item">
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;"
+                                                title="START">Qty for the Day</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" title="CUM/month">CUM/month</div>
+                                        </th>
+                                        <th class="slds-col" scope="col" key={item.Id}>
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" title="Cumm till date">Cum till date</div>
+                                        </th>
+                                    </template>
+
+                                    <template for:each={repeatHeaders} for:item="header" for:index="index">
+                                        <th key={header} class="slds-col" scope="col">
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;" >Qty for the Day</div>
+                                        </th>
+                                        <th key={header} class="slds-col" scope="col">
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;">CUM/month</div>
+                                        </th>
+                                        <th key={header} class="slds-col" scope="col">
+                                            <div class="slds-truncate slds-cell-wrap" style="width: 80px;">Cum Till Date</div>
+                                        </th>
+                                    </template>
+                                </tr>
+
+                            </thead>
+                            <tbody>
+                                <tr class="slds-line-height_reset slds-gutters">
+                                    <td role="gridcell" class="sticky-column-body">
+                                        <div class="slds-truncate"></div>
+                                    </td>
+                                    <template for:each={headerNames} for:item="item">
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate"></div>
+                                        </td>
+                                        <td role="gridcell" key={item.Id}>
+                                            <div class="slds-truncate">{item.cumTillDateValueHeader}</div>
+                                        </td>
+                                    </template>
+                                    <td></td> <td></td> <td></td>
+                                    <td></td> <td></td> <td></td>
+                                    <td></td> <td></td> <td></td>
+                                    <td></td> <td></td> <td></td>
+                                </tr>
+                                <template for:each={readingValue} for:item="readingDate">
+                                    <tr class="slds-hint-parent slds-wrap" key={readingDate.date}>
+                                        <td role="gridcell" class="sticky-column-body" style="width: 100px;">
+                                            <div class="slds-truncate">{readingDate.date}</div>
+                                        </td>
+                                        <template for:each={readingDate.readings} for:item="reading">
+                                            <td data-recid={reading.readingId} key={reading.readingId}>
+                                                <template if:true={reading.active}>
+                                                <div align="center">
+                                                    <lightning-input type="number" style="width: 80px;" data-colname="QtyForTheDay"
+                                                        data-recid={reading.readingId} data-date={readingDate.date} data-parentid={reading.tonnageRecordId}
+                                                        name="QtyForTheDay" label="QtyForTheDay" variant="label-hidden" step=".01"
+                                                        value={reading.qtyForTheDay} onchange={handleQtyChange}>
+                                                    </lightning-input>
+                                                </div>
+                                            </template>
+                                            <template if:false={reading.active}>
+                                                <div class="slds-truncate">{reading.qtyForTheDay}</div>
+                                            </template>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId} role="gridcell">
+                                                <div class="slds-truncate">{reading.cumMonthValue}</div>
+                                            </td>
+                                            <td data-recid={reading.readingId} key={reading.readingId} role="gridcell">
+                                                <div class="slds-truncate">{reading.cumTillDateValue}</div>
+                                            </td>
+                                        </template>
+
+                                        <td role="gridcell">
+                                            <div class="slds-truncate ">{readingDate.totalStage1.qtyForTheDay}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage1.cumMonthValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage1.cumTillDateValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage2.qtyForTheDay}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage2.cumMonthValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage2.cumTillDateValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage3.qtyForTheDay}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage3.cumMonthValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.totalStage3.cumTillDateValue}</div>
+                                        </td>
+
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.grandTotal.totalQtyForTheDay}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.grandTotal.totalCumMonthValue}</div>
+                                        </td>
+                                        <td role="gridcell">
+                                            <div class="slds-truncate">{readingDate.grandTotal.totalCumTillDateValue}</div>
+                                        </td>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div if:true={displayFooter} class="c_footer">
+                        <div class="slds-modal__footer">
+                            <button class="slds-button slds-button_neutral" aria-label="Cancel and close"
+                                onclick={handleCancel}>Cancel
+                            </button>
+                            <button class="slds-button slds-button_brand" disabled={disableSaveAction}
+                                onclick={handleSave}>Save
+                            </button>
+                        </div>
+                    </div>
+                    <div if:false={displayFooter}>
+                        <lightning-layout multiple-rows="true" style="padding-top: 10px;">
+                            <lightning-layout-item size="12">
+                                <div class="slds-align_absolute-center">
+                                    <ul class="slds-button-group-row">
+                                        <li class="slds-button-group-item">
+                                            <lightning-button label="Previous" onclick={navigateToPreviousPage}
+                                                disabled={isPreviousDisabled}>
+                                            </lightning-button>
+                                        </li>
+                                        <li class="slds-button-group-item">
+                                            <lightning-button label="Next" onclick={navigateToNextPage}
+                                                disabled={isNextDisabled}>
+                                            </lightning-button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </lightning-layout-item>
+                        </lightning-layout>
+                    </div>
+                </lightning-layout-item>
+            </lightning-layout>
+        </template>
+    </lightning-card>
+</template>

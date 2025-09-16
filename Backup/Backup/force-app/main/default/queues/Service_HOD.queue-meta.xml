@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Service HOD</name>
+    <queueMembers>
+        <users>
+            <user>prabhu@propelind.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>AM_Claim__c</sobjectType>
+    </queueSobject>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

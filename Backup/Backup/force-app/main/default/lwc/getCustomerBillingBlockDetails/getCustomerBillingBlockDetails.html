@@ -1,0 +1,54 @@
+<template>
+  <lightning-card >
+    <div class="slds-p-around_medium">
+      <lightning-input
+        label="SAP Customer Code"
+        value={newCustomerCode}
+        onchange={handleCustomerCodeChange}
+        placeholder="Enter SAP Customer Code">
+      </lightning-input>
+      
+      <template if:true={newCustomerCode}>
+        <p>Entered SAP Customer Code: {newCustomerCode}</p>
+      </template>
+
+      <lightning-input
+        label="Date"
+        type="date"
+        value={selectedDate}
+        onchange={handleDateChange}
+        class="slds-m-top_small">
+      </lightning-input>
+
+      <lightning-dual-listbox
+        name="category"
+        label="Category Type"
+        source-label="Available Categories"
+        selected-label="Selected Categories"
+        options={categoryOptions}
+        value={selectedcategoryOptions}
+        onchange={handlecategoryOptionsChange}>
+      </lightning-dual-listbox>
+    <div class="slds-m-top_medium slds-text-align_center">
+      <lightning-button label="Fetch Details" onclick={fetchDetails} class="slds-m-top_small"></lightning-button>
+      <lightning-button label="Clear" onclick={clearAll} class="slds-m-left_medium"></lightning-button>
+    </div>
+
+      <template if:true={errorMessage}>
+            <div class="slds-text-color_error slds-m-top_medium slds-align_absolute-center">{errorMessage}</div>
+        </template>
+
+    <lightning-card if:true={showData} title="SAP Billing Block Details" class="table-class">
+      <template if:true={showData}>
+        <lightning-datatable
+          key-field="MANDT"
+          data={data}
+          columns={columns}
+          class="custom-datatable"
+          hide-checkbox-column>
+        </lightning-datatable>
+      </template>
+      </lightning-card>
+    </div>
+  </lightning-card>
+</template>

@@ -1,0 +1,292 @@
+<apex:component controller="AM_ProformaExtension">
+
+    <apex:attribute name="Order" type="Order" description="Order Record" required="true"/>
+    <apex:variable var="totalAmountInWords" value="{!TotalAmountInWords}"/>
+    <table class="table-container">
+        <tr>
+            <td style="text-align: center; ">
+                <p style="font-weight: bold; font-family: verdana; font-size: 13px; margin-bottom: 0;">
+                    <apex:outputText value="{!$Label.Propel_Name}" /> <br/> 
+                </p>
+                <p style="font-weight: lighter; font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    <apex:outputText value="{!$Label.Address_Line_1}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_2}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_3}" style="padding: 5px;" />
+                    <br />
+                    <apex:outputText value="{!$Label.Address_Line_4}" style="padding: 5px;" />
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <table class="table-container">
+        <tr>
+            <td style="text-align: center; ">
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px; padding: 10px; color: rgb(0, 0, 0); margin: 0;">
+                    {!$Label.Proforma_Invoice}
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <table class="table-container">
+        <tr>
+            <td style="text-align: left; vertical-align: top; width: 60%;">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    {!Order.Account.Name}
+                     <br /> 
+                    {!Order.Billing_Address_1__c}
+                    <br /> 
+                    {!Order.Billing_Address_2__c}
+                    <br /> 
+                    {!Order.Billing_Area__c}
+                    <br /> 
+                    {!Order.Billing_District__c}&nbsp;{!Order.BillingState__c}
+                    <br /> 
+                    {!Order.BillingCountry__c}&nbsp;{!Order.Billing_Postal_Code__c}
+                    <br /> 
+
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.GSTIN} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Account.GST_Number__c}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Mobile} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Contact__r.MobilePhone}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.E_Mail} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Contact__r.Email}" />
+                    </span>
+                </p>
+            </td>
+            <td style="text-align: left; width: 40%;">
+                <p style="font-family: verdana; font-size: 11px; margin-top: 2px; padding: 5px;">
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Date}:" />
+                    </span>
+                    <span style="font-weight: lighter;margin-bottom: 5px;">
+                        <apex:outputText style="font-weight:lighter;font-family:verdana;font-size:9PX;padding:3px" value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!Order.EffectiveDate}" />
+                        </apex:outputText>
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Order_Number} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.OrderNumber}" />
+                    </span>
+                    <br /> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Validity}:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Validity__c}" />
+                    </span>
+                    <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="Order Booked By:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Owner.Name}" />
+                    </span>
+                    <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Transportation}:" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Quote.Transportation__c}" />
+                    </span>
+                </p>
+            </td>
+        </tr>
+    </table>
+
+
+    <table  border="0.5px" style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%;"    cellspacing="0" cellpadding="4">
+        <tr>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.Product_Description}</th>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.HSN_CODE}</th>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.RATE}</th>
+            <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 25%;" rowspan="2" >{!$label.AMOUNT}</th>
+        </tr>
+        <tr></tr>
+        <tr>
+            <td style="text-align: center"><apex:outputField value="{!Order.Product_Description__c}"/></td>
+            <td style="text-align: center"> 
+                <apex:outputText >
+                    <apex:repeat value="{!hsnCodes}" var="hsn">
+                        {!hsn}<br/>
+                    </apex:repeat>
+                </apex:outputText>
+            </td>
+        
+            <td style="text-align: right"><apex:outputField value="{!Order.LineItems_Total__c}"/></td>
+            <td style="text-align: right"><apex:outputField value="{!Order.LineItems_Total__c}"/></td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <p style="font-weight: bold; font-family: verdana; font-size: 11px;margin-bottom: 0;text-align: center; ">
+                    <apex:outputText value="{!$Label.Bank_Deatils}" /> <br/> 
+                </p>
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;">
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Beneficiary_Name} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.Name}" />
+                    </span> <br/>  
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Bank} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.BankName__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Bank_Address} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.Bank_Address__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Account_Number} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.Account_Number__c}" />
+                    </span>
+                    <br/> 
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.Type_Of_Account} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.Type_Of_Account__c}" />
+                    </span>
+                    <br/>
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.IFSC_Code} :" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputText value="{!Order.Bank_Account__r.IFSC_Code__c}" />
+                    </span>
+                </p>
+            </td>
+            <td style="text-align: right">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;">
+                   
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!IF(ISBLANK(Order.GST__c), 'TAX', Order.GST__c)}" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputField value="{!Order.Tax__c}" />
+                    </span> 
+                    <br /> <br />
+                    <span style="font-weight: lighter; padding-right: 5px;">
+                        <apex:outputText value="{!$Label.TCS}" />
+                    </span>
+                    <span style="font-weight: lighter;">
+                        <apex:outputField value="{!Order.TCS__c}" />
+                    </span> 
+                    <br /> <br />
+                </p>
+            </td>
+            <td style="text-align: right">
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; text-align: right; padding: 5px;">
+                    
+                    <apex:outputField value="{!Order.Tax_Value__c}" />
+                    <br /> <br /> 
+                    <apex:outputField value="{!Order.TCS_Value__c}" />
+                    <br /> <br />
+                </p>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!totalAmountInWords}"/>
+            </td>
+            <td style="text-align: right;">
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.Total_Amount}"/>
+            </td>
+            <td style="text-align: right;">
+                <apex:outputField style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!Order.Grand_Total__c}"/>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.disclaimer_1}"/>
+                <hr style="border: none; border-bottom: 1px solid black; margin: 0;"/>
+                <br/>
+                <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.disclaimer_2}"/>
+            </td>
+            <td colspan="2">
+                    <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;text-align:center;">
+                    {!$Label.Company_Label}
+                    <br/><br/><br/><br/><br/><br/><br/><br/>
+                    {!$Label.AUTHORISED_SIGNATORY}
+                    </p>
+            </td>
+        </tr>
+    </table>
+    
+
+    
+    
+    <apex:outputPanel rendered="{!Order.Show_Line_Item__c}">
+        <div style="page-break-after: always"/>
+        <apex:variable var="serialNumbervar" value="{!NextSerialNumber}" />
+        <table style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%; margin-top: 0px;" border="0.5px" cellspacing="0" cellpadding="4">
+            <caption style="font-weight:bold;font-family:verdana;font-size:9PX; padding:2.5px; ">{!$label.Line_Items}</caption>
+            <tr>
+                <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 5%;" rowspan="2" >{!$label.SL_No}</th>
+                <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 45%;" rowspan="2" >{!$label.List_of_Equipments_and_Components}</th>
+                <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.Quantity}</th>
+                <apex:outputText rendered="{!Order.Show_Price__c}">
+                    <th align="center" style="font-weight: lighter; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.Value}</th>
+                </apex:outputText>
+                
+            </tr>
+            <tr></tr>
+    
+            <apex:repeat value="{!OrderItems}" var="line">
+                <tr>
+                    
+                    <td style="text-align: center"><apex:outputText value="{!IF(serialNumbervar != null, serialNumbervar, '')}"/>
+                        <apex:variable var="lineNo" value="{!serialNumbervar}"/>
+                        <apex:variable var="serialNumbervar" value="{!IF(lineNo != null, lineNo + 1, null)}"/></td>
+                        <td style="text-align: center">
+                            <apex:outputField value="{!line.Product2.Name}" />
+                            <apex:outputText rendered="{!NOT(ISBLANK(line.Product2.Description))}">
+                                <apex:outputText value="  -  " /> 
+                                <apex:outputField value="{!line.Product2.Description}" />
+                            </apex:outputText>
+                        </td>
+                    <td style="text-align: right"><apex:outputField value="{!line.Quantity}"/></td>
+                    <apex:outputText rendered="{!Order.Show_Price__c}">
+                        <td style="text-align: right"><apex:outputField value="{!line.TotalPrice}"/></td>
+                    </apex:outputText>
+                    
+                </tr>
+            </apex:repeat>
+    
+        </table>
+    </apex:outputPanel>
+    
+    
+        
+    
+</apex:component>

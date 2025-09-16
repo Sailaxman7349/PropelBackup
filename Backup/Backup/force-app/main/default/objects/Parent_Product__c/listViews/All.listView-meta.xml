@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Parent_Product__c</columns>
+    <columns>Child_Product__c</columns>
+    <columns>Child_Product_Quantity__c</columns>
+    <columns>AM_Sequence_No__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Parent_Product__c</field>
+        <operation>equals</operation>
+        <value>200 TPH 2 Stage Without GSB combined skid</value>
+    </filters>
+    <label>All</label>
+</ListView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Blasted Ore  /  Rock Braking Ore --></label>
+    <name>Blasted_Ore_Rock_Braking_Ore__c</name>
+    <picklistValues>
+        <masterLabel>Basalt</masterLabel>
+        <translation><!-- Basalt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Black Basalt</masterLabel>
+        <translation><!-- Black Basalt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Granite</masterLabel>
+        <translation><!-- Granite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Iron Ore</masterLabel>
+        <translation><!-- Iron Ore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lime Stone</masterLabel>
+        <translation><!-- Lime Stone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>River Gravel</masterLabel>
+        <translation><!-- River Gravel --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_DAR</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/lightning/o/AM_Travel__c/new?useRecordTypeCheck=1&amp;
+RecordType.Name=Service&amp;
+defaultFieldValues=
+Call_Type__c={!Case.Call_Type_Text__c},
+Case__c={!Case.Id},
+Service_Type__c={!Case.Service_type__c},
+Call_Name_Purpose_of_Visit__c={!Case.Activity_Description__c},
+Postal_Code__c={!Case.Plant_Pincode__c},
+Address_1__c={!Case.Plant_Address1__c},
+Country__c={!Case.Plant_Country_Formula__c},
+State__c={!Case.Plant_State_Formula__c},
+District__c={!Case.Plant_District_Formula__c},
+Area__c={!Case.Plant_City_Formula__c},
+Service_Region__c={!Case.Service_Region__c},Company_Name__c={!Case.AccountId},Contact_Name__c={!Case.ContactId},TravelUser__c={!$User.Id}</url>
+</WebLink>

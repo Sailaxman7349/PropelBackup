@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Field_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT(ISPICKVAL(StageName, &quot;New&quot;)),
+OR(
+ISPICKVAL( Product_Group__c , &quot;&quot;),
+ISPICKVAL(Dealer_Involved_Yes_No__c, &quot;&quot;)
+)
+)</errorConditionFormula>
+    <errorMessage>Mandatory Fields are missing. Please ensure the following fields are filled:
+Dealer Involved Yes / No, Product Group.</errorMessage>
+</ValidationRule>

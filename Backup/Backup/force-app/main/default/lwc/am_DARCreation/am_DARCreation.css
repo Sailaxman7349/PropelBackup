@@ -1,0 +1,112 @@
+.card-container {
+    height: 100vh;
+    /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Pushes content to top and bottom */
+    max-width: 70%;
+    /* Adjust the max-width as needed, e.g., 90% of the viewport width */
+    margin: 0 auto;
+    /* Center the container horizontally */
+    padding-left: 1rem;
+    /* Add some padding on the left */
+    padding-right: 1rem;
+    /* Add some padding on the right */
+}
+
+.card-header {
+    padding: 1rem;
+    /* Adjust padding as needed */
+    border-bottom: 2px solid #d8dde6;
+    /* Add a bottom border as the header line */
+    margin-bottom: 1rem;
+    /* Space between header line and content */
+    align-items: center;
+    font-size: large;
+    text-align: center;
+    /* Center the font */
+}
+
+.slds-bg_gray {
+    background-color: #f3f6f9;
+    /* Grey color */
+    padding: 0.5rem;
+    /* Adjust padding as needed */
+    font-size: 1rem;
+    /* Adjust font size as needed */
+    font-weight: bold;
+    border-radius: 0.25rem;
+    /* Optional: adds rounded corners */
+}
+
+.section {
+    background: #eee;
+    border: 1px #ddd solid;
+    /* Increased border width */
+    font-size: 15px;
+    /* Increased font size */
+    padding: 10px 20px;
+    /* Padding top/bottom and right/left */
+    margin: 10px;
+    /* Optional: margin around the div */
+    border-radius: 0.25rem;
+    /* Optional: adds rounded corners */
+}
+
+.slds-button-container {
+    display: flex;
+    justify-content: flex-end;
+    /* Aligns button to the right */
+    padding: 1rem;
+    /* Adjust padding as needed */
+    gap: 1rem;
+    /* Add space between buttons */
+}
+
+/* .combox-container{
+    position: fixed;
+} */
+
+/* .slds-form-element__control .slds-combobox {
+    width: 100%; 
+    height: auto; 
+}
+
+.slds-form-element__label {
+    width: 33%; 
+}
+
+.slds-form-element__control {
+    width: 66%; 
+} */
+
+@media (max-width: 768px) {
+    .card-container {
+        /* margin: 10px;
+        padding: 5px;
+        font-size: 14px; */
+        margin: 10px auto; /* Center horizontally */
+        padding: 5px;
+        font-size: 14px;
+       
+    }
+    .slds-col {
+        width: 100%;
+        padding: 0 10px;
+    }
+    .slds-notify_container {
+        margin: 5px;
+        font-size: 12px;
+    }
+    .responsive-dual-listbox {
+        font-size: 0.9rem; /* Reduce font size */
+        width: 90%; /* Reduce width */
+        max-width: 100%; /* Prevent overflow */
+        margin: 0 auto; /* Center on the screen */
+    }
+
+    .responsive-dual-listbox .slds-dueling-list__column {
+        flex: 1 1 45%; /* Adjust column width */
+    }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>YTD_Target_In_Crs__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(MONTH(TODAY()), 
+ 4, Yearly_Target_In_Crs__c/12, 
+ 5, (Yearly_Target_In_Crs__c/12)*2,
+ 6, (Yearly_Target_In_Crs__c/12)*3,
+ 7, (Yearly_Target_In_Crs__c/12)*4,
+ 8, (Yearly_Target_In_Crs__c/12)*5,
+ 9, (Yearly_Target_In_Crs__c/12)*6,
+ 10, (Yearly_Target_In_Crs__c/12)*7,
+ 11, (Yearly_Target_In_Crs__c/12)*8,
+ 12, (Yearly_Target_In_Crs__c/12)*9,
+ 1, (Yearly_Target_In_Crs__c/12)*10,
+ 2, (Yearly_Target_In_Crs__c/12)*11,
+ Yearly_Target_In_Crs__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>YTD Target (In Crs)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

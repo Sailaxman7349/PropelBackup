@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Plant Performance Report</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Plant Performance Reports</value>
+    </caseValues>
+    <layouts>
+        <layout>Plant Performance Report Layout</layout>
+        <sections>
+            <label><!-- Additional --></label>
+            <section>Additional</section>
+        </sections>
+        <sections>
+            <label><!-- Cone Crusher --></label>
+            <section>Cone Crusher</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Grizzly Feeder --></label>
+            <section>Grizzly Feeder</section>
+        </sections>
+        <sections>
+            <label><!-- Grizzly Screen --></label>
+            <section>Grizzly Screen</section>
+        </sections>
+        <sections>
+            <label><!-- Jaw Crusher --></label>
+            <section>Jaw Crusher</section>
+        </sections>
+        <sections>
+            <label><!-- Plant Details --></label>
+            <section>Plant Details</section>
+        </sections>
+        <sections>
+            <label><!-- Screen - 1 (Scalping) --></label>
+            <section>Screen - 1 (Scalping)</section>
+        </sections>
+        <sections>
+            <label><!-- Screen - 2 (Scalping) --></label>
+            <section>Screen - 2 (Scalping)</section>
+        </sections>
+        <sections>
+            <label><!-- Screen - 3 (QM350) --></label>
+            <section>Screen - 3 (QM350)</section>
+        </sections>
+        <sections>
+            <label><!-- Screen - 5 (End Product) --></label>
+            <section>Screen - 5 (End Product)</section>
+        </sections>
+        <sections>
+            <label><!-- Screen 4 (SQM 320) --></label>
+            <section>Screen 4 (SQM 320)</section>
+        </sections>
+        <sections>
+            <label><!-- VSI --></label>
+            <section>VSI</section>
+        </sections>
+        <sections>
+            <label><!-- Washer --></label>
+            <section>Washer</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

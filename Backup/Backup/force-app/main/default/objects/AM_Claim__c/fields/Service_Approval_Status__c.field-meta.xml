@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Approval_Status__c</fullName>
+    <label>Service Approval Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Open</fullName>
+                <default>true</default>
+                <label>Open</label>
+            </value>
+            <value>
+                <fullName>Submitted</fullName>
+                <default>false</default>
+                <label>Submitted</label>
+            </value>
+            <value>
+                <fullName>Manager Approval</fullName>
+                <default>false</default>
+                <label>Approved by Manager</label>
+            </value>
+            <value>
+                <fullName>Rejected by Manager</fullName>
+                <default>false</default>
+                <label>Rejected by Manager</label>
+            </value>
+            <value>
+                <fullName>HOD Approval</fullName>
+                <default>false</default>
+                <label>Approved by HOD</label>
+            </value>
+            <value>
+                <fullName>Rejected by HOD</fullName>
+                <default>false</default>
+                <label>Rejected by HOD</label>
+            </value>
+            <value>
+                <fullName>Back Office Approval</fullName>
+                <default>false</default>
+                <label>Approved by Back Office</label>
+            </value>
+            <value>
+                <fullName>Rejected by Backoffice</fullName>
+                <default>false</default>
+                <label>Rejected by Backoffice</label>
+            </value>
+            <value>
+                <fullName>HR Approval</fullName>
+                <default>false</default>
+                <label>Approved by HR</label>
+            </value>
+            <value>
+                <fullName>Rejected by HR</fullName>
+                <default>false</default>
+                <label>Rejected by HR</label>
+            </value>
+            <value>
+                <fullName>Finance Approval</fullName>
+                <default>false</default>
+                <label>Approved by Finance</label>
+            </value>
+            <value>
+                <fullName>Rejected by Finance</fullName>
+                <default>false</default>
+                <label>Rejected by Finance</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rejected</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

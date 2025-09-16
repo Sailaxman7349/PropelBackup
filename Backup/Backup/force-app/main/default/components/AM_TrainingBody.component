@@ -1,0 +1,197 @@
+<apex:component controller="AM_TrainingPDFExtension">
+    <apex:attribute name="Case" type="Case" description="Case Record" required="true"/>
+    <apex:attribute name="imageURL" type="String" description="URL of the signature image" required="false"/>
+    <table class="table-container">
+        <tr>
+            <td style="text-align: left; vertical-align: top;">
+                <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$Label.CUSTOMER_DETAILS}
+                </p>
+                <p style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding-right: 5px;">
+                    {!Case.Account.Name}<br/>
+                        {!Case.Plant__r.Plant_Address1__c}
+                        <apex:outputText rendered="{!NOT(ISBLANK(Case.Plant__r.Plant_Address_2__c))}">
+                            , {!Case.Plant__r.Plant_Address_2__c}
+                        </apex:outputText>
+                        <!-- Check if Plant_Address_3__c is not empty -->
+                        <apex:outputText rendered="{!NOT(ISBLANK(Case.Plant__r.Plant_Address_3__c))}">
+                            , {!Case.Plant__r.Plant_Address_3__c}
+                        </apex:outputText>
+                    <br/>
+                    {!Case.Plant__r.Plant_District__c}<br/>
+                    {!Case.Plant__r.Plant_State__c}<br/>
+                    {!Case.Plant__r.Plant_Country__c}<br/>
+                    {!Case.Plant__r.Plant_Pincode__c}<br/>
+                </p>
+            </td>
+            <td style="text-align: left; vertical-align: top;">
+                <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        {!$Label.DATE_Label}:
+                    </span>
+                    <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        <apex:outputText style="font-weight:lighter;font-family:verdana;font-size:9PX;padding:3px" value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!Case.Complaint_Date_Time__c}" />
+                        </apex:outputText>
+                    </span>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; vertical-align: top;">
+                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    COMPLAINT/ACTIVITY ID:
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!Case.Complaint_Activity_Id__c} , &nbsp; {!Case.CaseNumber}
+                </span>
+                <br /> 
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; vertical-align: top;">
+                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$label.TRAINER_ENGINEER_NAME}:
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!Case.Engineer_allocation_for_Visit__r.Name}
+                </span>
+                <br /> 
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; vertical-align: top;">
+                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$Label.TRAINING_DATE_FROM}:
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0; display: inline-block; margin-right: 10px;">
+                    <apex:outputField value="{!Case.Training_Date_From__c}" />
+                </span>
+            </td>
+            <td style="text-align: left; vertical-align: top;">
+                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$Label.TO}
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0; display: inline-block;">
+                    <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0; display: inline-block; margin-right: 10px;">
+                        <apex:outputField value="{!Case.Training_Date_To__c}" />
+                    </span>
+                </span>
+            </td>
+        </tr>        
+        <tr>
+            <td style="text-align: left; vertical-align: top;">
+                    <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        {!$Label.CUSTOMER_REPRESENTIVE_NAME}
+                    </span>
+                    <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        {!Case.Contact.Name}
+                    </span>
+                    <br/><br/>
+            </td>
+            <td style="text-align: left; vertical-align: top;">
+                <span style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$Label.DESIGNATION}
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!Case.Contact.Designation__c}
+                </span>
+                <br/><br/>
+            </td>
+        </tr>
+    </table>
+    <table class="table-container">
+        <tr>
+            <td style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                <apex:outputText style="font-weight: bold; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="TRAINING TYPE AND EQUIPMENT"/>
+            </td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                <span style="font-weight: bolder; vertical-align: top;">
+                    {!$Label.PLEASE_REFER_ANEXURE}
+                </span>
+                <span style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                    {!$Label.Anexure}
+                </span>
+                <br/> <br/>
+            </td>
+        </tr>
+    </table>
+        <apex:variable var="serialNumbervar" value="{!NextSerialNumber}" />
+        <table style="font-weight: lighter; font-family: verdana; font-size: 9px; width: 100%; margin-top: 0px;" border="0.5px" cellspacing="0" cellpadding="4">
+            <tr>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 5%;" rowspan="2" >{!$label.SL_No}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 45%;" rowspan="2" >{!$label.TRAINEE_NAME}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.DESIGNATION_Label}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.PHONE_Label}</th>
+                <th align="center" style="font-weight: bold; font-family: verdana; font-size: 9px; padding: 4.5px; width: 10%;" rowspan="2" >{!$label.EMAIL_Label}</th>
+                
+            </tr>
+            <tr></tr>
+    
+            <apex:repeat value="{!traineeDetails}" var="trainee">
+                <tr>
+                    
+                    <td style="text-align: center"><apex:outputText value="{!IF(serialNumbervar != null, serialNumbervar, '')}"/>
+                        <apex:variable var="lineNo" value="{!serialNumbervar}"/>
+                        <apex:variable var="serialNumbervar" value="{!IF(lineNo != null, lineNo + 1, null)}"/></td>
+                    <td style="text-align: center"><apex:outputField value="{!trainee.Trainee_Name__c}"/></td>
+                    <td style="text-align: center"><apex:outputField value="{!trainee.Designation__c}"/></td>
+                    <td style="text-align: center"><apex:outputField value="{!trainee.Phone__c}"/></td>
+                    <td style="text-align: center"><apex:outputField value="{!trainee.Email__c}"/></td>
+                    
+                </tr>
+            </apex:repeat>
+    
+        </table>
+        <table class="table-container">
+            <tr>
+                <td style="text-align: left; vertical-align: top;">
+                    <apex:outputText style="font-weight: bold; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!$Label.Customer_Remarks_for_Plant_if_any}"/>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: left; vertical-align: top;">
+                    <apex:outputText style="font-weight: lighter; font-family: verdana; font-size: 9px; margin-top: 2px; padding: 5px;" value="{!Case.Customer_Remarks_if_any__c}"/>
+                    <br/> <br/>
+                </td>
+            </tr>
+        </table>
+        <table class="table-container">
+            <tr>
+                <td style="text-align: left; vertical-align: top;">
+                    <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        {!$label.FOR_PROPEL}
+                        <br/>
+                        <br/>
+                        <br/> <span style="font-weight: bolder; padding-right: 5px;">
+                            {!$label.NAME_Contact_Number}: 
+                        </span>
+                        <span style="font-weight: lighter; margin-right: 5px;">
+                           {!Case.Engineer_allocation_for_Visit__r.Name} &amp; {!Case.Engineer_allocation_for_Visit__r.Phone}
+                        </span>
+                        <br/>  <br/>  
+                    </p>
+                </td>
+                <td style="text-align: left; vertical-align: top;">
+                    <p style="font-weight: bold; font-family: verdana; font-size: 9px; margin-bottom: 0;">
+                        {!$label.SIGNATURE_OF_CUSTOMER}
+                        <br/>
+                        <br/>
+                        <br/> <span style="font-weight: bolder; padding-right: 5px;">
+                            {!$label.NAME_Contact_Number}: 
+                        </span>
+                        <span style="font-weight: lighter; margin-right: 5px;">
+                            {!Case.Contact.Name}&amp; {!Case.Contact.Phone}<br/>
+                        </span>
+                        <br/> <br/>   
+                        <span style="font-weight: bolder; padding-right: 5px;">
+                            {!$label.Signature}:
+                        </span>
+                        <apex:image url="{!imageURL}" width="80px" height="50px"/>
+                    </p>
+                </td>
+            </tr>
+        </table>
+</apex:component>

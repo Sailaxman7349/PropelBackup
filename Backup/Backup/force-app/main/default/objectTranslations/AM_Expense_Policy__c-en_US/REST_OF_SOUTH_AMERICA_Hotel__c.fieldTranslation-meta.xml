@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- REST OF SOUTH AMERICA - Hotel --></label>
+    <name>REST_OF_SOUTH_AMERICA_Hotel__c</name>
+</CustomFieldTranslation>

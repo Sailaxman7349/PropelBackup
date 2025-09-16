@@ -1,0 +1,27 @@
+.my-modal-header {
+    --slds-c-modal-header-color-background: White;
+}
+
+.my-modal-footer {
+    --slds-c-modal-footer-color-background: White;
+}
+
+.slds-button-container {
+    display: flex;
+    justify-content: flex-end; /* Aligns button to the right */
+    padding: 0.5rem 1rem; /* Adjust padding as needed */
+    gap: 1rem; /* Add space between buttons */
+}
+
+.my-modal-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.slds-radio-group {
+    width: 100%; /* Makes radio buttons more prominent */
+}

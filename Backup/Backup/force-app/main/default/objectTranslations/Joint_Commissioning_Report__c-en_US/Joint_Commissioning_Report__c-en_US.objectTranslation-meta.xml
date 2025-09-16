@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Joint Commissioning Report</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Joint Commissioning Reports</value>
+    </caseValues>
+    <layouts>
+        <layout>Joint Commissioning Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Primary Station --></label>
+        <name>Primary_Station</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Secondary Station --></label>
+        <name>Secondary_Station</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Tertiary Station --></label>
+        <name>Tertiary_Station</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

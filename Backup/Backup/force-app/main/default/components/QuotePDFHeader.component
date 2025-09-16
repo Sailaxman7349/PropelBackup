@@ -1,0 +1,5 @@
+<apex:component >
+    <div class="logo-container">
+        <img src="{!URLFOR($Resource.BusinessLogo)}" title="logo" width="150" height="80" />
+    </div>
+</apex:component>

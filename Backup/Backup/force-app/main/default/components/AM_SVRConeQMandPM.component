@@ -1,0 +1,276 @@
+<apex:component >
+    <apex:attribute name="equipment" type="UE_and_MP_Service_Report__c" description="Equipment Record" required="true"/>
+    <apex:attribute name="checkpointRecords" type="AM_SvrCheckpointsWrapper[]" description="Equipment Record" required="true"/>
+    <apex:variable var="equipmentRecord" value="{!equipment}" />
+
+    <div style="text-align: center;">
+        <h1 style="font-family: verdana; font-size: 14px; font-weight: bold;">CONE QM AND PM</h1>
+    </div>
+
+    <div style="padding: 6px;">
+        <table class="table-container" style="margin-top:0px; page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+            <thead>
+                <tr>
+                    <th colspan="7" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div style="font-size: 13px">
+                            EQUIPMENT DETAILS
+                        </div>
+                    </th>
+                </tr>
+                <tr>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Model</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Crusher SL. No</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Power Pack SL. No</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Engine Serial Number</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Weight (T)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Mfg. Yr.</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Engine kVA</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Model__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Crusher_SL_No__c}" /></td>  
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Power_Pack_SL_No__c}" /></td>                      
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Engine_Serial_Number__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Weight_T__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;">
+                        <apex:outputText value="{0,date,dd/MM/yyyy}">
+                            <apex:param value="{!equipment.Mfg_Yr__c}" />
+                        </apex:outputText>
+                    </td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Engine_kVA__c}" /></td>
+                    
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div style="padding: 6px;">
+        <table class="table-container" style="margin-top:0px; page-break-inside: avoid;" border="0.5px" cellspacing="0" cellpadding="4">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold; font-size: 12px;">
+                        PARAMETER
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Capacity(TPH)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Max. Feed Size(mm)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Product Size(mm)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Speed(RPM)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>CSS(mm)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Stroke(mm)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>A-Dimension (mm)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>K-Dimension(mm)</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle; font-size: 10px;">DESIGNED</td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Capacity_TPH_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Size_mm_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Product_Size_mm_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Speed_RPM_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.CSS_mm_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Stroke_mm_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.A_Dimension_mm_Designed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.K_Dimension_mm_Designed__c}" /></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle; font-size: 10px;">ACTUAL</td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Capacity_TPH_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Size_mm_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Product_Size_mm_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Speed_RPM_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.CSS_mm_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Stroke_mm_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.A_Dimension_mm_Actual__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.K_Dimension_mm_Actual__c}" /></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div>
+        <p style="font-family: verdana; font-size: 10px; text-align: justify;">
+            Concave and Mantle should be replaced when "A-Dimension" reaches 90-100mm in Normal Cone and 120-130mm in Fine Cone last 18mm Concave Bottom thickness (whichever comes first) to avoid Seal failure due to hydraulic safety relief in clamping and tramping cylinder.
+        </p>
+    </div>
+
+    <c:AM_SVRMotorDetails equipment="{!equipment}" />
+
+    <div style="padding: 6px;">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:10%">M/c Type</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">SL. No.</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:27%">CHECK POINTS</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:20%">PARAMETER</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">EVALUATION METHOD</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold">STATUS</th>
+                    <th style="text-align: center; vertical-align: top; font-weight:bold; width:27%">REMARKS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <apex:repeat value="{!checkpointRecords}" var="record">
+                    <tr>
+                        <apex:outputPanel layout="none" rendered="{!record.idleLoad}">
+                            <td style="font-weight:bold" rowspan="28">When Crusher is running idle &amp; load</td>
+                        </apex:outputPanel>
+                        <apex:outputPanel layout="none" rendered="{!record.stopCondition}">
+                            <td style="font-weight:bold" rowspan="19">When Crusher at Stop Condition</td>
+                        </apex:outputPanel>
+                        <apex:outputPanel layout="none" rendered="{!record.driveArrangement}">
+                            <td style="font-weight:bold" rowspan="15">Drive Arrangement &amp; Electricals</td>
+                        </apex:outputPanel>
+                        <apex:outputPanel layout="none" rendered="{!record.others}">
+                            <td style="font-weight:bold" rowspan="3">Others</td>
+                        </apex:outputPanel>
+                        <td style="text-align: left; vertical-align: top">{!record.slNo}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.checkpoint}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.parameter}</td>
+                        <td style="text-align: left; vertical-align: top">{!record.evaluationMethod}</td>
+                        <td style="text-align: left; vertical-align: top">
+                            <apex:outputPanel layout="none" rendered="{!record.status}">Checked</apex:outputPanel>
+                        </td>
+                        <td style="text-align: left; vertical-align: top">{!record.remarks}</td>
+                    </tr>
+                </apex:repeat>
+            </tbody>
+        </table>
+    </div>
+    
+    <div style="padding: 6px;">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+            <thead>
+                <tr>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div style="font-size: 13px;">
+                            Parameter
+                        </div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Feed Gradation</div>
+                        <div style="font-weight:lighter;">(%)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Choke Feed</div>
+                        <div style="font-weight:lighter;">(80% of Mantle)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Central Feed</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Feed Drop Height</div>
+                        <div style="font-weight:lighter;">(max. upto @ 1-1.5m)</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Discharge Drop Height</div>
+                        <div style="font-weight:lighter;">(max. upto @ 1-1.5m)</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle;">OK / NOT OK</td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Gradation__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Choke_Feed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Central_Feed__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Feed_Drop_Height__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Discharge_Drop_Height__c}" /></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>  
+
+    <div style="padding:6px">
+        <table class="table-container" border="0.5px" cellspacing="0" cellpadding="4" style="page-break-inside: avoid;">
+            <thead>
+                <tr>
+                    <th rowspan="2" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div style="font-size: 13px;">LINER</div>
+                    </th>
+                    <th colspan="3" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Liner Replacement Date / Liner Life(Tons/Hrs)</div>
+                         <div>(of Last 3-Consecutive Set)</div> 
+                    </th>
+                    <th rowspan="2" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Attached Supporting Documents</div>
+                    </th>
+                    <th rowspan="2" style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>Remarks</div>
+                    </th>
+                </tr>
+                <tr>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>1st</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>2nd</div>
+                    </th>
+                    <th style="text-align: center; vertical-align: middle; font-weight:bold">
+                        <div>3rd</div>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle; font-weight:bold;">
+                        <div>CONCAVE</div>
+                    </td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Concave_Set_1__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Concave_Set_2__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Concave_Set_3__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Attached_Concave_Documents__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Remarks_for_Concave__c}" /></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle; font-weight:bold;">
+                        <div>MANTLE</div>
+                    </td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Mantle_Set_1__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Mantle_Set_2__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Mantle_Set_3__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Attached_Mantle_Documents__c}" /></td>
+                    <td style="text-align: center; vertical-align: middle;"><apex:outputText value="{!equipment.Remarks_for_Mantle__c}" /></td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; vertical-align: middle; font-weight:bold;">
+                        <div>Supplier Name</div>
+                    </td>
+                    <td colspan="5" style="text-align: left; vertical-align: middle;"><apex:outputText value="{!equipment.Supplier_Name__c}" /></td>
+                </tr>
+            </tbody>
+        </table>
+    </div> 
+
+    <c:AM_SVRAdditionalDetails equipment="{!equipment}"/>
+</apex:component>

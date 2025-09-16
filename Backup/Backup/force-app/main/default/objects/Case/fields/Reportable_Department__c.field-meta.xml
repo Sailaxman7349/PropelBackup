@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reportable_Department__c</fullName>
+    <label>Reportable Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Reason_for_Delay__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No customer support</fullName>
+                <default>false</default>
+                <label>No customer support</label>
+            </value>
+            <value>
+                <fullName>No manpower available</fullName>
+                <default>false</default>
+                <label>No manpower available</label>
+            </value>
+            <value>
+                <fullName>No spare available</fullName>
+                <default>false</default>
+                <label>No spare available</label>
+            </value>
+            <value>
+                <fullName>Delay in spares supply</fullName>
+                <default>false</default>
+                <label>Delay in spares supply</label>
+            </value>
+            <value>
+                <fullName>Design-Structural</fullName>
+                <default>false</default>
+                <label>Design-Structural</label>
+            </value>
+            <value>
+                <fullName>Design-Equipment</fullName>
+                <default>false</default>
+                <label>Design-Equipment</label>
+            </value>
+            <value>
+                <fullName>R&amp;D</fullName>
+                <default>false</default>
+                <label>R&amp;D</label>
+            </value>
+            <value>
+                <fullName>Electrical</fullName>
+                <default>false</default>
+                <label>Electrical</label>
+            </value>
+            <value>
+                <fullName>Production &amp; Quality</fullName>
+                <default>false</default>
+                <label>Production &amp; Quality</label>
+            </value>
+            <value>
+                <fullName>ABB</fullName>
+                <default>false</default>
+                <label>ABB</label>
+            </value>
+            <value>
+                <fullName>CG</fullName>
+                <default>false</default>
+                <label>CG</label>
+            </value>
+            <value>
+                <fullName>BONFIGLOLI</fullName>
+                <default>false</default>
+                <label>BONFIGLOLI</label>
+            </value>
+            <value>
+                <fullName>RADICON</fullName>
+                <default>false</default>
+                <label>RADICON</label>
+            </value>
+            <value>
+                <fullName>PLYCON</fullName>
+                <default>false</default>
+                <label>PLYCON</label>
+            </value>
+            <value>
+                <fullName>FENNER</fullName>
+                <default>false</default>
+                <label>FENNER</label>
+            </value>
+            <value>
+                <fullName>OPEL</fullName>
+                <default>false</default>
+                <label>OPEL</label>
+            </value>
+            <value>
+                <fullName>SAIDEEP</fullName>
+                <default>false</default>
+                <label>SAIDEEP</label>
+            </value>
+            <value>
+                <fullName>SCHNEIDER</fullName>
+                <default>false</default>
+                <label>SCHNEIDER</label>
+            </value>
+            <value>
+                <fullName>RAGHAVENDRA</fullName>
+                <default>false</default>
+                <label>RAGHAVENDRA</label>
+            </value>
+            <value>
+                <fullName>PRANAV</fullName>
+                <default>false</default>
+                <label>PRANAV</label>
+            </value>
+            <value>
+                <fullName>ECI</fullName>
+                <default>false</default>
+                <label>ECI</label>
+            </value>
+            <value>
+                <fullName>PROPEL</fullName>
+                <default>false</default>
+                <label>PROPEL</label>
+            </value>
+            <value>
+                <fullName>Production</fullName>
+                <default>false</default>
+                <label>Production</label>
+            </value>
+            <value>
+                <fullName>Store</fullName>
+                <default>false</default>
+                <label>Store</label>
+            </value>
+            <value>
+                <fullName>Quality</fullName>
+                <default>false</default>
+                <label>Quality</label>
+            </value>
+            <value>
+                <fullName>Costing &amp; Transport</fullName>
+                <default>false</default>
+                <label>Costing &amp; Transport</label>
+            </value>
+            <value>
+                <fullName>4H</fullName>
+                <default>false</default>
+                <label>4H</label>
+            </value>
+            <value>
+                <fullName>OLI</fullName>
+                <default>false</default>
+                <label>OLI</label>
+            </value>
+            <value>
+                <fullName>NA</fullName>
+                <default>false</default>
+                <label>NA</label>
+            </value>
+            <value>
+                <fullName>ABB,CG,BONFIGLOLI,RADICON,PLYCON,4H, FENNER, OLI, OPEL, SAIDEEP, SCHNEIDER, RAGHAVENDRA, PRANAV, ECI, PROPEL</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>ABB,CG,BONFIGLOLI,RADICON,PLYCON,4H, FENNER, OLI, OPEL, SAIDEEP, SCHNEIDER, RAGHAVENDRA, PRANAV, ECI, PROPEL</label>
+            </value>
+            <value>
+                <fullName>City Name</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>City Name</label>
+            </value>
+            <value>
+                <fullName>Delay due to natural calamities</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Delay due to natural calamities</label>
+            </value>
+            <value>
+                <fullName>Design-Structural, Design-Equipment, R&amp;D, Electrical, Production &amp; Quality</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Design-Structural, Design-Equipment, R&amp;D, Electrical, Production &amp; Quality</label>
+            </value>
+            <value>
+                <fullName>Design-Structural, Design-Equipment, R&amp;D, Electrical, Production, Store, Quality, Costing &amp; Transport</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Design-Structural, Design-Equipment, R&amp;D, Electrical, Production, Store, Quality, Costing &amp; Transport</label>
+            </value>
+            <value>
+                <fullName>Engineer Name</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Engineer Name</label>
+            </value>
+            <value>
+                <fullName>Error in CRM App</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Error in CRM App</label>
+            </value>
+            <value>
+                <fullName>FENNER, OLI</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FENNER, OLI</label>
+            </value>
+            <value>
+                <fullName>Long Duration Job</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Long Duration Job</label>
+            </value>
+            <value>
+                <fullName>PLYCON,4H</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PLYCON,4H</label>
+            </value>
+            <value>
+                <fullName>Under Observation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Under Observation</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Failed in on time reach</controllingFieldValue>
+            <controllingFieldValue>Unskilled Service Engineer</controllingFieldValue>
+            <controllingFieldValue>Delay by Engineer to close in CRM</controllingFieldValue>
+            <controllingFieldValue>Due to site accident not able to close the call</controllingFieldValue>
+            <controllingFieldValue>Delay due to natural calamities</controllingFieldValue>
+            <controllingFieldValue>Under Observation</controllingFieldValue>
+            <controllingFieldValue>Long Duration Job</controllingFieldValue>
+            <controllingFieldValue>Error in CRM App</controllingFieldValue>
+            <valueName>NA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <controllingFieldValue>Delay in support from Internal Department</controllingFieldValue>
+            <valueName>Design-Structural</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <controllingFieldValue>Delay in support from Internal Department</controllingFieldValue>
+            <valueName>Design-Equipment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <controllingFieldValue>Delay in support from Internal Department</controllingFieldValue>
+            <valueName>R&amp;D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <controllingFieldValue>Delay in support from Internal Department</controllingFieldValue>
+            <valueName>Electrical</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <valueName>Production</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <valueName>Store</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <valueName>Quality</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in FOC Spare Dispatch</controllingFieldValue>
+            <valueName>Costing &amp; Transport</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>No customer support</controllingFieldValue>
+            <valueName>No customer support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>No manpower available</controllingFieldValue>
+            <valueName>No manpower available</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>No spare available</controllingFieldValue>
+            <valueName>No spare available</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in spares supply</controllingFieldValue>
+            <valueName>Delay in spares supply</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Internal Department</controllingFieldValue>
+            <valueName>Production &amp; Quality</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>ABB</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>CG</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>BONFIGLOLI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>RADICON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>PLYCON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>FENNER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>OPEL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>SAIDEEP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>SCHNEIDER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>RAGHAVENDRA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>PRANAV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>ECI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>PROPEL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>4H</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Delay in support from Vendor</controllingFieldValue>
+            <valueName>OLI</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

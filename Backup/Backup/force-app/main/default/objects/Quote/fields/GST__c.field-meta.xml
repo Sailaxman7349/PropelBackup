@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GST__c</fullName>
+    <label>GST Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>BillingState__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IGST</fullName>
+                <default>false</default>
+                <label>IGST</label>
+            </value>
+            <value>
+                <fullName>SCGST</fullName>
+                <default>false</default>
+                <label>SCGST</label>
+            </value>
+            <value>
+                <fullName>SGST</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SGST</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Manipur</controllingFieldValue>
+            <controllingFieldValue>Meghalaya</controllingFieldValue>
+            <controllingFieldValue>Mizoram</controllingFieldValue>
+            <controllingFieldValue>Nagaland</controllingFieldValue>
+            <controllingFieldValue>Odisha</controllingFieldValue>
+            <controllingFieldValue>Puducherry</controllingFieldValue>
+            <controllingFieldValue>Punjab</controllingFieldValue>
+            <controllingFieldValue>Rajasthan</controllingFieldValue>
+            <controllingFieldValue>Sikkim</controllingFieldValue>
+            <controllingFieldValue>Goa</controllingFieldValue>
+            <controllingFieldValue>Telangana</controllingFieldValue>
+            <controllingFieldValue>Gujarat</controllingFieldValue>
+            <controllingFieldValue>Tripura</controllingFieldValue>
+            <controllingFieldValue>Haryana</controllingFieldValue>
+            <controllingFieldValue>Uttarakhand</controllingFieldValue>
+            <controllingFieldValue>Himachal Pradesh</controllingFieldValue>
+            <controllingFieldValue>Uttar Pradesh</controllingFieldValue>
+            <controllingFieldValue>Jammu Kashmir</controllingFieldValue>
+            <controllingFieldValue>West Bengal</controllingFieldValue>
+            <controllingFieldValue>Jharkhand</controllingFieldValue>
+            <controllingFieldValue>Karnataka</controllingFieldValue>
+            <controllingFieldValue>Kerala</controllingFieldValue>
+            <controllingFieldValue>Ladakh</controllingFieldValue>
+            <controllingFieldValue>Lakshadweep</controllingFieldValue>
+            <controllingFieldValue>Andaman Nicobar</controllingFieldValue>
+            <controllingFieldValue>Andhra Pradesh</controllingFieldValue>
+            <controllingFieldValue>Arunachal Pradesh</controllingFieldValue>
+            <controllingFieldValue>Assam</controllingFieldValue>
+            <controllingFieldValue>Bihar</controllingFieldValue>
+            <controllingFieldValue>Chhattisgarh</controllingFieldValue>
+            <controllingFieldValue>Dadra and Nagar Haveli and Daman and Diu</controllingFieldValue>
+            <controllingFieldValue>Delhi</controllingFieldValue>
+            <controllingFieldValue>Madhya Pradesh</controllingFieldValue>
+            <controllingFieldValue>Maharashtra</controllingFieldValue>
+            <valueName>IGST</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Tamil Nadu</controllingFieldValue>
+            <valueName>SCGST</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

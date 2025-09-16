@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Title__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Title</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SALES MANAGER</fullName>
+                <default>true</default>
+                <label>SALES MANAGER</label>
+            </value>
+            <value>
+                <fullName>STATE HEAD</fullName>
+                <default>false</default>
+                <label>STATE HEAD</label>
+            </value>
+            <value>
+                <fullName>REGIONAL HEAD</fullName>
+                <default>false</default>
+                <label>REGIONAL HEAD</label>
+            </value>
+            <value>
+                <fullName>COUNTRY HEAD</fullName>
+                <default>false</default>
+                <label>COUNTRY HEAD</label>
+            </value>
+            <value>
+                <fullName>JMD</fullName>
+                <default>false</default>
+                <label>JMD</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

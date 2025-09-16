@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Feed_Material_Name_and_Type__c</fullName>
+    <label>Feed Material Name and Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Basalt</fullName>
+                <default>false</default>
+                <label>Basalt</label>
+            </value>
+            <value>
+                <fullName>Granite</fullName>
+                <default>false</default>
+                <label>Granite</label>
+            </value>
+            <value>
+                <fullName>Iron Ore</fullName>
+                <default>false</default>
+                <label>Iron Ore</label>
+            </value>
+            <value>
+                <fullName>River Bed Material</fullName>
+                <default>false</default>
+                <label>River Bed Material</label>
+            </value>
+            <value>
+                <fullName>Quartz</fullName>
+                <default>false</default>
+                <label>Quartz</label>
+            </value>
+            <value>
+                <fullName>Coal</fullName>
+                <default>false</default>
+                <label>Coal</label>
+            </value>
+            <value>
+                <fullName>Limestone</fullName>
+                <default>false</default>
+                <label>Limestone</label>
+            </value>
+            <value>
+                <fullName>Sandstone</fullName>
+                <default>false</default>
+                <label>Sandstone</label>
+            </value>
+            <value>
+                <fullName>Gabbro</fullName>
+                <default>false</default>
+                <label>Gabbro</label>
+            </value>
+            <value>
+                <fullName>Gypsum</fullName>
+                <default>false</default>
+                <label>Gypsum</label>
+            </value>
+            <value>
+                <fullName>Bauxite</fullName>
+                <default>false</default>
+                <label>Bauxite</label>
+            </value>
+            <value>
+                <fullName>Black Basalt</fullName>
+                <default>false</default>
+                <label>Black Basalt</label>
+            </value>
+            <value>
+                <fullName>Slag</fullName>
+                <default>false</default>
+                <label>Slag</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

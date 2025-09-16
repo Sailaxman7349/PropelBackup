@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="My Location" icon-name="utility:checkin">
+        <div class="slds-m-top_medium slds-p-around_x-small">
+            <lightning-map map-markers={mapMarkers} zoom-level={zoomLevel}></lightning-map>
+        </div>
+        <div class="slds-m-top_medium slds-align_absolute-center slds-m-vertical_large">
+            <lightning-button label="Pin My Location" 
+                title="Pin My Location" 
+                variant="brand" 
+                onclick={handleClick}>
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

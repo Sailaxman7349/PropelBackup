@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Office__c</fullName>
+    <defaultValue>&apos;1000&apos;</defaultValue>
+    <label>Sales Office</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1000</fullName>
+                <default>true</default>
+                <label>Propel Sales Office</label>
+            </value>
+            <value>
+                <fullName>5000</fullName>
+                <default>false</default>
+                <label>Opel Sales Office</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

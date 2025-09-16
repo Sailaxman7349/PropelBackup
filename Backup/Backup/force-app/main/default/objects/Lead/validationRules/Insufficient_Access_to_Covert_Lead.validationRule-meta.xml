@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insufficient_Access_to_Covert_Lead</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( $Profile.Name  = &apos;BDM&apos;, ISCHANGED(Status)=true,TEXT(Status) = &apos;Sales Qualified Lead&apos;)</errorConditionFormula>
+    <errorMessage>Insufficient Access to Select Sales Qualified Lead</errorMessage>
+</ValidationRule>

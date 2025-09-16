@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Complaint_Type</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    Text(Case_Stage__c) = &apos;Closed&apos;,
+    RecordType.Name = &apos;Complaint&apos;,
+    ISBLANK(TEXT(ComplaintType__c))
+)</errorConditionFormula>
+    <errorDisplayField>Complaint_Type__c</errorDisplayField>
+    <errorMessage>Please select Complaint Type</errorMessage>
+</ValidationRule>
